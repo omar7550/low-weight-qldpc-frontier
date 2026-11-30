@@ -4,10 +4,12 @@
 
 Self-contained matrices, exact distance certificates, and a standalone C11 + Python verifier for **68 newly exact-certified low-weight CSS quantum LDPC codes** across **59 distinct new `[[n, k, d]]` parameter triples** (plus 6 exact-certified published baselines/leaderboard codes, **74 certified codes total**):
 
-1. **Check Weight ≤ 6 CSS Frontier (`n = 126..658`, `d = 8..16`):** Exhaustive classification of **2,957,745 group lifts** across **all 184 finite groups of order 9 to 47** (every GAP SmallGroups isomorphism type) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **39 new exact-certified weight-6 CSS codes** spanning **30 new distinct `[[n, k, d]]` triples**, led by **`[[644, 92, 16]]`** (`k d² / n = 36.57`, **3× IBM Gross `[[144, 12, 12]]`** at `12.00`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`), plus exact distance certifications of the previously upper-bound-only leaderboard codes `[[196, 28, 10]]`, `[[700, 100, 15]]`, and `[[938, 134, 16]]` (and independent confirmation of T. Keller's `[[518, 74, 14]]`).
+1. **Check Weight ≤ 6 CSS Frontier (`n = 126..658`, `d = 8..16`):** Exhaustive classification of **2,957,745 group lifts** across **all 184 finite groups of order 9 to 47** (every GAP SmallGroups isomorphism type) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **39 new exact-certified weight-6 CSS codes** spanning **30 new distinct `[[n, k, d]]` triples**, led by **`[[644, 92, 16]]`** (`k d² / n = 36.57`, `3.05×` the `k d² / n = 12.00` parameter score of IBM Gross `[[144, 12, 12]]`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`), plus exact distance certifications of the leaderboard codes `[[196, 28, 10]]` (upper-bound-only in `codes/196-28-10.json` through `aed6bc66`), `[[700, 100, 15]]`, and `[[938, 134, 16]]` (both upper-bound-only in the board code JSON at our snapshot `2c305edd`, and since confirmed exact by the board's own certifier), alongside independent confirmation of T. Keller's `[[518, 74, 14]]`.
 2. **CSS Check Weight ≤ 8 Frontier (`n = 112..196`, `d = 10..21`):** Two-block group-algebra screen across **all 791 finite groups of order 51 to 100**, yielding **29 new points on the CSS check-weight ≤ 8 reference frontier** (plus 4 reproduced published baselines), led by **`[[192, 16, 18]]`** (`k d² / n = 27.00`), **`[[192, 26, 14]]`** (`26.54`), **`[[180, 14, 18]]`** (`25.20`), **`[[192, 12, 20]]`** (`25.00`), **`[[128, 20, 12]]`** (`22.50`, highest `k d² / n` in its length range among all CSS weight ≤ 8 codes), **`[[196, 10, 21]]`** (`22.50`), and **`[[192, 8, 21]]`** (`18.38`). **Five codes** (`[[180, 14, 18]]`, `[[192, 12, 20]]`, `[[196, 10, 21]]`, `[[192, 8, 21]]`, `[[186, 6, 21]]`) have **no confirmed dominator of any check weight or code type** in QECDB or the comparison literature.
 
 Every single code has **both `d_Z` and `d_X` proved exact** (`d_Z = d_X = d`) by two independent exhaustive runs (cluster branch-and-bound with machine-verified left-translation orbits and without symmetry; cross-checked by a second independent solver / T. Keller's `exactB`).
+
+**Scope limitation (parameters only):** Codes in this repository are compared strictly by code parameters `[[n, k, d]]`, check weight, and `k d² / n`. No syndrome-extraction circuit, hardware layout, decoding algorithm, or circuit-level threshold performance is claimed.
 
 ---
 
@@ -39,14 +41,14 @@ python3 -O verify.py --code new_196_10_21 --sym-mode 1
 
 | Code | Group `G` | `k d² / n` | Exact `d_Z / d_X` | Shortest Prior Weight ≤ 6 CSS Comparator (`k ≥ n/7`, `d' ≥ d`) |
 | :--- | :--- | :---: | :---: | :--- |
-| **`[[168, 24, 10]]`** | `C_12` | **14.29** | `10 / 10` | `[[196, 28, 10]]` (board; previously UB-only, certified exact here) |
-| **`[[252, 36, 12]]`** | `C_18` | **20.57** | `12 / 12` | `[[322, 46, 12]]` (T. Keller; `3×` IBM Gross logicals at `d = 12`) |
+| **`[[168, 24, 10]]`** | `C_12` | **14.29** | `10 / 10` | `[[196, 28, 10]]` (board: `upper_bound` at `aed6bc66`, certified exact here) |
+| **`[[252, 36, 12]]`** | `C_18` | **20.57** | `12 / 12` | `[[322, 46, 12]]` (T. Keller; `3×` Gross `k` at `d = 12`, parameter comparison only) |
 | **`[[350, 50, 13]]`** | `C_25` | **24.14** | `13 / 13` | `[[434, 62, 13]]` (T. Keller) |
 | **`[[448, 64, 14]]`** | `C_32`, `Q_32`, `C_4.D_8` | **28.00** | `14 / 14` | `[[518, 74, 14]]` (T. Keller) |
-| **`[[546, 78, 15]]`** | `C_39` | **32.14** | `15 / 15` | `[[700, 100, 15]]` (board; certified exact here) |
-| **`[[644, 92, 16]]`** | `C_46` | **36.57** | `16 / 16` | None with `n ≤ 800` (`[[938, 134, 16]]` on board, certified exact here) |
+| **`[[546, 78, 15]]`** | `C_39` | **32.14** | `15 / 15` | `[[700, 100, 15]]` (board: UB at snapshot, since confirmed exact by board certifier) |
+| **`[[644, 92, 16]]`** | `C_46` | **36.57** | `16 / 16` | None with `k ≥ n/7` and `n ≤ 800` (`[[938, 134, 16]]` on board: UB at snapshot, since confirmed exact by board certifier); no code in the 4,385-code w≤6 set reaches `36.57` |
 
-*Scope note (check weight ≤ 6):* All comparisons above are strictly among CSS codes of **check weight ≤ 6** (weight-8 codes in QECDB dominate these parameters). In Phase C (orders `32..47`), 22 of 23 certified entries (15 parameter triples) are strictly new against every exact and upper-bound comparator at check weight ≤ 6; against six estimate-status literature points (including one 2015 hyperbolic code `[[126, 44, ~4]]` whose direct sums cannot be excluded without an upper bound), novelty holds at nominal values only.
+*Scope note (check weight ≤ 6):* All comparisons above are strictly among CSS codes of **check weight ≤ 6** (weight-8 codes in QECDB dominate these parameters), and compare code parameters `[[n, k, d]]` and `k d² / n` only (no circuit-level or decoding performance is claimed). Across **all 39 new weight-6 codes** (30 distinct triples across orders `9..47`), every code is strictly new against every exact and upper-bound comparator in the 4,385-code CSS + 95-code non-CSS comparison set and QECDB weight ≤ 6 subset; against six estimate-status literature points (including one 2015 hyperbolic code `[[126, 44, ~4]]` whose uncertified distance has no upper bound and which has `n' ≤ n, k' ≥ k` for 13 of the 15 earlier triples), novelty holds at nominal values only.
 
 ### 2. Selected CSS Check Weight ≤ 8 Frontier Codes (`n = 112..196`)
 
