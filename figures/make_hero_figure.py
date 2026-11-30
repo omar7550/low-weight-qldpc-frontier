@@ -835,8 +835,8 @@ def captions(cv: Canvas, w6: W6, w8: W8) -> None:
     assert cv.ink(capl)[2] < HR0 - 40 and cv.ink(capr)[2] < MX1
     f1 = ("New: no code or direct sum of codes in the comparison set has n′ ≤ n, k′ ≥ k and d′ ≥ d; confirmed "
           "against exact and upper-bound distances, at nominal values against estimated or stated ones "
-          f"({w6.n_uncertain} entries at check weight ≤ 6, {w8.nominal_only} at ≤ 8). Board [[700,100,≤15]]: "
-          "d = 15 proved here.")
+          f"({w6.n_uncertain} entries at check weight ≤ 6, {w8.nominal_only} at ≤ 8). Board [[700,100,15]]: "
+          "d = 15 confirmed here.")
     f2_ = (f"Gold rings: no confirmed dominator at any check weight or code type; the other {len(w8.ours) - len(w8.gold)} "
            "weight-8 codes have confirmed dominators, all heavier (weight > 8) or non-CSS. Data: arXiv:2610.13880 "
            "codes and literature set, qLDPC challenge board, T. Keller, Bravyi et al. (Nature 2024), QECDB.")
