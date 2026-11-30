@@ -58,6 +58,11 @@ w6_phased,pp6_700_100_16_tkm_d_SG50_2_8,new_frontier,700,100,16,16,6,36.5714,256
 w6_phased,pp6_714_102_16_tkm_d_SG51_1,new_frontier,714,102,16,16,6,36.5714,256/7,C51,data/matrices/w6_phased/pp6_714_102_16_tkm_d_SG51_1.txt,edc75985e281cdf731869f907f5c957adf1fb22dcb5f233e68083c4af94541d4
 w6_phased,pp6_728_104_16_tkm_d_SG52_1,new_frontier,728,104,16,16,6,36.5714,256/7,C13 : C4,data/matrices/w6_phased/pp6_728_104_16_tkm_d_SG52_1.txt,34a4425bdd8bc8864f0f11b38991ee8664fe188e786d0b1e19cc28c73b03aa3d
 w6_phased,pp6_728_104_16_tkm_d_SG52_2,new_frontier,728,104,16,16,6,36.5714,256/7,C52,data/matrices/w6_phased/pp6_728_104_16_tkm_d_SG52_2.txt,9123e843d46093fa0393c9be60a1688865dcaf6064be5ac70337b8b09f8d93bf
+w6_phasee,pp6_742_106_16_tkm_d_SG53_1,new_frontier,742,106,16,16,6,36.5714,256/7,C53,data/matrices/w6_phasee/pp6_742_106_16_tkm_d_SG53_1.txt,0cc3a00fbb05587219bca9d62e4898f3fa78e612f5ea95e105a74f9047530939
+w6_phasee,pp6_756_108_16_tkm_d_SG54_2,new_frontier,756,108,16,16,6,36.5714,256/7,C54,data/matrices/w6_phasee/pp6_756_108_16_tkm_d_SG54_2.txt,1aa8c6d1ab919868cd0a018e5f008d80f3ed6e7750b7e3e6503843f8c4c94464
+w6_phasee,pp6_756_108_16_tkm_d_SG54_4,new_frontier,756,108,16,16,6,36.5714,256/7,C9 x S3,data/matrices/w6_phasee/pp6_756_108_16_tkm_d_SG54_4.txt,2d416bf8c306a38818c6ca3c1298961d1b57dfcd3ac2cf597fb52d5219acda0b
+w6_phasee,pp6_770_110_16_tkm_d_SG55_2,new_frontier,770,110,16,16,6,36.5714,256/7,C55,data/matrices/w6_phasee/pp6_770_110_16_tkm_d_SG55_2.txt,1ec33c1173046324b55001d7bd7dd7e1f65d603a4d461f359efa6aaa5a3b05ec
+w6_phasee,pp6_784_112_17_tkm_d_SG56_1,new_frontier,784,112,17,17,6,41.2857,289/7,C7 : C8,data/matrices/w6_phasee/pp6_784_112_17_tkm_d_SG56_1.txt,ce06f76427d3d56d28cbd9efca1125cc78d1e679601b21ff580ff2a4974e85a1
 w8_frontier,lee_64_18_8,baseline_exact_cert,64,18,8,8,8,18.0000,18/1,C4 x C4 x C2,data/matrices/w8/lee_64_18_8.txt,452862bc291fae1afce62ef299aab32c71335e4e94b227bbe907e8cb5cba0128
 w8_frontier,lee_120_18_12,baseline_exact_cert,120,18,12,12,8,21.6000,108/5,C30 x C2,data/matrices/w8/lee_120_18_12.txt,784c4f71242994b0ab9922eb8a8101b08d63be41dcfc947f942bc4b512197aeb
 w8_frontier,lee_146_18_14,baseline_exact_cert,146,18,14,14,8,24.1644,1764/73,C73,data/matrices/w8/lee_146_18_14.txt,57f203f769a75d5c3513918ae2182d4f678bd55abe159da93155bc04e134857c
