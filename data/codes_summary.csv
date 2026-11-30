@@ -1,0 +1,75 @@
+family,code_id,status,n,k,d_Z,d_X,max_check_weight,kd2_over_n,kd2_over_n_exact,group,matrix_relpath,input_sha256
+w6_phaseb,pp6_126_18_8_tkm_a_C9,new_frontier,126,18,8,8,6,9.1429,64/7,C9,data/matrices/w6_phaseb/pp6_126_18_8_tkm_a_C9.txt,f4f9c2892f5ad58bf114639d9704550b33bd693d8aa6fb91dce40ca8e420260c
+w6_phaseb,pp6_140_20_9_tkm_d_C10,new_frontier,140,20,9,9,6,11.5714,81/7,C10,data/matrices/w6_phaseb/pp6_140_20_9_tkm_d_C10.txt,b8b934efcf6b72375342cdf88f0be0066feba5a9adc0b30e3ef3f0f75709d11c
+w6_phaseb,pp6_154_22_9_tkm_a_C11,new_frontier,154,22,9,9,6,11.5714,81/7,C11,data/matrices/w6_phaseb/pp6_154_22_9_tkm_a_C11.txt,0ea5923c84fe65c1f6a6b5c7870155e8bc03a588defdb5ac559cfc935c2848c2
+w6_phaseb,pp6_168_24_10_tkm_c_C12,new_frontier,168,24,10,10,6,14.2857,100/7,C12,data/matrices/w6_phaseb/pp6_168_24_10_tkm_c_C12.txt,acf61bc585b58965beff0df6fba754b0ae9306bf933d019f606cf31e976db12c
+w6_phaseb,pp6_182_26_10_tkm_c_C13,new_frontier,182,26,10,10,6,14.2857,100/7,C13,data/matrices/w6_phaseb/pp6_182_26_10_tkm_c_C13.txt,bdbd21bca6af177bb4e142650b3d3195c06b04653ffad65b9bc93cd66b63ba97
+w6_phaseb,pp6_210_30_10_tkm_a_C15,new_frontier,210,30,10,10,6,14.2857,100/7,C15,data/matrices/w6_phaseb/pp6_210_30_10_tkm_a_C15.txt,36c12863484c1c35bd051d25175c446e0f89ef491662d5cc97a7ef0fa3e9653e
+w6_phaseb,pp6_224_32_10_tkm_a_C16,new_frontier,224,32,10,10,6,14.2857,100/7,C16,data/matrices/w6_phaseb/pp6_224_32_10_tkm_a_C16.txt,4a1c45a03355473e00cd2ab357f74a1c39d78d001d8f6920e446bdb4003339d4
+w6_phaseb,pp6_224_32_10_tkm_a_C4_C4,new_frontier,224,32,10,10,6,14.2857,100/7,C4:C4,data/matrices/w6_phaseb/pp6_224_32_10_tkm_a_C4_C4.txt,4096569e52dabc353fdd7bc40662623bc0f1085b9ac795f592f6f59b3d573722
+w6_phaseb,pp6_238_34_10_tkm_a_C17,new_frontier,238,34,10,10,6,14.2857,100/7,C17,data/matrices/w6_phaseb/pp6_238_34_10_tkm_a_C17.txt,52495a13103e2c30478294d4878fa262e4f1b23b3361877e729ac91f2bf80f4f
+w6_phaseb,pp6_252_36_12_tkm_c_C18,new_frontier,252,36,12,12,6,20.5714,144/7,C18,data/matrices/w6_phaseb/pp6_252_36_12_tkm_c_C18.txt,48616cef5ad080d56271344f125db4d2524d35f2dd1cc1eb447b6b890ea24605
+w6_phaseb,pp6_266_38_11_tkm_a_C19,new_frontier,266,38,11,11,6,17.2857,121/7,C19,data/matrices/w6_phaseb/pp6_266_38_11_tkm_a_C19.txt,be53b4ae837e2e9f8fc02250a66a335c056fde7ce80841f198a8139ef30e2956
+w6_phaseb,pp6_280_40_12_tkm_c_C2xC10,new_frontier,280,40,12,12,6,20.5714,144/7,C2xC10,data/matrices/w6_phaseb/pp6_280_40_12_tkm_c_C2xC10.txt,83dbe1d15d404f4c56bc89b4eb16d7de72dedc4595c4a1bef092e284302dc48c
+w6_phaseb,pp6_294_42_12_tkm_c_C21,new_frontier,294,42,12,12,6,20.5714,144/7,C21,data/matrices/w6_phaseb/pp6_294_42_12_tkm_c_C21.txt,9c6413ac7b1e57111e81a2ad9bcf71c5a3eb93d59cd84ff031f3d7e5c3bd8d02
+w6_phaseb,pp6_308_44_12_tkm_b_C22,new_frontier,308,44,12,12,6,20.5714,144/7,C22,data/matrices/w6_phaseb/pp6_308_44_12_tkm_b_C22.txt,0556cfe24f522633a6b95d926d2ce42869987665a24ed976503c3cb7829a8da4
+w6_phaseb,pp6_336_48_12_tkm_a_C24,new_frontier,336,48,12,12,6,20.5714,144/7,C24,data/matrices/w6_phaseb/pp6_336_48_12_tkm_a_C24.txt,d1f43344547565003d755d3c04de554332dea61874a43683bc8d3a53086461cd
+w6_phaseb,pp6_336_48_12_tkm_c_SL23,new_frontier,336,48,12,12,6,20.5714,144/7,"SL(2,3)",data/matrices/w6_phaseb/pp6_336_48_12_tkm_c_SL23.txt,120941759b9ad5c0c49279edabbb4e3abb0d541bd7aed51e0ec4ee04cea5a392
+w6_phaseb,pp6_350_50_13_tkm_d_C25,new_frontier,350,50,13,13,6,24.1429,169/7,C25,data/matrices/w6_phaseb/pp6_350_50_13_tkm_d_C25.txt,5dc5349a04a6b9476f78aa89e2ab479ff3ed07bff42e2441ed45b80562eb8bd7
+w6_phaseb,board_196_28_10,baseline_exact_cert,196,28,10,10,6,14.2857,100/7,C14,data/matrices/w6_phaseb/board_196_28_10.txt,34970faf0310b91e4277cd8d53411225a54fb160180e397afff69216f1e74f4c
+w6_phasec,pp6_448_64_14_tkm_d_SG32_1,new_frontier,448,64,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_448_64_14_tkm_d_SG32_1.txt,5bc069c771e97a5f8a7b3c6ee1c50791dfe91f414a4e990ca2d79b1f7cee9433
+w6_phasec,pp6_448_64_14_tkm_d_SG32_1_1,new_frontier,448,64,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_448_64_14_tkm_d_SG32_1_1.txt,ebd114ae00315e8cdf95e14634bf307207b2931794199b4d8111d3403e3a96e5
+w6_phasec,pp6_448_64_14_tkm_d_SG32_15,new_frontier,448,64,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_448_64_14_tkm_d_SG32_15.txt,b4c5afca25d048363e12f138164946eab25b1d773c09eb8be2410b1f2337c9a2
+w6_phasec,pp6_448_64_14_tkm_d_SG32_20,new_frontier,448,64,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_448_64_14_tkm_d_SG32_20.txt,6f139088672bde19d82ef6b52a3779c3da64f537f8ad15d94a4e6bba5491d755
+w6_phasec,pp6_546_78_15_tkm_d_SG39_2,new_frontier,546,78,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_546_78_15_tkm_d_SG39_2.txt,db6650a86d94888348efc527fcb24ed3625e7df10a59299ed8105bf9a858706a
+w6_phasec,pp6_644_92_16_tkm_d_SG46_2,new_frontier,644,92,16,16,6,36.5714,256/7,,data/matrices/w6_phasec/pp6_644_92_16_tkm_d_SG46_2.txt,3a121e5110b42aa4599f95d62740c88f85b7c8ec0601158695cbf657ba02f542
+w6_phasec,pp6_462_66_14_tkm_d_SG33_1,new_frontier,462,66,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_462_66_14_tkm_d_SG33_1.txt,2fb19f23f7cdecd8c44d56fcdea6fd13f4935d86691a6982e6b9582cd151816e
+w6_phasec,pp6_476_68_14_tkm_d_SG34_2,new_frontier,476,68,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_476_68_14_tkm_d_SG34_2.txt,48d90d79a5c05c402a98193769d0511bc430a34555b567c7e7f25f22876dcbae
+w6_phasec,pp6_490_70_14_tkm_d_SG35_1,new_frontier,490,70,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_490_70_14_tkm_d_SG35_1.txt,242862a92fdad6fa5892ea01db8101751242dab6cadf0d678c9a82b513d36665
+w6_phasec,pp6_504_72_14_tkm_d_SG36_2,new_frontier,504,72,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_504_72_14_tkm_d_SG36_2.txt,06bdb5e372f9d22d1e8040970417d147779a0c999fc639ea5219d3f46fe3936c
+w6_phasec,pp6_504_72_14_tkm_a_SG36_1,new_frontier,504,72,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_504_72_14_tkm_a_SG36_1.txt,64aa8c986a260f644c8b323f64ad3ca5430fe832ee7eb3588dd64cd25491b19f
+w6_phasec,pp6_518_74_14_tkm_c_SG37_1,baseline_exact_cert,518,74,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_518_74_14_tkm_c_SG37_1.txt,fb13c433729567615ebb2fdc3c5d6751ba6b660626f701bc0c6320846bd86a4c
+w6_phasec,pp6_532_76_14_tkm_b_SG38_2,new_frontier,532,76,14,14,6,28.0000,28/1,,data/matrices/w6_phasec/pp6_532_76_14_tkm_b_SG38_2.txt,366d8073fb6eb1d8b52e2ba373fa64f93b096407792a8fab891ce8c323e519ce
+w6_phasec,pp6_560_80_15_tkm_d_SG40_2,new_frontier,560,80,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_560_80_15_tkm_d_SG40_2.txt,50653674117167667b6d328c1fc89f7b3ad966d56d93b5990150e2624db32828
+w6_phasec,pp6_560_80_15_tkm_d_SG40_10,new_frontier,560,80,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_560_80_15_tkm_d_SG40_10.txt,022ef59512b0356028bcbaaff3202593ed0594c5ea124b0aa8dac4cd9e6e70a9
+w6_phasec,pp6_574_82_15_tkm_d_SG41_1,new_frontier,574,82,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_574_82_15_tkm_d_SG41_1.txt,4474c4d200cd0de47d7755749e4961b8161789e47d2c3cd854dd513ca3e24728
+w6_phasec,pp6_588_84_15_tkm_d_SG42_6,new_frontier,588,84,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_588_84_15_tkm_d_SG42_6.txt,39b6934f8680a3539df8f0d02d27ee8ec85d39083492c0aa757c64d46a462e87
+w6_phasec,pp6_588_84_15_tkm_d_SG42_3,new_frontier,588,84,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_588_84_15_tkm_d_SG42_3.txt,fdc7812e2537cc93ed47b1425a917d4188a1e17dac9173c2d0772f0b3f42103b
+w6_phasec,pp6_602_86_15_tkm_d_SG43_1,new_frontier,602,86,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_602_86_15_tkm_d_SG43_1.txt,8aa1ac613d0c7a9dc6c47b539b024d577df0713b9c69692bef822e9486870ded
+w6_phasec,pp6_616_88_15_tkm_d_SG44_2,new_frontier,616,88,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_616_88_15_tkm_d_SG44_2.txt,76c64e90bee2536f238261ceeb36d33ab64aadb8909eaea12cadb5d6507230d7
+w6_phasec,pp6_616_88_15_tkm_d_SG44_1,new_frontier,616,88,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_616_88_15_tkm_d_SG44_1.txt,2869a38b4f3ec48f87ca41c01fd85cec3077c6e0b9f63f0dde42b8d54ddeb419
+w6_phasec,pp6_630_90_15_tkm_d_SG45_1,new_frontier,630,90,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_630_90_15_tkm_d_SG45_1.txt,22cbffdb111cb2399cca29c389df5d7d7c414dc7bc3dc022964c0235150c87de
+w6_phasec,pp6_658_94_15_tkm_d_SG47_1,new_frontier,658,94,15,15,6,32.1429,225/7,,data/matrices/w6_phasec/pp6_658_94_15_tkm_d_SG47_1.txt,39f3b2201f42e5220750e2d69dbf23d84d7b8f6d89dd7376a7db25c73e179820
+w8_frontier,lee_64_18_8,baseline_exact_cert,64,18,8,8,8,18.0000,18/1,C4 x C4 x C2,data/matrices/w8/lee_64_18_8.txt,452862bc291fae1afce62ef299aab32c71335e4e94b227bbe907e8cb5cba0128
+w8_frontier,lee_120_18_12,baseline_exact_cert,120,18,12,12,8,21.6000,108/5,C30 x C2,data/matrices/w8/lee_120_18_12.txt,784c4f71242994b0ab9922eb8a8101b08d63be41dcfc947f942bc4b512197aeb
+w8_frontier,lee_146_18_14,baseline_exact_cert,146,18,14,14,8,24.1644,1764/73,C73,data/matrices/w8/lee_146_18_14.txt,57f203f769a75d5c3513918ae2182d4f678bd55abe159da93155bc04e134857c
+w8_frontier,lee_132_8_16,baseline_exact_cert,132,8,16,16,8,15.5152,512/33,C11 x S3,data/matrices/w8/lee_132_8_16.txt,ba6601bbf10c5bd086a063a5b5c295d0c4385cb75749045f5ec7a338ac3b14fc
+w8_frontier,new_112_14_12,new_frontier,112,14,12,12,8,18.0000,18/1,C28 x C2,data/matrices/w8/new_112_14_12.txt,74de623f2310db391098dd1caee02104cc71df33f22d7ea5502b3e92b0fcb9cf
+w8_frontier,new_112_18_10,new_frontier,112,18,10,10,8,16.0714,225/14,C28 x C2,data/matrices/w8/new_112_18_10.txt,7e9eb4921059fcdc5cf60fa68b1f607f3de325e572c5b95fc6f3901dca4da068
+w8_frontier,new_114_6_15,new_frontier,114,6,15,15,8,11.8421,225/19,C57,data/matrices/w8/new_114_6_15.txt,8b206a50572875b00d5f4cc1e8105b3902181bc564eb9b5e2ae9cd6af53148fe
+w8_frontier,new_120_6_16,new_frontier,120,6,16,16,8,12.8000,64/5,C30 x C2,data/matrices/w8/new_120_6_16.txt,f382e9e3048f1f75e8835192c9952dbbb9193cb357a6612da5801f7cb1ac19d9
+w8_frontier,new_120_8_15,new_frontier,120,8,15,15,8,15.0000,15/1,C60,data/matrices/w8/new_120_8_15.txt,4d8f5fd9bfda0097939fe35ac41bed8444852e617b6f4975eafe7fc70d562cba
+w8_frontier,new_120_22_10,new_frontier,120,22,10,10,8,18.3333,55/3,C30 x C2,data/matrices/w8/new_120_22_10.txt,7d5acb6d52f3533e310a97b95e8011e3f02873987f8a4384c0045dec1425d495
+w8_frontier,new_128_8_16,new_frontier,128,8,16,16,8,16.0000,16/1,C4 x C4 x C4,data/matrices/w8/new_128_8_16.txt,5445239c2a33d3644beb895d09171748c64e3e59b438e098bd6860894df79f8e
+w8_frontier,new_128_20_12,new_frontier,128,20,12,12,8,22.5000,45/2,(C8 : C2) : C4,data/matrices/w8/new_128_20_12.txt,440d1f00ff78c26be1d61c025d725c507b1278ea543e369f9aee05b2a2ce05a7
+w8_frontier,new_136_6_17,new_frontier,136,6,17,17,8,12.7500,51/4,C68,data/matrices/w8/new_136_6_17.txt,7f4ff501548c32a49d2d8278f2f9ac899451570fd124f96b2f32d6c560d52c1b
+w8_frontier,new_144_6_18,new_frontier,144,6,18,18,8,13.5000,27/2,C24 x C3,data/matrices/w8/new_144_6_18.txt,4a1ef765362c964cf1ab64ea193f3bca17897d1e14374cfbd4e1220ef5dbbbe5
+w8_frontier,new_144_8_17,new_frontier,144,8,17,17,8,16.0556,289/18,C36 x C2,data/matrices/w8/new_144_8_17.txt,91ffd304a51a1b033ce0f97dfdccd928f23f800638c8b31b0928865a098694fe
+w8_frontier,new_150_10_17,new_frontier,150,10,17,17,8,19.2667,289/15,C75,data/matrices/w8/new_150_10_17.txt,773df52d4aaa8d78646f359f4b562c14a2ba26184230b00ecde3dcd375868faa
+w8_frontier,new_154_8_18,new_frontier,154,8,18,18,8,16.8312,1296/77,C77,data/matrices/w8/new_154_8_18.txt,af30d82189373fe453f36cd39524e54486880a185603e0f394cab519db2ee0d8
+w8_frontier,new_160_6_19,new_frontier,160,6,19,19,8,13.5375,1083/80,C80,data/matrices/w8/new_160_6_19.txt,237b2616f7c544c5bb9448663942dfd895b68a6acd488a312d0d5aa58047c7c5
+w8_frontier,new_160_10_18,new_frontier,160,10,18,18,8,20.2500,81/4,C40 x C2,data/matrices/w8/new_160_10_18.txt,f0904ea0ca9af1b80c21804287400adaf42de461c88fe01593b61606e6dc6bee
+w8_frontier,new_168_8_19,new_frontier,168,8,19,19,8,17.1905,361/21,C84,data/matrices/w8/new_168_8_19.txt,619c53184a6fe8dc1a20897f010c98916c4e85ab492920db4c89310466b0a732
+w8_frontier,new_168_12_18,new_frontier,168,12,18,18,8,23.1429,162/7,C42 x C2,data/matrices/w8/new_168_12_18.txt,360371fe1e05d5f177b5b19a017a5045e3d384b9d45bcb2fa353482edf048dc0
+w8_frontier,new_168_22_12,new_frontier,168,22,12,12,8,18.8571,132/7,C42 x C2,data/matrices/w8/new_168_22_12.txt,8a30922649a659f4678e183063a28d0872dc32639dd1682d9befab89b0183713
+w8_frontier,new_176_6_20,new_frontier,176,6,20,20,8,13.6364,150/11,C22 x C2 x C2,data/matrices/w8/new_176_6_20.txt,715b4acde01831f78aa39a5eca34ecbc8813352772ce0afa1283e7dae6f17d51
+w8_frontier,new_180_6_20,new_frontier,180,6,20,20,8,13.3333,40/3,C15 x S3,data/matrices/w8/new_180_6_20.txt,91966e15b2175476aab70498aaf8d110a0010d501e6f54c3c81b3d3970718d68
+w8_frontier,new_180_8_20,new_frontier,180,8,20,20,8,17.7778,160/9,C30 x C3,data/matrices/w8/new_180_8_20.txt,3aed8e1734e9d68a5222204e20efdcf9078c03cdcd85a992fd0b606c7d938847
+w8_frontier,new_180_14_18,new_frontier,180,14,18,18,8,25.2000,126/5,C30 x C3,data/matrices/w8/new_180_14_18.txt,73c601180482ea535c973fad7314645116a9d8ca5a987786202139e99c814543
+w8_frontier,new_186_6_21,new_frontier,186,6,21,21,8,14.2258,441/31,C93,data/matrices/w8/new_186_6_21.txt,c46ce443d14c6bc068f5f2af73e6dbf4997450723d815c7756fd224511dfec81
+w8_frontier,new_192_8_21,new_frontier,192,8,21,21,8,18.3750,147/8,C96,data/matrices/w8/new_192_8_21.txt,9ebada894c9f6217f6ff9b345ab1bd3abd12c2a75930e5a64a23e4f91d0dd147
+w8_frontier,new_192_12_20,new_frontier,192,12,20,20,8,25.0000,25/1,C24 x C4,data/matrices/w8/new_192_12_20.txt,0fbfb81ebcaa1421ad2e33ebaf5c34b18d301c97dc5a3fda19ca4eda6b7b4176
+w8_frontier,new_192_16_18,new_frontier,192,16,18,18,8,27.0000,27/1,C24 x C4,data/matrices/w8/new_192_16_18.txt,1878c515002605b9b75e6fe2edee01aef0071a879be1f3f52aade9548e787cfb
+w8_frontier,new_192_26_14,new_frontier,192,26,14,14,8,26.5417,637/24,C3 x ((C4 x C2 x C2) : C2),data/matrices/w8/new_192_26_14.txt,06d2ad0a2cc41a04c88056391d8742939576f0c3d449bb8b35f14206d5deac82
+w8_frontier,new_192_28_12,new_frontier,192,28,12,12,8,21.0000,21/1,C6 x ((C4 x C2) : C2),data/matrices/w8/new_192_28_12.txt,55d0e99dec47ce7353d81f41499cc8c652595108daa878916f43a9a704c00fe9
+w8_frontier,new_196_10_21,new_frontier,196,10,21,21,8,22.5000,45/2,C98,data/matrices/w8/new_196_10_21.txt,02b3a166f2a1c5dcfc1fd2182b364371dc165e1103c32394013b3f2a4861bcfc
