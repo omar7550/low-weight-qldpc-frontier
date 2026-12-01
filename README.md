@@ -2,9 +2,9 @@
 
 ![Exact-Certified Low-Weight CSS qLDPC Frontier](figures/qldpc_frontier_hero.png)
 
-Self-contained matrices, exact distance certificates, and a standalone C11 + Python verifier for **91 newly exact-certified low-weight CSS quantum LDPC codes** across **68 distinct new `[[n, k, d]]` parameter triples** (plus 6 exact-certified published baselines/leaderboard codes, **97 certified codes total**):
+Self-contained matrices, exact distance certificates, and a standalone C11 + Python verifier for **92 newly exact-certified low-weight CSS quantum LDPC codes** across **69 distinct new `[[n, k, d]]` parameter triples** (plus 6 exact-certified published baselines/leaderboard codes, **98 certified codes total**):
 
-1. **Check Weight ≤ 6 CSS Frontier (`n = 126..784`, `d = 8..17`):** Classification of group lifts across **all 267 finite groups of order 9 to 55** (complete census of every GAP SmallGroups isomorphism type: 2,957,745 lifts across all 184 groups of orders 9 to 47 in Phases B–C, 1,871,219 lift classes across all 65 groups of orders 48 to 52 in Phase D, and 1,000,016 lift classes across all 18 groups of orders 53 to 55 in Phase E; plus partial screening of orders 56 and 57, where `SmallGroup(56,2) = C56` and `SmallGroup(57,2) = C57` are not yet screened — screen results, not certificates) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **62 new exact-certified weight-6 CSS codes** spanning **39 new distinct `[[n, k, d]]` triples** — 39 codes across 30 triples at orders 9–47 led by **`[[644, 92, 16]]`** (`k d² / n = 36.57`, `3.05×` the `k d² / n = 12.00` parameter score of IBM Gross `[[144, 12, 12]]`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`); **18 Phase D exact-certified `d = 16` codes** (`k d² / n = 256/7 ≈ 36.57`) across **5 new triples** (`[[672, 96, 16]]`..`[[728, 104, 16]]`), where each of the 9 certified `[[700, 100, 16]]` lift classes strictly dominates the board entry `700-100-15`; and **5 Phase E exact-certified codes** across **4 new triples** (`[[742, 106, 16]]` strictly dominating exact board entry `742-106-15`, `[[756, 108, 16]]` ×2, `[[770, 110, 16]]`, and **`[[784, 112, 17]]`** over non-abelian `C7 : C8` with `k d² / n = 289/7 ≈ 41.29`, the first distance-17 code of this series). Also includes independent exact distance confirmations of the leaderboard codes `[[196, 28, 10]]`, `[[700, 100, 15]]`, and `[[938, 134, 16]]` (whose submission files in `codes/` list upper-bound confidence, while the board's own `certs/` certificates already certified all three exact on 2026-11-27) and of T. Keller's `[[518, 74, 14]]`.
+1. **Check Weight ≤ 6 CSS Frontier (`n = 126..798`, `d = 8..17`):** Complete census of group lifts across **all 282 finite groups of order 9 to 57** (every GAP SmallGroups isomorphism type, 1,128 `(template, group)` records: 2,957,745 lifts across all 184 groups of orders 9 to 47 in Phases B–C, 1,871,219 lift classes across all 65 groups of orders 48 to 52 in Phase D, 1,000,016 lift classes across all 18 groups of orders 53 to 55 in Phase E, and 986,255 lift classes across all 15 groups of orders 56 to 57 completed in Phase F — screen results, not certificates) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **63 new exact-certified weight-6 CSS codes** spanning **40 new distinct `[[n, k, d]]` triples** — 39 codes across 30 triples at orders 9–47 led by **`[[644, 92, 16]]`** (`k d² / n = 36.57`, `3.05×` the `k d² / n = 12.00` parameter score of IBM Gross `[[144, 12, 12]]`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`); **18 Phase D exact-certified `d = 16` codes** (`k d² / n = 256/7 ≈ 36.57`) across **5 new triples** (`[[672, 96, 16]]`..`[[728, 104, 16]]`), where each of the 9 certified `[[700, 100, 16]]` lift classes strictly dominates the board entry `700-100-15`; **5 Phase E exact-certified codes** across **4 new triples** (`[[742, 106, 16]]` strictly dominating exact board entry `742-106-15`, `[[756, 108, 16]]` ×2, `[[770, 110, 16]]`, and **`[[784, 112, 17]]`** over non-abelian `C7 : C8` with `k d² / n = 289/7 ≈ 41.29`, the unique screened `d ≥ 17` lift class through order 57); and **1 Phase F exact-certified code** (`[[798, 114, 16]]` over `C57`, `k d² / n = 256/7`) completing the orders 56–57 census. Also includes independent exact distance confirmations of the leaderboard codes `[[196, 28, 10]]`, `[[700, 100, 15]]`, and `[[938, 134, 16]]` (whose submission files in `codes/` list upper-bound confidence, while the board's own `certs/` certificates already certified all three exact on 2026-11-27) and of T. Keller's `[[518, 74, 14]]`.
 2. **CSS Check Weight ≤ 8 Frontier (`n = 112..196`, `d = 10..21`):** Two-block group-algebra screen across **all 791 finite groups of order 51 to 100**, yielding **29 new points on the CSS check-weight ≤ 8 reference frontier** (plus 4 reproduced published baselines), led by **`[[192, 16, 18]]`** (`k d² / n = 27.00`), **`[[192, 26, 14]]`** (`26.54`), **`[[180, 14, 18]]`** (`25.20`), **`[[192, 12, 20]]`** (`25.00`), **`[[128, 20, 12]]`** (`22.50`, highest `k d² / n` in its length range among all CSS weight ≤ 8 codes), **`[[196, 10, 21]]`** (`22.50`), and **`[[192, 8, 21]]`** (`18.38`). **Five codes** (`[[180, 14, 18]]`, `[[192, 12, 20]]`, `[[196, 10, 21]]`, `[[192, 8, 21]]`, `[[186, 6, 21]]`) have **no confirmed dominator of any check weight or code type** in QECDB or the comparison literature.
 
 Every single code has **both `d_Z` and `d_X` proved exact** (`d_Z = d_X = d`) by two independent exhaustive runs (cluster branch-and-bound with machine-verified left-translation orbits and without symmetry; cross-checked by a second independent solver / T. Keller's `exactB`).
@@ -22,16 +22,17 @@ Requirements: Python 3.9+ (standard library only) and a C11 compiler (`cc` / `gc
 ```
 
 This runs in ~5–15 seconds and:
-1. Checks SHA-256 digests of all **97 parity-check matrix files** against the pinned certificates.
-2. Independently recomputes over exact `GF(2)` for all 97 codes: qubit count `n`, exact check weight (`≤ 6` or `≤ 8`), exact CSS commutation `H_X H_Z^T = 0 (mod 2)`, exact `rank(H_X)`, `rank(H_Z)`, logical dimension `k`, automorphism invariance, and exact Z- and X-logical witness validity (`w(v) = d`, zero syndrome, non-stabilizer).
+1. Checks SHA-256 digests of all **98 parity-check matrix files** against the pinned certificates.
+2. Independently recomputes over exact `GF(2)` for all 98 codes: qubit count `n`, exact check weight (`≤ 6` or `≤ 8`), exact CSS commutation `H_X H_Z^T = 0 (mod 2)`, exact `rank(H_X)`, `rank(H_Z)`, logical dimension `k`, automorphism invariance, and exact Z- and X-logical witness validity (`w(v) = d`, zero syndrome, non-stabilizer).
 3. Compiles `src/certify_w6_cluster.c` (`-O3 -std=c11 -Wall -Wextra -Werror`) and executes **live exact exhaustive C11 distance proofs** on six representative codes spanning both weight-6 and weight-8 (`[[168, 24, 10]]`, `[[252, 36, 12]]`, `[[350, 50, 13]]`, `[[112, 14, 12]]`, `[[128, 20, 12]]`, `[[120, 8, 15]]`).
 
-To live-prove any specific code from scratch (including `[[644, 92, 16]]`, `[[700, 100, 16]]`, `[[784, 112, 17]]`, or `[[196, 10, 21]]`, or `--sym-mode 0` for a symmetry-free run):
+To live-prove any specific code from scratch (including `[[644, 92, 16]]`, `[[700, 100, 16]]`, `[[784, 112, 17]]`, `[[798, 114, 16]]`, or `[[196, 10, 21]]`, or `--sym-mode 0` for a symmetry-free run):
 
 ```bash
 python3 -O verify.py --code pp6_448_64_14_tkm_d_SG32_1 --sym-mode 1
 python3 -O verify.py --code pp6_700_100_16_tkm_d_SG50_2 --sym-mode 1
 python3 -O verify.py --code pp6_784_112_17_tkm_d_SG56_1 --sym-mode 1
+python3 -O verify.py --code pp6_798_114_16_tkm_d_SG57_2 --sym-mode 1
 python3 -O verify.py --code new_196_10_21 --sym-mode 1
 ```
 
@@ -120,7 +121,24 @@ python3 -O verify.py --code new_196_10_21 --sym-mode 1
 | 56 | 784 | 13 (12) | 278,504 (incomplete) | - | - | - | - | - | - | - | - | - |
 | 57 | 798 | 2 (1) | 140 (incomplete) | - | - | - | - | - | - | - | - | - |
 
-*`d*`: the largest screened `d` at the order (screen result, not a certificate). Orders 56 and 57 are incomplete (`SmallGroup(56,2) = C56` and `SmallGroup(57,2) = C57` not screened); among the screened groups of order 56, `tkm_d` over `SmallGroup(56,1)` `C7 : C8` attains `d = 17` (certified above).*
+*`d*`: the largest screened `d` at the order (screen result, not a certificate). Phase E left orders 56 and 57 incomplete (`SmallGroup(56,2) = C56` and `SmallGroup(57,2) = C57` not screened); Phase F below completes both groups.*
+
+### 1d. Check Weight ≤ 6 Phase F Extension (Complete Census of Orders `56..57` and `[[798,114,16]]`)
+
+- **Certified (`data/certificates/w6_phasef_exact_distances.json`, `data/certificates/w6_phasef_crosscheck_exactB.json`):** 1 entry with 1 parameter triple: **`[[798,114,16]]`** from 1 lift class of `tkm_d` over `SmallGroup(57,2)` `C57` (`d_X = d_Z = 16`, `k = 2|G| = 114`, `k d^2/n = 256/7`). Proved by two exhaustive runs of `src/certify_w6_cluster.c` (`sym_mode 1` and `sym_mode 0`), and `exactB` (T. Keller's program, pinned source) agrees in 8 of 8 runs. (`pp6_784_112_17_tkm_d_SG56_1` was already certified in Phase E and is not re-proved here.)
+- **Comparison & scope (check weight ≤ 6 only):** `[[798,114,16]]` is new against the exact and upper-bound points of Phase C's comparison set (4,385 CSS points of check weight ≤ 6, `n ≤ 800`, and with the board's 95 non-CSS points) and of the fresh board pin (`unitaryfoundation/qldpc-challenge` at HEAD `43875887d1a48bf4269c63d74020e684a57dd21f`, 2026-12-01T02:28:26Z: 1,364 CSS and 96 stabilizer entries of check weight ≤ 6), including direct sums (confirmed under both submission statuses and certificate tiers; 44 dominated, 1,416 not comparable, 0 equal or dominating). Its `k d^2/n = 256/7` equals that of our own merged board entry `[[644,92,16]]` (`codes/644-92-16.json`, upper bound in submission, exact in certificate tier). Under the pinned literature set's estimate classification, `[[126,44,~4]]` cannot be excluded as a summand of a dominating direct sum (possible or nominal); with the authors' reported distances (`[[126,44,~4]]` `d = 4`, `[[480,24,~8]]` `d = 8` UB, not re-run here), no estimate or lower-bound point can be such a summand, and `[[798,114,16]]` is new against all points of the comparison set. No QECDB class of check weight ≤ 6 (2,977 classes) has equal parameters or is a confirmed or possible dominator (over every check weight, the smallest check weight of a confirmed dominator in QECDB is 8, e.g., `[[472,122,16]]`; outside check weight ≤ 6, the weight-12 CSS code `[[372,130,16]]` dominates it).
+- **Complete census for orders `9..57` (screen results at `dcap = 20`, not certificates):** With `SmallGroup(56,2) = C56` (384,000 lift classes of `tkm_d`, max screened `d = 16`; 6,384 each for `tkm_a`/`b`/`c`, max `13`/`14`/`14`) and `SmallGroup(57,2) = C57` (289,600 lift classes of `tkm_d`, max screened `d = 16`; 4,953 each for `tkm_a`/`b`/`c`, max `13`/`14`/`14`) finished, the census now covers **all 282 finite groups of order 9 to 57** (1,128 `(template, group)` records, counting 27 with no surjective lift and 31 excluded by the rank bound). No further lift class over orders 56 or 57 has screened `d ≥ 17`, so **`[[784,112,17]]` over `SmallGroup(56,1)` `C7 : C8` is the only lift class with screened distance `d ≥ 17` across all orders 9 to 57**.
+
+| code | `[[n,k,d]]` | template | group | generator values | `k d^2/n` | role | exhausted nodes (`w < d`), `sym_mode 1` | exhausted nodes (`w < d`), `sym_mode 0` | `exactB` runs, agree |
+|---|---|---|---|---|---|---|---|---|---|
+| `pp6_798_114_16_tkm_d_SG57_2` | `[[798,114,16]]` | `tkm_d` | `SmallGroup(57,2)` `C57` | `1, 2, 34, 36` | `256/7` | representative of `d*(57) = 16` | 621,391,891 | 21,864,631,575 | 8, True |
+
+**Complete orders `56..57` census summary (screen results at `dcap = 20`, not certified; combining Phase E and Phase F):**
+
+| order | `n` | groups (with all four records) | lift classes | `d*` | `tkm_a` | `tkm_b` | `tkm_c` | `tkm_d` | best abelian / non-abelian | lift classes with `d*` | attained by | lift classes with `d >= 17` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 56 | 784 | 13 (13) | 681,656 | **17** | 15 | 14 | 14 | 17 | 16 / 17 | 1 | 1 of `tkm_d` over `SmallGroup(56,1)` `C7 : C8` | 1 |
+| 57 | 798 | 2 (2) | 304,599 | **16** | 13 | 14 | 14 | 16 | 16 / 12 | 327 | 327 of `tkm_d` over `SmallGroup(57,2)` `C57` | 0 |
 
 ### 2. Selected CSS Check Weight ≤ 8 Frontier Codes (`n = 112..196`)
 
@@ -139,7 +157,7 @@ python3 -O verify.py --code new_196_10_21 --sym-mode 1
 
 *Scope note (CSS check weight ≤ 8):* These 29 codes are new Pareto-frontier points among the **7,029 reference CSS codes of check weight ≤ 8 and `n ≤ 200`** (checked against QECDB `36,772`-record snapshot, Bicycle Race literature v8, and the live Unitary Foundation qLDPC Challenge leaderboard through commit `aed6bc66` on 2026-11-30; nominal-only against 7 entries without distance upper bounds). They are **not** 29 unconstrained `k d² / n` score records: only `[[128, 20, 12]]` holds the highest `k d² / n` for its length range (and `[[112, 14, 12]]` among certified-only comparators). Beyond CSS weight 8, 24 of the 29 have a confirmed dominator among heavier or non-CSS codes (including two dominated by the non-CSS weight-8 `[[148, 39, 12]]`), while the **five ★ codes above have no confirmed dominator of any check weight or code type**. Within our own 29 weight-8 codes, `[[180, 6, 20]]` is dominated by `[[176, 6, 20]]` and `[[180, 8, 20]]`.
 
-Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 97 codes are in [`data/codes_summary.csv`](data/codes_summary.csv) and [`data/codes_summary.json`](data/codes_summary.json).
+Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 98 codes are in [`data/codes_summary.csv`](data/codes_summary.csv) and [`data/codes_summary.json`](data/codes_summary.json).
 
 ---
 
@@ -154,10 +172,10 @@ Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 
 ├── src/
 │   └── certify_w6_cluster.c            # Exact C11 cluster branch-and-bound distance prover
 ├── data/
-│   ├── codes_summary.csv               # All 97 exact-certified codes (CSV)
-│   ├── codes_summary.json              # All 97 codes + Z/X logical witnesses + SHA-256 digests
-│   ├── certificates/                   # Raw audited exact-distance certificate JSONs (Phase B/C/D/E + w8)
-│   └── matrices/                       # All 97 sparse parity-check matrices + automorphisms
+│   ├── codes_summary.csv               # All 98 exact-certified codes (CSV)
+│   ├── codes_summary.json              # All 98 codes + Z/X logical witnesses + SHA-256 digests
+│   ├── certificates/                   # Raw audited exact-distance certificate JSONs (Phase B/C/D/E/F + w8)
+│   └── matrices/                       # All 98 sparse parity-check matrices + automorphisms
 └── figures/
     ├── qldpc_frontier_hero.png         # 2-panel frontier overview figure (2880x1620)
     └── make_hero_figure.py             # Reproducible matplotlib figure script
@@ -174,4 +192,4 @@ This work builds directly on open templates, constructions, and community benchm
 - **H.-K. Lin and L. P. Pryadko**, *Quantum two-block group algebra codes*, Phys. Rev. A 109, 022421 (2024), and the two-block code archive.
 - **N. P. Breuckmann and B. M. Terhal**, *Constructions and noise threshold of hyperbolic surface codes*, arXiv:1506.04029v2 (2015).
 - **G. Lee**, [`gideonlsx/bicycle-race`](https://github.com/gideonlsx/bicycle-race) (arXiv:2610.13880, arXiv:2609.30069), **Z. Liang et al.** (PRX Quantum 2025), **J. N. Eberhardt and V. Steffan** (2024), **N. Aydin et al.** (arXiv:2606.17268), and **Symons** (arXiv:2511.13560).
-- **Unitary Foundation qLDPC Challenge** ([`unitaryfoundation/qldpc-challenge`](https://github.com/unitaryfoundation/qldpc-challenge), checked at `aed6bc66` for Phases B–C/w8, `38e1b95bb3a07abc587cdb1a9e6f0454bca92240` for Phase D, and `5d97ac8bf687299611d3b431311572451057dce9` for Phase E) and **QECDB** ([`qecdb.org`](https://qecdb.org)).
+- **Unitary Foundation qLDPC Challenge** ([`unitaryfoundation/qldpc-challenge`](https://github.com/unitaryfoundation/qldpc-challenge), checked at `aed6bc66` for Phases B–C/w8, `38e1b95bb3a07abc587cdb1a9e6f0454bca92240` for Phase D, `5d97ac8bf687299611d3b431311572451057dce9` for Phase E, and `43875887d1a48bf4269c63d74020e684a57dd21f` for Phase F) and **QECDB** ([`qecdb.org`](https://qecdb.org)).

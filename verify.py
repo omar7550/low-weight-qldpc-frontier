@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 97 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 98 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
 floating-point arithmetic in mathematical checks) plus the bundled C11 exact
@@ -189,6 +189,7 @@ def verify_raw_certificates(summary: dict) -> None:
         "w6_phasec_exact_distances.json",
         "w6_phased_exact_distances.json",
         "w6_phasee_exact_distances.json",
+        "w6_phasef_exact_distances.json",
         "w8_exact_distances.json",
     ):
         cert = json.loads((ROOT / "data/certificates" / fname).read_text(encoding="utf-8"))

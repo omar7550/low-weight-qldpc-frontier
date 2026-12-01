@@ -63,6 +63,7 @@ w6_phasee,pp6_756_108_16_tkm_d_SG54_2,new_frontier,756,108,16,16,6,36.5714,256/7
 w6_phasee,pp6_756_108_16_tkm_d_SG54_4,new_frontier,756,108,16,16,6,36.5714,256/7,C9 x S3,data/matrices/w6_phasee/pp6_756_108_16_tkm_d_SG54_4.txt,2d416bf8c306a38818c6ca3c1298961d1b57dfcd3ac2cf597fb52d5219acda0b
 w6_phasee,pp6_770_110_16_tkm_d_SG55_2,new_frontier,770,110,16,16,6,36.5714,256/7,C55,data/matrices/w6_phasee/pp6_770_110_16_tkm_d_SG55_2.txt,1ec33c1173046324b55001d7bd7dd7e1f65d603a4d461f359efa6aaa5a3b05ec
 w6_phasee,pp6_784_112_17_tkm_d_SG56_1,new_frontier,784,112,17,17,6,41.2857,289/7,C7 : C8,data/matrices/w6_phasee/pp6_784_112_17_tkm_d_SG56_1.txt,ce06f76427d3d56d28cbd9efca1125cc78d1e679601b21ff580ff2a4974e85a1
+w6_phasef,pp6_798_114_16_tkm_d_SG57_2,new_frontier,798,114,16,16,6,36.5714,256/7,C57,data/matrices/w6_phasef/pp6_798_114_16_tkm_d_SG57_2.txt,58df9661ab508952d690050b10d03204e2992765bd8bb2998990eea8742e36b6
 w8_frontier,lee_64_18_8,baseline_exact_cert,64,18,8,8,8,18.0000,18/1,C4 x C4 x C2,data/matrices/w8/lee_64_18_8.txt,452862bc291fae1afce62ef299aab32c71335e4e94b227bbe907e8cb5cba0128
 w8_frontier,lee_120_18_12,baseline_exact_cert,120,18,12,12,8,21.6000,108/5,C30 x C2,data/matrices/w8/lee_120_18_12.txt,784c4f71242994b0ab9922eb8a8101b08d63be41dcfc947f942bc4b512197aeb
 w8_frontier,lee_146_18_14,baseline_exact_cert,146,18,14,14,8,24.1644,1764/73,C73,data/matrices/w8/lee_146_18_14.txt,57f203f769a75d5c3513918ae2182d4f678bd55abe159da93155bc04e134857c

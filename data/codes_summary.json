@@ -1,10 +1,10 @@
 {
   "schema": "low-weight-qldpc-frontier/v1",
   "counts": {
-    "total_certified_codes": 97,
-    "new_frontier_codes": 91,
-    "new_w6_codes": 62,
-    "new_w6_distinct_triples": 39,
+    "total_certified_codes": 98,
+    "new_frontier_codes": 92,
+    "new_w6_codes": 63,
+    "new_w6_distinct_triples": 40,
     "new_w8_codes": 29,
     "baselines_exact_certified": 6
   },
@@ -3399,6 +3399,63 @@
         224,
         254,
         595
+      ]
+    },
+    {
+      "family": "w6_phasef",
+      "code_id": "pp6_798_114_16_tkm_d_SG57_2",
+      "status": "new_frontier",
+      "role": "representative of d*(57) = 16",
+      "n": 798,
+      "k": 114,
+      "d_Z": 16,
+      "d_X": 16,
+      "d": 16,
+      "max_check_weight": 6,
+      "kd2_over_n_exact": "256/7",
+      "kd2_over_n": 36.5714,
+      "group": "C57",
+      "matrix_relpath": "data/matrices/w6_phasef/pp6_798_114_16_tkm_d_SG57_2.txt",
+      "input_sha256": "58df9661ab508952d690050b10d03204e2992765bd8bb2998990eea8742e36b6",
+      "proof_modes": [
+        "sym_mode_0",
+        "sym_mode_1"
+      ],
+      "witness_Z": [
+        0,
+        57,
+        141,
+        84,
+        87,
+        30,
+        284,
+        285,
+        525,
+        258,
+        797,
+        398,
+        113,
+        519,
+        747,
+        177
+      ],
+      "witness_X": [
+        0,
+        57,
+        573,
+        167,
+        206,
+        228,
+        170,
+        399,
+        548,
+        600,
+        770,
+        714,
+        603,
+        398,
+        258,
+        625
       ]
     },
     {
