@@ -1,0 +1,654 @@
+{
+ "schema": "qc-lab/tkm-d-semidirect-analysis/v1",
+ "template": "tkm_d",
+ "templates_sha256": "47daf4c598aaf208d797056b7cb2390cf7107f3d94d8932795c1c408c64e61d8",
+ "abelian_ceiling_sha256": "ce8c47f668b18c6f809ba6b1a1a4534829327f5bed97fb46021876d63310fee8",
+ "generators": [
+  [
+   0,
+   [
+    "Z",
+    4,
+    5
+   ]
+  ],
+  [
+   1,
+   [
+    "Z",
+    5,
+    7
+   ]
+  ],
+  [
+   2,
+   [
+    "Z",
+    5,
+    8
+   ]
+  ],
+  [
+   3,
+   [
+    "Z",
+    5,
+    11
+   ]
+  ]
+ ],
+ "relator_lengths": [
+  10,
+  30,
+  6
+ ],
+ "free_involution_patterns": [
+  [
+   -1,
+   1,
+   1,
+   -1
+  ]
+ ],
+ "involution_patterns": [
+  {
+   "eps": [
+    -1,
+    1,
+    1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    -1,
+    1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     -2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     2,
+     -2,
+     0,
+     2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     2,
+     4,
+     0,
+     -2
+    ],
+    [
+     -2,
+     -12,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     -2,
+     0,
+     2,
+     -2
+    ],
+    [
+     -2,
+     8,
+     2,
+     -6
+    ],
+    [
+     0,
+     -2,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     2,
+     0,
+     0,
+     -2
+    ],
+    [
+     -2,
+     0,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     0,
+     -2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "relator_u_equations": [
+    [
+     -2,
+     4,
+     -2,
+     -2
+    ],
+    [
+     -2,
+     4,
+     -2,
+     -2
+    ],
+    [
+     2,
+     -2,
+     0,
+     2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    1,
+    1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     4,
+     -2,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "identically_free": true
+  },
+  {
+   "eps": [
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     -4,
+     0,
+     6,
+     0
+    ],
+    [
+     2,
+     -2,
+     0,
+     2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -4,
+     4,
+     -4,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     -2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     2,
+     0,
+     -2,
+     2
+    ],
+    [
+     2,
+     4,
+     -2,
+     2
+    ],
+    [
+     0,
+     -2,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     -2,
+     -4,
+     0,
+     2
+    ],
+    [
+     2,
+     4,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     2,
+     -4,
+     2,
+     2
+    ],
+    [
+     -2,
+     4,
+     -2,
+     -2
+    ],
+    [
+     2,
+     -2,
+     0,
+     2
+    ]
+   ],
+   "identically_free": false
+  },
+  {
+   "eps": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "relator_u_equations": [
+    [
+     -2,
+     0,
+     0,
+     2
+    ],
+    [
+     -2,
+     -4,
+     4,
+     2
+    ],
+    [
+     2,
+     0,
+     0,
+     -2
+    ]
+   ],
+   "identically_free": false
+  }
+ ],
+ "metacyclic_free_u_patterns_by_order_k": {
+  "2": [
+   [
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "3": [],
+  "4": [
+   [
+    2,
+    0,
+    0,
+    2
+   ]
+  ],
+  "5": [],
+  "6": [
+   [
+    3,
+    0,
+    0,
+    3
+   ]
+  ]
+ },
+ "ceiling_holonomy_evaluations": {
+  "involution_free": {
+   "eps": [
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "all_nonzero": true,
+   "holonomies": [
+    {
+     "edge": [
+      2,
+      4
+     ],
+     "length": 10,
+     "u_coeffs": [
+      0,
+      2,
+      -4,
+      0
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      1,
+      12
+     ],
+     "length": 8,
+     "u_coeffs": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      12,
+      14
+     ],
+     "length": 12,
+     "u_coeffs": [
+      0,
+      -2,
+      -2,
+      0
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      13,
+      15
+     ],
+     "length": 18,
+     "u_coeffs": [
+      0,
+      2,
+      -4,
+      0
+     ],
+     "nonzero": true
+    }
+   ]
+  },
+  "involution_constrained": {
+   "eps": [
+    1,
+    -1,
+    1,
+    1
+   ],
+   "all_nonzero": true,
+   "holonomies": [
+    {
+     "edge": [
+      2,
+      4
+     ],
+     "length": 10,
+     "u_coeffs": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      1,
+      12
+     ],
+     "length": 8,
+     "u_coeffs": [
+      0,
+      0,
+      4,
+      0
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      12,
+      14
+     ],
+     "length": 12,
+     "u_coeffs": [
+      -2,
+      0,
+      -2,
+      0
+     ],
+     "nonzero": true
+    },
+    {
+     "edge": [
+      13,
+      15
+     ],
+     "length": 18,
+     "u_coeffs": [
+      2,
+      0,
+      -2,
+      0
+     ],
+     "nonzero": true
+    }
+   ]
+  }
+ }
+}

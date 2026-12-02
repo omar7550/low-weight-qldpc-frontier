@@ -1,0 +1,669 @@
+{
+ "schema": "qc-lab/tkm-d-semidirect-ceiling/v1",
+ "template": "tkm_d",
+ "templates_sha256": "47daf4c598aaf208d797056b7cb2390cf7107f3d94d8932795c1c408c64e61d8",
+ "abelian_ceiling_sha256": "ce8c47f668b18c6f809ba6b1a1a4534829327f5bed97fb46021876d63310fee8",
+ "eps": [
+  -1,
+  1,
+  1,
+  -1
+ ],
+ "relators_vanish_in_S": true,
+ "theorem": "Over the universal involution-semidirect quotient S = Z^4 :_eps Z^4 (eps = [-1, 1, 1, -1]) of pi_1(K) for tkm_d, explicit weight-18 vectors c_Z in ker(H_X(S)) and c_X in ker(H_Z(S)) exist with identically zero universal syndrome (22 degree-2 checks each). Under abelianization pi_V: S -> Z^4, the exact symplectic pairing <z16_abelian, pi_V(c_X)> in F_2[Z^4] is a 10-term nonzero polynomial P_X; therefore c_X is nontrivial in F_2[S]^14, and for EVERY finite involution-semidirect lift phi: pi_1(K) -> (C_a :_-1 C_{2b}) x A (eps = [-1, 1, 1, -1]) with pi_ab_*(P_X) != 0 in F_2[G^ab], d_X <= 18 (hence d <= 18).",
+ "sector_Z": {
+  "weight": 18,
+  "touched_checks": 22,
+  "all_touched_checks_degree_2": true,
+  "universal_syndrome_zero": true,
+  "augmentation_support": [
+   1,
+   3,
+   5,
+   6,
+   11,
+   13
+  ],
+  "word_S": [
+   {
+    "col": 0,
+    "u": [
+     0,
+     -2,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     -2,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 0,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 1,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 3,
+    "u": [
+     0,
+     -1,
+     -2,
+     1
+    ],
+    "v": [
+     0,
+     1,
+     2,
+     -1
+    ]
+   },
+   {
+    "col": 5,
+    "u": [
+     0,
+     -1,
+     -2,
+     1
+    ],
+    "v": [
+     0,
+     -1,
+     -2,
+     1
+    ]
+   },
+   {
+    "col": 6,
+    "u": [
+     0,
+     -2,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     -2,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 8,
+    "u": [
+     0,
+     -1,
+     -2,
+     1
+    ],
+    "v": [
+     0,
+     1,
+     2,
+     -1
+    ]
+   },
+   {
+    "col": 8,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 9,
+    "u": [
+     0,
+     -2,
+     -2,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 9,
+    "u": [
+     0,
+     -1,
+     -1,
+     0
+    ],
+    "v": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 10,
+    "u": [
+     -1,
+     -3,
+     -2,
+     1
+    ],
+    "v": [
+     -1,
+     -3,
+     -2,
+     1
+    ]
+   },
+   {
+    "col": 10,
+    "u": [
+     -1,
+     -2,
+     -1,
+     1
+    ],
+    "v": [
+     -1,
+     -2,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 11,
+    "u": [
+     0,
+     -2,
+     -2,
+     1
+    ],
+    "v": [
+     0,
+     -2,
+     -2,
+     1
+    ]
+   },
+   {
+    "col": 11,
+    "u": [
+     0,
+     -1,
+     -2,
+     1
+    ],
+    "v": [
+     0,
+     -1,
+     -2,
+     1
+    ]
+   },
+   {
+    "col": 11,
+    "u": [
+     0,
+     -1,
+     -1,
+     1
+    ],
+    "v": [
+     0,
+     -1,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 12,
+    "u": [
+     -1,
+     -3,
+     -2,
+     1
+    ],
+    "v": [
+     -1,
+     -3,
+     -2,
+     1
+    ]
+   },
+   {
+    "col": 12,
+    "u": [
+     -1,
+     -2,
+     -1,
+     1
+    ],
+    "v": [
+     -1,
+     -2,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 13,
+    "u": [
+     0,
+     -2,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     -2,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "sector_X": {
+  "weight": 18,
+  "touched_checks": 22,
+  "all_touched_checks_degree_2": true,
+  "universal_syndrome_zero": true,
+  "augmentation_support": [
+   1,
+   2,
+   4,
+   6,
+   9,
+   10
+  ],
+  "word_S": [
+   {
+    "col": 1,
+    "u": [
+     0,
+     0,
+     -1,
+     1
+    ],
+    "v": [
+     0,
+     0,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 1,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 1,
+    "u": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 2,
+    "u": [
+     0,
+     -1,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     -1,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 2,
+    "u": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 2,
+    "u": [
+     0,
+     1,
+     -1,
+     1
+    ],
+    "v": [
+     0,
+     -1,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 3,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 3,
+    "u": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 4,
+    "u": [
+     -1,
+     -3,
+     0,
+     1
+    ],
+    "v": [
+     -1,
+     -3,
+     0,
+     1
+    ]
+   },
+   {
+    "col": 6,
+    "u": [
+     0,
+     -1,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     -1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 7,
+    "u": [
+     0,
+     0,
+     -1,
+     1
+    ],
+    "v": [
+     0,
+     0,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 7,
+    "u": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "col": 7,
+    "u": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 7,
+    "u": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 9,
+    "u": [
+     0,
+     0,
+     -1,
+     1
+    ],
+    "v": [
+     0,
+     0,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 10,
+    "u": [
+     -1,
+     -2,
+     -1,
+     1
+    ],
+    "v": [
+     -1,
+     -2,
+     -1,
+     1
+    ]
+   },
+   {
+    "col": 13,
+    "u": [
+     0,
+     -1,
+     1,
+     0
+    ],
+    "v": [
+     0,
+     -1,
+     1,
+     0
+    ]
+   },
+   {
+    "col": 13,
+    "u": [
+     0,
+     0,
+     -3,
+     1
+    ],
+    "v": [
+     0,
+     -2,
+     -1,
+     1
+    ]
+   }
+  ]
+ },
+ "symplectic_pairing_P_X_in_Z4": {
+  "nonzero": true,
+  "num_terms": 10,
+  "shifts": [
+   [
+    0,
+    -1,
+    -3,
+    0
+   ],
+   [
+    0,
+    -1,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    -3,
+    0
+   ],
+   [
+    0,
+    0,
+    -1,
+    -1
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    -1
+   ],
+   [
+    0,
+    1,
+    -2,
+    0
+   ],
+   [
+    0,
+    1,
+    -1,
+    -1
+   ],
+   [
+    0,
+    1,
+    -1,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    -1
+   ]
+  ]
+ },
+ "prime_cyclic_quotient_nontriviality": {
+  "C_2": {
+   "nonzero_pairs_tested": 3,
+   "all_Z_nontrivial": true,
+   "all_X_nontrivial": true
+  },
+  "C_3": {
+   "nonzero_pairs_tested": 8,
+   "all_Z_nontrivial": true,
+   "all_X_nontrivial": true
+  },
+  "C_5": {
+   "nonzero_pairs_tested": 24,
+   "all_Z_nontrivial": true,
+   "all_X_nontrivial": true
+  }
+ }
+}

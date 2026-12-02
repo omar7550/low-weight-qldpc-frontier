@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 98 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 104 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
 floating-point arithmetic in mathematical checks) plus the bundled C11 exact
-cluster branch-and-bound distance prover `src/certify_w6_cluster.c`.
+cluster branch-and-bound distance provers `src/certify_w6_cluster.c` and
+`src/certify_w6_phaseh_cluster.c`.
 """
 
 from __future__ import annotations
@@ -14,6 +15,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 from fractions import Fraction
 from pathlib import Path
@@ -27,6 +29,18 @@ DEFAULT_LIVE_BENCHMARKS = [
     ("new_112_14_12", 1, 12),
     ("new_128_20_12", 1, 12),
     ("new_120_8_15", 1, 15),
+]
+
+PHASEH_LIVE_CROSSCHECKS = [
+    ("pp6_252_36_12_tkm_c_C18", 1, 12),
+    ("pp6_350_50_13_tkm_d_C25", 1, 13),
+]
+
+STRUCTURAL_THEOREM_CHECKS = [
+    ("scripts/verify_tkm_d_abelian_ceiling.py", "data/qldpc/w6_phaseg/tkm_d_abelian_ceiling.json"),
+    ("scripts/analyze_tkm_d_semidirect.py", "data/qldpc/w6_phaseh/tkm_d_semidirect_analysis.json"),
+    ("scripts/verify_tkm_d_semidirect_ceiling.py", "data/qldpc/w6_phaseh/tkm_d_semidirect_ceiling.json"),
+    ("scripts/analyze_tkm_d_nilpotent.py", "data/qldpc/w6_phasei/tkm_d_nilpotent_analysis.json"),
 ]
 
 
@@ -190,6 +204,9 @@ def verify_raw_certificates(summary: dict) -> None:
         "w6_phased_exact_distances.json",
         "w6_phasee_exact_distances.json",
         "w6_phasef_exact_distances.json",
+        "w6_phaseg_exact_distances.json",
+        "w6_phaseh_exact_distances.json",
+        "w6_phasei_exact_distances.json",
         "w8_exact_distances.json",
     ):
         cert = json.loads((ROOT / "data/certificates" / fname).read_text(encoding="utf-8"))
@@ -209,12 +226,64 @@ def verify_raw_certificates(summary: dict) -> None:
                     if int(sec["exact_d"]) != exp_d or not bool(sec["complete"]):
                         raise RuntimeError(f"{fname}: incomplete or mismatched {side_key} on {e['code_id']}")
 
+    for ph in ("e", "f", "g", "h", "i"):
+        cc_path = ROOT / f"data/certificates/w6_phase{ph}_crosscheck_exactB.json"
+        cert_path = ROOT / f"data/certificates/w6_phase{ph}_exact_distances.json"
+        cc = json.loads(cc_path.read_text(encoding="utf-8"))
+        if not bool(cc.get("all_agree")):
+            raise RuntimeError(f"{cc_path.name}: all_agree is not True")
+        cert_sha = sha256_file(cert_path)
+        if cc.get("certificate_sha256") != cert_sha:
+            raise RuntimeError(f"{cc_path.name}: certificate_sha256 mismatch ({cc.get('certificate_sha256')} != {cert_sha})")
+        runs = cc.get("runs", [])
+        if not runs or not all(bool(r.get("agrees")) for r in runs):
+            raise RuntimeError(f"{cc_path.name}: empty or disagreeing exactB runs")
 
-def build_c_prover() -> Path:
+
+def verify_structural_theorems() -> None:
     build_dir = ROOT / "build"
     build_dir.mkdir(exist_ok=True)
-    bin_path = build_dir / "certify_w6_cluster"
-    src_path = ROOT / "src/certify_w6_cluster.c"
+    with tempfile.TemporaryDirectory(dir=build_dir) as td:
+        td_path = Path(td)
+        for script_rel, ref_rel in STRUCTURAL_THEOREM_CHECKS:
+            out_path = td_path / Path(ref_rel).name
+            subprocess.run(
+                [sys.executable, str(ROOT / script_rel), "--out", str(out_path)],
+                check=True,
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            got = json.loads(out_path.read_text(encoding="utf-8"))
+            exp = json.loads((ROOT / ref_rel).read_text(encoding="utf-8"))
+            if got != exp:
+                raise RuntimeError(f"Structural theorem mismatch: {script_rel} vs {ref_rel}")
+
+
+def verify_checksums() -> int:
+    checksums_path = ROOT / "CHECKSUMS"
+    if not checksums_path.is_file():
+        return 0
+    count = 0
+    for ln in checksums_path.read_text(encoding="utf-8").splitlines():
+        if not ln.strip():
+            continue
+        digest, rel = ln.split("  ", 1)
+        target = ROOT / rel
+        if not target.is_file():
+            raise FileNotFoundError(f"CHECKSUMS: missing file {rel}")
+        actual = sha256_file(target)
+        if actual != digest:
+            raise RuntimeError(f"CHECKSUMS: SHA-256 mismatch for {rel} ({actual} != {digest})")
+        count += 1
+    return count
+
+
+def build_c_prover(src_rel: str = "src/certify_w6_cluster.c", bin_name: str = "certify_w6_cluster") -> Path:
+    build_dir = ROOT / "build"
+    build_dir.mkdir(exist_ok=True)
+    bin_path = build_dir / bin_name
+    src_path = ROOT / src_rel
     cmd = [
         "cc",
         "-O3",
@@ -265,8 +334,12 @@ def main() -> int:
     ap.add_argument("--skip-live-c", action="store_true", help="Skip compiling and running live C11 exact distance proofs.")
     ap.add_argument("--code", action="append", default=[], help="Live-prove a specific code_id (repeatable).")
     ap.add_argument("--sym-mode", type=int, default=1, choices=[0, 1], help="Symmetry mode for --code live proofs.")
-    ap.add_argument("--threads", type=int, default=min(4, os.cpu_count() or 2), help="Worker threads for C11 prover.")
+    ap.add_argument("--threads", type=int, default=min(2, os.cpu_count() or 2), help="Worker threads for C11 prover.")
     args = ap.parse_args()
+
+    checked_files = verify_checksums()
+    if checked_files:
+        print(f"[OK] CHECKSUMS verified ({checked_files} tracked files).")
 
     summary = json.loads((ROOT / "data/codes_summary.json").read_text(encoding="utf-8"))
     codes = summary["codes"]
@@ -278,7 +351,7 @@ def main() -> int:
     verify_raw_certificates(summary)
     dt = time.monotonic() - t0
     print(
-        f"[OK] Exact GF(2), SHA-256, automorphism, and Z/X logical-witness checks passed "
+        f"[OK] Exact GF(2), SHA-256, automorphism, exactB cross-check, and Z/X logical-witness checks passed "
         f"for all {len(codes)}/{len(codes)} codes in {dt:.2f}s "
         f"({summary['counts']['new_w6_codes']} new weight-6 lifts across "
         f"{summary['counts']['new_w6_distinct_triples']} triples + "
@@ -286,25 +359,60 @@ def main() -> int:
         f"{summary['counts']['baselines_exact_certified']} exact-certified baselines)."
     )
 
+    t1 = time.monotonic()
+    verify_structural_theorems()
+    dt_th = time.monotonic() - t1
+    print(
+        f"[OK] Live exact symbolic structural theorem checks passed "
+        f"(Phase G abelian ceiling, Phase H involution-semidirect analysis & ceiling, "
+        f"Phase I N_2(K) center theorem) in {dt_th:.2f}s."
+    )
+
     if args.skip_live_c:
         return 0
 
-    bin_path = build_c_prover()
-    print(f"[OK] Compiled strict C11 exact distance prover: {bin_path.relative_to(ROOT)}")
-
-    targets = (
-        [(cid, args.sym_mode, by_id[cid]["d"] + 1) for cid in args.code]
-        if args.code
-        else DEFAULT_LIVE_BENCHMARKS
+    bin_base = build_c_prover("src/certify_w6_cluster.c", "certify_w6_cluster")
+    bin_phaseh = build_c_prover("src/certify_w6_phaseh_cluster.c", "certify_w6_phaseh_cluster")
+    print(
+        f"[OK] Compiled strict C11 exact distance provers: "
+        f"{bin_base.relative_to(ROOT)} and {bin_phaseh.relative_to(ROOT)}"
     )
-    for cid, sym_mode, maxw in targets:
-        if cid not in by_id:
-            raise SystemExit(f"Unknown code_id: {cid}")
+
+    if args.code:
+        for cid in args.code:
+            if cid not in by_id:
+                raise SystemExit(f"Unknown code_id: {cid}")
+            entry = by_id[cid]
+            prover = (
+                bin_phaseh
+                if entry["n"] > 1024 or entry["family"] in {"w6_phaseh", "w6_phasei"}
+                else bin_base
+            )
+            dz, dx, sec = run_live_c_proof(
+                prover, entry, sym_mode=args.sym_mode, maxw=entry["d"] + 1, threads=args.threads
+            )
+            print(
+                f"[LIVE EXACT PROOF OK] {cid:<30} [[{entry['n']},{entry['k']},{entry['d']}]] "
+                f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={args.sym_mode}  "
+                f"prover={prover.name}  ({sec:.2f}s)"
+            )
+        return 0
+
+    for cid, sym_mode, maxw in DEFAULT_LIVE_BENCHMARKS:
         entry = by_id[cid]
-        dz, dx, sec = run_live_c_proof(bin_path, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
+        dz, dx, sec = run_live_c_proof(bin_base, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
         print(
-            f"[LIVE EXACT PROOF OK] {cid:<28} [[{entry['n']},{entry['k']},{entry['d']}]] "
-            f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={sym_mode}  ({sec:.2f}s)"
+            f"[LIVE EXACT PROOF OK] {cid:<30} [[{entry['n']},{entry['k']},{entry['d']}]] "
+            f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={sym_mode}  "
+            f"prover={bin_base.name}  ({sec:.2f}s)"
+        )
+    for cid, sym_mode, maxw in PHASEH_LIVE_CROSSCHECKS:
+        entry = by_id[cid]
+        dz, dx, sec = run_live_c_proof(bin_phaseh, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
+        print(
+            f"[LIVE EXACT PROOF OK] {cid:<30} [[{entry['n']},{entry['k']},{entry['d']}]] "
+            f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={sym_mode}  "
+            f"prover={bin_phaseh.name}  ({sec:.2f}s)"
         )
     return 0
 

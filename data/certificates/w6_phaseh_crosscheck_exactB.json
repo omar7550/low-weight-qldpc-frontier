@@ -1,0 +1,154 @@
+{
+ "schema": "qc-lab/w6-phaseh-exactB-crosscheck/v1",
+ "program": {
+  "repository": "https://github.com/TimoKellerMath/quantum-error-correction",
+  "commit": "2a15e549f6f49b58a0dbcfe34f32d3c05534be18",
+  "file": "two-block-and-amplified-codes/src/exactB.c",
+  "sha256": "e793e5b34eb60098f9ff72d02f6608e4a7f5975fc8e4f02ada8b5213ad0ae1a1",
+  "license": "MIT"
+ },
+ "note": "independent third-party cross-check; the certificate does not depend on it",
+ "certificate_sha256": "4e84e72ea591ad2ab0353ca03450122557e08be04c4a61ee5fd023069439868d",
+ "all_agree": true,
+ "runs": [
+  {
+   "code_id": "pp6_1120_160_18_tkm_d_G80_2",
+   "side": "Z",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 17, d_Z >= 18",
+   "result": "RESULT side=Z W=17 searched=17 found=none nodes=3410273 generated=12611950 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1120_160_18_tkm_d_G80_2",
+   "side": "Z",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 18",
+   "result": "RESULT side=Z W=18 searched=18 found=yes nodes=488122 generated=1848526 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1120_160_18_tkm_d_G80_2",
+   "side": "X",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 17, d_X >= 18",
+   "result": "RESULT side=X W=17 searched=17 found=none nodes=3143271 generated=10537719 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1120_160_18_tkm_d_G80_2",
+   "side": "X",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 18",
+   "result": "RESULT side=X W=18 searched=18 found=yes nodes=696080 generated=2528991 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1232_176_18_tkm_d_G88_1",
+   "side": "Z",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 17, d_Z >= 18",
+   "result": "RESULT side=Z W=17 searched=17 found=none nodes=3122581 generated=11601574 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1232_176_18_tkm_d_G88_1",
+   "side": "Z",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 18",
+   "result": "RESULT side=Z W=18 searched=18 found=yes nodes=1411826 generated=5393482 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1232_176_18_tkm_d_G88_1",
+   "side": "X",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 17, d_X >= 18",
+   "result": "RESULT side=X W=17 searched=17 found=none nodes=2848307 generated=9558327 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1232_176_18_tkm_d_G88_1",
+   "side": "X",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 18",
+   "result": "RESULT side=X W=18 searched=18 found=yes nodes=4997614 generated=18209441 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1344_192_18_tkm_d_G96_1",
+   "side": "Z",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 17, d_Z >= 18",
+   "result": "RESULT side=Z W=17 searched=17 found=none nodes=2850903 generated=10636017 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1344_192_18_tkm_d_G96_1",
+   "side": "Z",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 18",
+   "result": "RESULT side=Z W=18 searched=18 found=yes nodes=277285 generated=1059037 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1344_192_18_tkm_d_G96_1",
+   "side": "X",
+   "mode": "translations",
+   "W": 17,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 17, d_X >= 18",
+   "result": "RESULT side=X W=17 searched=17 found=none nodes=2597072 generated=8715239 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_1344_192_18_tkm_d_G96_1",
+   "side": "X",
+   "mode": "translations",
+   "W": 18,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 18",
+   "result": "RESULT side=X W=18 searched=18 found=yes nodes=598530 generated=2204565 leaves=1 threads=3",
+   "agrees": true
+  }
+ ],
+ "procedure": "main() of scripts/crosscheck_w6_phasec_exactB.py (unchanged) via scripts/crosscheck_w6_phased_exactB.py, certificate data/qldpc/w6_phaseh/w6_phaseh_exact_distances.json",
+ "arguments": {
+  "threads": 3,
+  "no_symmetry_max_n": 0,
+  "only": ""
+ },
+ "binary_build": "cc -O3 -march=native -pthread two-block-and-amplified-codes/src/exactB.c (the repository Makefile rule)"
+}

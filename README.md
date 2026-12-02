@@ -2,9 +2,14 @@
 
 ![Exact-Certified Low-Weight CSS qLDPC Frontier](figures/qldpc_frontier_hero.png)
 
-Self-contained matrices, exact distance certificates, and a standalone C11 + Python verifier for **92 newly exact-certified low-weight CSS quantum LDPC codes** across **69 distinct new `[[n, k, d]]` parameter triples** (plus 6 exact-certified published baselines/leaderboard codes, **98 certified codes total**):
+Self-contained matrices, exact distance certificates, structural theorem verifiers, and standalone C11 + Python verifiers for **98 newly exact-certified low-weight CSS quantum LDPC codes** across **75 distinct new `[[n, k, d]]` parameter triples** (plus 6 exact-certified published baselines/leaderboard codes, **104 certified codes total**):
 
-1. **Check Weight ≤ 6 CSS Frontier (`n = 126..798`, `d = 8..17`):** Complete census of group lifts across **all 282 finite groups of order 9 to 57** (every GAP SmallGroups isomorphism type, 1,128 `(template, group)` records: 2,957,745 lifts across all 184 groups of orders 9 to 47 in Phases B–C, 1,871,219 lift classes across all 65 groups of orders 48 to 52 in Phase D, 1,000,016 lift classes across all 18 groups of orders 53 to 55 in Phase E, and 986,255 lift classes across all 15 groups of orders 56 to 57 completed in Phase F — screen results, not certificates) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **63 new exact-certified weight-6 CSS codes** spanning **40 new distinct `[[n, k, d]]` triples** — 39 codes across 30 triples at orders 9–47 led by **`[[644, 92, 16]]`** (`k d² / n = 36.57`, `3.05×` the `k d² / n = 12.00` parameter score of IBM Gross `[[144, 12, 12]]`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`); **18 Phase D exact-certified `d = 16` codes** (`k d² / n = 256/7 ≈ 36.57`) across **5 new triples** (`[[672, 96, 16]]`..`[[728, 104, 16]]`), where each of the 9 certified `[[700, 100, 16]]` lift classes strictly dominates the board entry `700-100-15`; **5 Phase E exact-certified codes** across **4 new triples** (`[[742, 106, 16]]` strictly dominating exact board entry `742-106-15`, `[[756, 108, 16]]` ×2, `[[770, 110, 16]]`, and **`[[784, 112, 17]]`** over non-abelian `C7 : C8` with `k d² / n = 289/7 ≈ 41.29`, the unique screened `d ≥ 17` lift class through order 57); and **1 Phase F exact-certified code** (`[[798, 114, 16]]` over `C57`, `k d² / n = 256/7`) completing the orders 56–57 census. Also includes independent exact distance confirmations of the leaderboard codes `[[196, 28, 10]]`, `[[700, 100, 15]]`, and `[[938, 134, 16]]` (whose submission files in `codes/` list upper-bound confidence, while the board's own `certs/` certificates already certified all three exact on 2026-11-27) and of T. Keller's `[[518, 74, 14]]`.
+1. **Check Weight ≤ 6 CSS Frontier (`n = 126..1890`, `d = 8..20`):**
+   - **Phases B–F (orders `9..57`, complete census):** Complete census of group lifts across **all 282 finite groups of order 9 to 57** (every GAP SmallGroups isomorphism type, 1,128 `(template, group)` records: 2,957,745 lifts across all 184 groups of orders 9 to 47 in Phases B–C, 1,871,219 lift classes across all 65 groups of orders 48 to 52 in Phase D, 1,000,016 lift classes across all 18 groups of orders 53 to 55 in Phase E, and 986,255 lift classes across all 15 groups of orders 56 to 57 completed in Phase F — screen results, not certificates) of the four published `6 × 14` pair-partition templates (`tkm_a`–`tkm_d`). Yields **63 new exact-certified weight-6 CSS codes** spanning **40 new distinct `[[n, k, d]]` triples**, led at orders 9–57 by **`[[784, 112, 17]]`** over non-abelian `C7 : C8` (`k d² / n = 289/7 ≈ 41.29`, the unique screened `d ≥ 17` lift class through order 57), **`[[644, 92, 16]]`** (`36.57`), **`[[700, 100, 16]]`** (dominating `700-100-15`), **`[[742, 106, 16]]`** (dominating `742-106-15`), **`[[546, 78, 15]]`** (`32.14`), **`[[448, 64, 14]]`** (`28.00`), **`[[350, 50, 13]]`** (`24.14`), **`[[252, 36, 12]]`** (`20.57`), and **`[[168, 24, 10]]`** (`14.29`), plus independent exact distance confirmations of `[[196, 28, 10]]`, `[[700, 100, 15]]`, `[[938, 134, 16]]`, and T. Keller's `[[518, 74, 14]]`.
+   - **Phases G–I (orders `58..135`, non-abelian metacyclic & 2-step nilpotent frontier + exact structural ceiling theorems):** Yields **6 further exact-certified weight-6 CSS codes** across **6 new distinct triples** (**69 new weight-6 lifts across 46 distinct triples total**):
+     - **Phase G:** **`[[980, 140, 17]]`** (`C5 × D14`) and **`[[1008, 144, 17]]`** (`C9 :_-1 C8`), both `k d² / n = 289/7 ≈ 41.29`, accompanied by an exact symbolic proof over `F_2[Z^4]` that **every abelian lift of `tkm_d` of any order satisfies `d_Z ≤ 16`** (`d ≤ 16`).
+     - **Phase H:** **`[[1120, 160, 18]]`** (`C10 :_-1 C8`), **`[[1232, 176, 18]]`** (`C11 :_-1 C8`), and **`[[1344, 192, 18]]`** (`C12 :_-1 C8`), all `k d² / n = 324/7 ≈ 46.29` (surpassing the prior weight-≤6 CSS board peak `codes/768-98-18.json` at `1323/32 = 41.3438`), accompanied by an exact symbolic proof over `S = Z^4 :_eps Z^4` (`eps = [-1, 1, 1, -1]`) of the conditional weight-18 involution-semidirect ceiling (`d_X ≤ 18` whenever the projected 10-term Laurent polynomial `P_X` is nonzero in `F_2[G^ab]`).
+     - **Phase I:** **`[[1890, 270, 20]]`** over 2-step nilpotent `H(15,3;3)` (`k d² / n = 400/7 ≈ 57.14`, `+38.21%` above the prior weight-≤6 CSS board peak `1323/32 = 41.3438`), accompanied by an exact symbolic proof over the free 2-step nilpotent quotient `N_2(K)` that `Z(N_2(K)) = [N_2(K), N_2(K)] ≅ Z^3 ⊕ Z/2Z` and that any 2-step nilpotent lift with `[g_1, g_2] ≠ 1` simultaneously breaks both Phase H weight-18 universal ceiling words.
 2. **CSS Check Weight ≤ 8 Frontier (`n = 112..196`, `d = 10..21`):** Two-block group-algebra screen across **all 791 finite groups of order 51 to 100**, yielding **29 new points on the CSS check-weight ≤ 8 reference frontier** (plus 4 reproduced published baselines), led by **`[[192, 16, 18]]`** (`k d² / n = 27.00`), **`[[192, 26, 14]]`** (`26.54`), **`[[180, 14, 18]]`** (`25.20`), **`[[192, 12, 20]]`** (`25.00`), **`[[128, 20, 12]]`** (`22.50`, highest `k d² / n` in its length range among all CSS weight ≤ 8 codes), **`[[196, 10, 21]]`** (`22.50`), and **`[[192, 8, 21]]`** (`18.38`). **Five codes** (`[[180, 14, 18]]`, `[[192, 12, 20]]`, `[[196, 10, 21]]`, `[[192, 8, 21]]`, `[[186, 6, 21]]`) have **no confirmed dominator of any check weight or code type** in QECDB or the comparison literature.
 
 Every single code has **both `d_Z` and `d_X` proved exact** (`d_Z = d_X = d`) by two independent exhaustive runs (cluster branch-and-bound with machine-verified left-translation orbits and without symmetry; cross-checked by a second independent solver / T. Keller's `exactB`).
@@ -22,17 +27,19 @@ Requirements: Python 3.9+ (standard library only) and a C11 compiler (`cc` / `gc
 ```
 
 This runs in ~5–15 seconds and:
-1. Checks SHA-256 digests of all **98 parity-check matrix files** against the pinned certificates.
-2. Independently recomputes over exact `GF(2)` for all 98 codes: qubit count `n`, exact check weight (`≤ 6` or `≤ 8`), exact CSS commutation `H_X H_Z^T = 0 (mod 2)`, exact `rank(H_X)`, `rank(H_Z)`, logical dimension `k`, automorphism invariance, and exact Z- and X-logical witness validity (`w(v) = d`, zero syndrome, non-stabilizer).
-3. Compiles `src/certify_w6_cluster.c` (`-O3 -std=c11 -Wall -Wextra -Werror`) and executes **live exact exhaustive C11 distance proofs** on six representative codes spanning both weight-6 and weight-8 (`[[168, 24, 10]]`, `[[252, 36, 12]]`, `[[350, 50, 13]]`, `[[112, 14, 12]]`, `[[128, 20, 12]]`, `[[120, 8, 15]]`).
+1. Verifies `CHECKSUMS` (SHA-256 digests of every tracked file) and checks SHA-256 digests of all **104 parity-check matrix files** against the pinned certificates.
+2. Independently recomputes over exact `GF(2)` for all 104 codes: qubit count `n`, exact check weight (`≤ 6` or `≤ 8`), exact CSS commutation `H_X H_Z^T = 0 (mod 2)`, exact `rank(H_X)`, `rank(H_Z)`, logical dimension `k`, automorphism invariance, and exact Z- and X-logical witness validity (`w(v) = d`, zero syndrome, non-stabilizer), plus verifies all Phase B–I raw exact-distance certificates and Phase E–I `exactB` cross-checks.
+3. Re-runs all four exact symbolic structural theorem verifiers (`scripts/verify_tkm_d_abelian_ceiling.py`, `scripts/analyze_tkm_d_semidirect.py`, `scripts/verify_tkm_d_semidirect_ceiling.py`, `scripts/analyze_tkm_d_nilpotent.py`) and checks exact equality against the committed theorem JSON certificates.
+4. Compiles both `src/certify_w6_cluster.c` and `src/certify_w6_phaseh_cluster.c` (`-O3 -std=c11 -Wall -Wextra -Werror`) and executes **live exact exhaustive C11 distance proofs** on six representative codes spanning both weight-6 and weight-8 (`[[168, 24, 10]]`, `[[252, 36, 12]]`, `[[350, 50, 13]]`, `[[112, 14, 12]]`, `[[128, 20, 12]]`, `[[120, 8, 15]]`), including live cross-prover checks between `certify_w6_cluster` and `certify_w6_phaseh_cluster`.
 
-To live-prove any specific code from scratch (including `[[644, 92, 16]]`, `[[700, 100, 16]]`, `[[784, 112, 17]]`, `[[798, 114, 16]]`, or `[[196, 10, 21]]`, or `--sym-mode 0` for a symmetry-free run):
+To live-prove any specific code from scratch (including `[[644, 92, 16]]`, `[[784, 112, 17]]`, `[[980, 140, 17]]`, `[[1120, 160, 18]]`, `[[1344, 192, 18]]`, `[[1890, 270, 20]]`, or `[[196, 10, 21]]`, or `--sym-mode 0` for a symmetry-free run):
 
 ```bash
 python3 -O verify.py --code pp6_448_64_14_tkm_d_SG32_1 --sym-mode 1
-python3 -O verify.py --code pp6_700_100_16_tkm_d_SG50_2 --sym-mode 1
 python3 -O verify.py --code pp6_784_112_17_tkm_d_SG56_1 --sym-mode 1
-python3 -O verify.py --code pp6_798_114_16_tkm_d_SG57_2 --sym-mode 1
+python3 -O verify.py --code pp6_980_140_17_tkm_d_G70_2 --sym-mode 1
+python3 -O verify.py --code pp6_1120_160_18_tkm_d_G80_2 --sym-mode 1
+python3 -O verify.py --code pp6_1890_270_20_tkm_d_G135_1 --sym-mode 1
 python3 -O verify.py --code new_196_10_21 --sym-mode 1
 ```
 
@@ -140,6 +147,39 @@ python3 -O verify.py --code new_196_10_21 --sym-mode 1
 | 56 | 784 | 13 (13) | 681,656 | **17** | 15 | 14 | 14 | 17 | 16 / 17 | 1 | 1 of `tkm_d` over `SmallGroup(56,1)` `C7 : C8` | 1 |
 | 57 | 798 | 2 (2) | 304,599 | **16** | 13 | 14 | 14 | 16 | 16 / 12 | 327 | 327 of `tkm_d` over `SmallGroup(57,2)` `C57` | 0 |
 
+### 1e. Check Weight ≤ 6 Phase G Extension (Orders `58..72`, `d = 17` Non-Abelian Frontier & Abelian Ceiling Theorem)
+
+- **Certified (`data/certificates/w6_phaseg_exact_distances.json`, `data/certificates/w6_phaseg_crosscheck_exactB.json`, `data/certificates/w6_phaseg_comparison.json`, note [`docs/qldpc_w6_phaseg_note.md`](docs/qldpc_w6_phaseg_note.md)):** 2 entries with 2 parameter triples: **`[[980,140,17]]`** (`tkm_d` over `C5 x D14`, `G70,2`) and **`[[1008,144,17]]`** (`tkm_d` over `C9 :_-1 C8`, `G72,1`). Both have check weight `≤ 6`, `d_X = d_Z = 17`, `k = 2|G|`, and exact `k d^2/n = 289/7` (`≈ 41.29`). Each entry was proved twice by `src/certify_w6_cluster.c` (`sym_mode 1` and `sym_mode 0`), and independent `exactB` agrees in 8 of 8 runs (`all_agree = True`).
+- **Abelian structural ceiling theorem (`scripts/verify_tkm_d_abelian_ceiling.py`, `data/qldpc/w6_phaseg/tkm_d_abelian_ceiling.json`):** Exact symbolic verification over `F_2[Z^4]` constructs an explicit 16-qubit vector `c ∈ ker(H_X(Z^4))` (touching 19 X-checks, all of degree 2) whose base-template augmentation has support `[0, 3, 6, 7, 8, 9, 11, 13]` outside `rowspace(H_Z(1))`, proving **`d_Z ≤ 16` (hence `d ≤ 16`) for every finite abelian group `G` and every abelian lift of `tkm_d` of any order**. Non-abelian lifts breaking at least one of its 4 commutator cycle holonomies are mathematically required to reach `d ≥ 17` on `tkm_d`.
+- **Comparison & scope (check weight ≤ 6 only):** Against board pin `2e4adbc7024ae4f509cb4abd66334cbd9539ee09` (`2026-12-02T00:29:21Z`, 1,378 CSS and 107 stabilizer entries of check weight ≤ 6) and QECDB weight ≤ 6, both certified triples have 0 equal or dominating entries (under both submission statuses and certificate tiers, including direct sums).
+
+| code | `[[n,k,d]]` | template | group | generator values | `k d^2/n` | exhausted nodes (`sym_mode 1`) | exhausted nodes (`sym_mode 0`) | `exactB` runs, agree |
+|---|---|---|---|---|---|---|---|---|
+| `pp6_980_140_17_tkm_d_G70_2` | `[[980,140,17]]` | `tkm_d` | `C5 x D14 (G70,2)` | `1, 21, 4, 43` | `289/7` | 2,253,361,293 | 93,350,653,521 | 4, True |
+| `pp6_1008_144_17_tkm_d_G72_1` | `[[1008,144,17]]` | `tkm_d` | `C9 :_-1 C8 (G72,1)` | `9, 1, 25, 63` | `289/7` | 2,252,255,939 | 97,747,159,389 | 4, True |
+
+### 1f. Check Weight ≤ 6 Phase H Extension (Orders `80..96`, `d = 18` Frontier & Conditional Involution-Semidirect Ceiling)
+
+- **Certified (`data/certificates/w6_phaseh_exact_distances.json`, `data/certificates/w6_phaseh_crosscheck_exactB.json`, `data/certificates/w6_phaseh_comparison.json`, note [`docs/qldpc_w6_phaseh_note.md`](docs/qldpc_w6_phaseh_note.md)):** 3 entries with 3 parameter triples: **`[[1120,160,18]]`** (`C10 :_-1 C8`, `G80,2`), **`[[1232,176,18]]`** (`C11 :_-1 C8`, `G88,1`), and **`[[1344,192,18]]`** (`C12 :_-1 C8`, `G96,1`). Every entry has check weight `≤ 6`, `d_X = d_Z = 18`, `k = 2|G|`, and exact `k d^2/n = 324/7` (`≈ 46.29`), surpassing the prior weight-≤6 CSS board peak `codes/768-98-18.json` (`1323/32 = 41.3438`). Each entry was proved twice by `src/certify_w6_phaseh_cluster.c` (`sym_mode 1` and `sym_mode 0`), and independent `exactB` agrees in 12 of 12 runs (`all_agree = True`).
+- **Involution-semidirect structure & conditional ceiling (`scripts/analyze_tkm_d_semidirect.py`, `scripts/verify_tkm_d_semidirect_ceiling.py`, `data/qldpc/w6_phaseh/tkm_d_semidirect_{analysis,ceiling}.json`):** Exact symbolic verification proves all 3 relators of `pi_1(K)` vanish identically for `eps = [-1, 1, 1, -1]` over `Z :_-1 Z` (while breaking all 4 Phase G commutator holonomies simultaneously), and constructs explicit weight-18 universal Z- and X-codewords `c_Z, c_X ∈ F_2[S]^14` over `S = Z^4 :_eps Z^4` (each touching 22 degree-2 checks) with a nonzero 10-term Laurent overlap polynomial `P_X = <z16_abelian, pi_V(c_X)> ∈ F_2[Z^4]`, proving `d_X ≤ 18` (`d ≤ 18`) for every finite involution-semidirect lift in this family whose abelianization pushforward satisfies `pi_ab_*(P_X) ≠ 0` in `F_2[G^ab]`.
+- **Comparison & scope (check weight ≤ 6 only):** Against board pin `719d99facf6f7115411b48eecb2f3a87ac0b70b3` (`2026-12-02T02:48:50Z`, 1,378 CSS and 107 stabilizer entries of check weight ≤ 6) and QECDB weight ≤ 6, all 3 triples have 0 equal or dominating entries (including direct sums) and achieve `above (confirmed)` earned-tier `k d^2/n`.
+
+| code | `[[n,k,d]]` | `d_Z / d_X` | group | generator values | `k d^2/n` | exhausted nodes (`sym_mode 1`) | exhausted nodes (`sym_mode 0`) | `exactB` runs, agree |
+|---|---|---|---|---|---|---|---|---|
+| `pp6_1120_160_18_tkm_d_G80_2` | `[[1120,160,18]]` | `18 / 18` | `C10 :_-1 C8 (G80,2)` | `39, 62, 61, 59` | `324/7` (`46.2857`) | 42,516,501 | 2,272,870,293 | 4, True |
+| `pp6_1232_176_18_tkm_d_G88_1` | `[[1232,176,18]]` | `18 / 18` | `C11 :_-1 C8 (G88,1)` | `78, 52, 67, 37` | `324/7` (`46.2857`) | 39,041,396 | 2,318,350,158 | 4, True |
+| `pp6_1344_192_18_tkm_d_G96_1` | `[[1344,192,18]]` | `18 / 18` | `C12 :_-1 C8 (G96,1)` | `19, 74, 7, 94` | `324/7` (`46.2857`) | 36,072,409 | 2,317,750,249 | 4, True |
+
+### 1g. Check Weight ≤ 6 Phase I Extension (2-Step Nilpotent `[[1890,270,20]]` & `N_2(K)` Center Theorem)
+
+- **Certified (`data/certificates/w6_phasei_exact_distances.json`, `data/certificates/w6_phasei_crosscheck_exactB.json`, `data/certificates/w6_phasei_comparison.json`, note [`docs/qldpc_w6_phasei_note.md`](docs/qldpc_w6_phasei_note.md)):** 1 flagship entry: **`[[1890,270,20]]`** (`tkm_d` over 2-step nilpotent Heisenberg-type group `H(15,3;3)`, `G135,1`, `|G| = 135`). Check weight `≤ 6`, `d_X = d_Z = 20`, `k = 2|G| = 270`, and exact **`k d^2/n = 400/7` (`≈ 57.1429`, `+38.21%` above the prior weight-≤6 CSS board peak `1323/32 = 41.3438`)**. Proved twice by `src/certify_w6_phaseh_cluster.c` (`sym_mode 1` and `sym_mode 0`), and independent `exactB` agrees in 4 of 4 runs (`all_agree = True`).
+- **Free 2-step nilpotent `N_2(K)` center theorem (`scripts/analyze_tkm_d_nilpotent.py`, `data/qldpc/w6_phasei/tkm_d_nilpotent_analysis.json`):** Exact symbolic Smith Normal Form verification proves `Z(N_2(K)) = [N_2(K), N_2(K)] ≅ Z^3 ⊕ Z/2Z`, that all 4 Phase G commutator holonomies are nonzero in `Z(N_2(K))`, and that both Phase H weight-18 universal ceiling words `c_Z` and `c_X` have exact central holonomies `±w_{12}, ±4 w_{12}` depending purely on `w_{12} = [g_1, g_2]`, proving that every 2-step nilpotent lift with `[g_1, g_2] ≠ 1` breaks both Phase H weight-18 universal ceiling words simultaneously.
+- **Comparison & scope (check weight ≤ 6 only):** Against board pin `719d99facf6f7115411b48eecb2f3a87ac0b70b3` (`2026-12-02T02:48:50Z`), `[[1890,270,20]]` has 0 equal or dominating weight-≤6 entries on the board (including direct sums), achieves `above (confirmed)` earned-tier `k d^2/n` over all weight-≤6 CSS codes (`n' ≤ 1890`), and has 0 equal, confirmed, or possible dominators in QECDB across all weights.
+
+| code | `[[n,k,d]]` | `d_Z / d_X` | group | generator values | `k d^2/n` | exhausted nodes (`sym_mode 1`) | exhausted nodes (`sym_mode 0`) | `exactB` runs, agree |
+|---|---|---|---|---|---|---|---|---|
+| `pp6_1890_270_20_tkm_d_G135_1` | `[[1890,270,20]]` | `20 / 20` | `H(15,3;3) (G135,1)` | `90, 9, 84, 109` | `400/7` (`57.1429`) | 258,527,258 | 21,993,578,910 | 4, True |
+
 ### 2. Selected CSS Check Weight ≤ 8 Frontier Codes (`n = 112..196`)
 
 | Code | Group `G` (GAP `SmallGroup`) | `k d² / n` | Exact `d_Z / d_X` | Generalized Bicycle Polynomials / Standing |
@@ -157,7 +197,7 @@ python3 -O verify.py --code new_196_10_21 --sym-mode 1
 
 *Scope note (CSS check weight ≤ 8):* These 29 codes are new Pareto-frontier points among the **7,029 reference CSS codes of check weight ≤ 8 and `n ≤ 200`** (checked against QECDB `36,772`-record snapshot, Bicycle Race literature v8, and the live Unitary Foundation qLDPC Challenge leaderboard through commit `aed6bc66` on 2026-11-30; nominal-only against 7 entries without distance upper bounds). They are **not** 29 unconstrained `k d² / n` score records: only `[[128, 20, 12]]` holds the highest `k d² / n` for its length range (and `[[112, 14, 12]]` among certified-only comparators). Beyond CSS weight 8, 24 of the 29 have a confirmed dominator among heavier or non-CSS codes (including two dominated by the non-CSS weight-8 `[[148, 39, 12]]`), while the **five ★ codes above have no confirmed dominator of any check weight or code type**. Within our own 29 weight-8 codes, `[[180, 6, 20]]` is dominated by `[[176, 6, 20]]` and `[[180, 8, 20]]`.
 
-Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 98 codes are in [`data/codes_summary.csv`](data/codes_summary.csv) and [`data/codes_summary.json`](data/codes_summary.json).
+Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 104 codes are in [`data/codes_summary.csv`](data/codes_summary.csv) and [`data/codes_summary.json`](data/codes_summary.json).
 
 ---
 
@@ -167,15 +207,28 @@ Full parameters, group descriptions, SHA-256 digests, and Z/X witnesses for all 
 .
 ├── README.md
 ├── LICENSE
-├── verify.sh                           # One-command exact verifier + live C11 proofs
-├── verify.py                           # Zero-dependency stdlib GF(2) + witness + C11 harness
+├── CHECKSUMS                           # SHA-256 manifest of all tracked repository files
+├── verify.sh                           # One-command exact verifier + theorem checks + live C11 proofs
+├── verify.py                           # Zero-dependency stdlib GF(2) + witness + theorem + C11 harness
+├── docs/
+│   ├── qldpc_w6_phaseg_note.md         # Phase G research note (orders 58-72 & abelian ceiling)
+│   ├── qldpc_w6_phaseh_note.md         # Phase H research note (d=18 frontier & semidirect ceiling)
+│   └── qldpc_w6_phasei_note.md         # Phase I research note ([[1890,270,20]] & N_2(K) theorem)
 ├── src/
-│   └── certify_w6_cluster.c            # Exact C11 cluster branch-and-bound distance prover
+│   ├── certify_w6_cluster.c            # Exact C11 cluster branch-and-bound prover (n <= 1024)
+│   ├── certify_w6_phaseh_cluster.c     # Exact C11 cluster prover w/ XOR unit prop + stab-majority (n <= 2048)
+│   └── qc_lab/                         # Pure-stdlib finite-group & pair-partition template library
+├── scripts/
+│   ├── verify_tkm_d_abelian_ceiling.py     # Exact F_2[Z^4] proof of abelian ceiling d <= 16
+│   ├── analyze_tkm_d_semidirect.py         # Exact pi_1(K) involution-semidirect analysis
+│   ├── verify_tkm_d_semidirect_ceiling.py  # Exact F_2[S] proof of conditional weight-18 ceiling
+│   └── analyze_tkm_d_nilpotent.py          # Exact N_2(K) center & holonomy-breaking proof
 ├── data/
-│   ├── codes_summary.csv               # All 98 exact-certified codes (CSV)
-│   ├── codes_summary.json              # All 98 codes + Z/X logical witnesses + SHA-256 digests
-│   ├── certificates/                   # Raw audited exact-distance certificate JSONs (Phase B/C/D/E/F + w8)
-│   └── matrices/                       # All 98 sparse parity-check matrices + automorphisms
+│   ├── codes_summary.csv               # All 104 exact-certified codes (CSV)
+│   ├── codes_summary.json              # All 104 codes + Z/X logical witnesses + SHA-256 digests
+│   ├── certificates/                   # Raw exact-distance, exactB, & comparison JSONs (Phases B-I + w8)
+│   ├── matrices/                       # All 104 sparse parity-check matrices + automorphisms
+│   └── qldpc/                          # Pair-partition templates + exact structural theorem JSONs
 └── figures/
     ├── qldpc_frontier_hero.png         # 2-panel frontier overview figure (2880x1620)
     └── make_hero_figure.py             # Reproducible matplotlib figure script
@@ -192,4 +245,4 @@ This work builds directly on open templates, constructions, and community benchm
 - **H.-K. Lin and L. P. Pryadko**, *Quantum two-block group algebra codes*, Phys. Rev. A 109, 022421 (2024), and the two-block code archive.
 - **N. P. Breuckmann and B. M. Terhal**, *Constructions and noise threshold of hyperbolic surface codes*, arXiv:1506.04029v2 (2015).
 - **G. Lee**, [`gideonlsx/bicycle-race`](https://github.com/gideonlsx/bicycle-race) (arXiv:2610.13880, arXiv:2609.30069), **Z. Liang et al.** (PRX Quantum 2025), **J. N. Eberhardt and V. Steffan** (2024), **N. Aydin et al.** (arXiv:2606.17268), and **Symons** (arXiv:2511.13560).
-- **Unitary Foundation qLDPC Challenge** ([`unitaryfoundation/qldpc-challenge`](https://github.com/unitaryfoundation/qldpc-challenge), checked at `aed6bc66` for Phases B–C/w8, `38e1b95bb3a07abc587cdb1a9e6f0454bca92240` for Phase D, `5d97ac8bf687299611d3b431311572451057dce9` for Phase E, and `43875887d1a48bf4269c63d74020e684a57dd21f` for Phase F) and **QECDB** ([`qecdb.org`](https://qecdb.org)).
+- **Unitary Foundation qLDPC Challenge** ([`unitaryfoundation/qldpc-challenge`](https://github.com/unitaryfoundation/qldpc-challenge), checked at `aed6bc66` for Phases B–C/w8, `38e1b95bb3a07abc587cdb1a9e6f0454bca92240` for Phase D, `5d97ac8bf687299611d3b431311572451057dce9` for Phase E, `43875887d1a48bf4269c63d74020e684a57dd21f` for Phase F, `2e4adbc7024ae4f509cb4abd66334cbd9539ee09` for Phase G, and `719d99facf6f7115411b48eecb2f3a87ac0b70b3` for Phases H–I) and **QECDB** ([`qecdb.org`](https://qecdb.org)).
