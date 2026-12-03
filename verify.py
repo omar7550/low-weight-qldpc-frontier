@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 132 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 133 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
 floating-point arithmetic in mathematical checks) plus all eight bundled C11
@@ -74,6 +74,7 @@ EXACT_DISTANCE_CERTS = [
     ("w6_phasel_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
     ("w6_phasem_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
     ("w6_phasen_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
+    ("w6_phaseo_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
     ("w6_crown_exact_distances.json", "src/certify_w6_crown_cluster.c"),
     ("w8_exact_distances.json", None),
     ("w8_phase2_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
@@ -92,6 +93,7 @@ EXACTB_CROSSCHECKS = [
     ("w6_phasel_crosscheck_exactB.json", "w6_phasel_exact_distances.json"),
     ("w6_phasem_crosscheck_exactB.json", "w6_phasem_exact_distances.json"),
     ("w6_phasen_crosscheck_exactB.json", "w6_phasen_exact_distances.json"),
+    ("w6_phaseo_crosscheck_exactB.json", "w6_phaseo_exact_distances.json"),
     ("w6_crown_crosscheck_exactB.json", "w6_crown_exact_distances.json"),
     ("w8_phase2_crosscheck_exactB.json", "w8_phase2_exact_distances.json"),
     ("w8_phase3_crosscheck_exactB.json", "w8_phase3_exact_distances.json"),
@@ -103,6 +105,7 @@ N2K_PULLBACK_CERTS = [
     ("data/qldpc/w6_phasel/n2k_witness_pullback.json", "data/certificates/w6_phasel_exact_distances.json"),
     ("data/qldpc/w6_phasem/n2k_witness_pullback.json", "data/certificates/w6_phasem_exact_distances.json"),
     ("data/qldpc/w6_phasen/n2k_witness_pullback.json", "data/certificates/w6_phasen_exact_distances.json"),
+    ("data/qldpc/w6_phaseo/n2k_witness_pullback.json", "data/certificates/w6_phaseo_exact_distances.json"),
 ]
 
 
@@ -539,7 +542,7 @@ def select_prover(entry: dict, bins: dict[str, Path]) -> Path:
         return bins["certify_w8_phase2_cluster"]
     if fam == "w6_crown":
         return bins["certify_w6_crown_cluster"]
-    if fam in {"w6_phasel", "w6_phasem", "w6_phasen"} or entry["n"] > 4096:
+    if fam in {"w6_phasel", "w6_phasem", "w6_phasen", "w6_phaseo"} or entry["n"] > 4096:
         return bins["certify_w6_phasel_cluster"]
     if fam in {"w6_phasej", "w6_phasek", "w6_compact_n1000"} or entry["n"] > 2048:
         return bins["certify_w6_phasej_cluster"]
@@ -571,7 +574,7 @@ def main() -> int:
     dt = time.monotonic() - t0
     counts = summary["counts"]
     print(
-        f"[OK] Exact GF(2), SHA-256, automorphism, exactB cross-check (14/14 files), and Z/X logical-witness checks passed "
+        f"[OK] Exact GF(2), SHA-256, automorphism, exactB cross-check ({len(EXACTB_CROSSCHECKS)}/{len(EXACTB_CROSSCHECKS)} files), and Z/X logical-witness checks passed "
         f"for all {len(codes)}/{len(codes)} codes in {dt:.2f}s "
         f"({counts['new_w6_codes']} new weight-6 lifts across {counts['new_w6_distinct_triples']} triples + "
         f"{counts['new_w8_codes']} new weight-8 CSS frontier codes + "
@@ -584,7 +587,7 @@ def main() -> int:
     dt_th = time.monotonic() - t1
     print(
         f"[OK] Live exact symbolic structural theorem checks & N_2(K)/pullback/regression certificate audits passed "
-        f"(Phases G–N) in {dt_th:.2f}s."
+        f"(Phases G–O) in {dt_th:.2f}s."
     )
 
     if args.skip_live_c:

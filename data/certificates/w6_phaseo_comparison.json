@@ -1,0 +1,340 @@
+{
+ "schema": "qc-lab/w6-phaseo-comparison/v1",
+ "inputs_sha256": {
+  "data/qldpc/w6_phaseo/w6_phaseo_exact_distances.json": "684a0436ebafddabec4296a485f134c18f8241176d37980e5a783c9b062d9f54",
+  "data/qldpc/w6_phaseo/board_pin.json": "09844765121b44eb927c8bf1fcdc60471b47276bfa8a0e0051cc25c703e55594",
+  "data/qldpc/w6_phasec/prior_art_w6_snapshot_n800.json": "37f43f635c1e7f1d2614019b51a6e788dea2b852fa0bdfbb62890fbb3f33b3e9",
+  "data/qldpc/w6_phasec/qecdb_snapshot.json.gz": "df528f391f42b446df29b24c3d47a7cfdec3ad8e166845d934dc4da5e0aa41d1",
+  "data/qldpc/w6_phasec/qecdb_snapshot_meta.json": "97f43c36bf5646988245e84d08db9e91d47f5d421e114eeda90cc11fb7ed0cea",
+  "data/qldpc/w6_phased/primary_source_126_44_4.json": "3180a7961b963dfb258c6f4c9b800dc44eade70ce2bf7749e97892dff40b91f8",
+  "data/qldpc/w6_phasef/primary_source_480_24_8.json": "211f4533c2cc77b9deb695fdfa9c3b7d70668b5c10fb5bbc9c3744f0e2b63849"
+ },
+ "board_pin_commit": "f54d4345ed28268a3c8a2a0bc3f5c555fa783c76",
+ "qecdb": {
+  "retrieved_utc": "2026-11-30T10:49:21Z",
+  "rows": 38280,
+  "rows_with_check_weight_at_most_6": 2977,
+  "population": "QECDB classes with stabWMax <= 6 or class_max_check_weight <= 6 (any code type)"
+ },
+ "triples": [
+  {
+   "triple": [
+    5250,
+    750,
+    26
+   ],
+   "kd2n": "676/7",
+   "kd2n_float": 96.571429,
+   "code_ids": [
+    "pp6_5250_750_26_tkm_d_G375_1"
+   ],
+   "board_pin": {
+    "entries_weight_le_6": {
+     "css": 1381,
+     "stabilizer": 111
+    },
+    "classes": {
+     "not comparable": 1492
+    },
+    "equal_or_dominating_entries": [],
+    "dominated_entries": [],
+    "direct_sum_target_d_css": 17,
+    "direct_sum_target_d_css_and_stabilizer": 17,
+    "new_against_direct_sums": true,
+    "kd2n_vs_css": {
+     "class": "above (confirmed)",
+     "best": {
+      "n": 768,
+      "k": 98,
+      "d": 18,
+      "status": "upper_bound",
+      "ref": "codes/768-98-18.json"
+     },
+     "best_kd2n": "1323/32",
+     "upper_bound_points_at_or_above": [],
+     "estimate_or_lower_bound_points_with_n_le": [],
+     "estimate_or_lower_bound_points_nominal_at_or_above": []
+    },
+    "kd2n_vs_css_and_stabilizer": {
+     "class": "above (confirmed)",
+     "best": {
+      "n": 768,
+      "k": 98,
+      "d": 18,
+      "status": "upper_bound",
+      "ref": "codes/768-98-18.json"
+     },
+     "best_kd2n": "1323/32",
+     "upper_bound_points_at_or_above": [],
+     "estimate_or_lower_bound_points_with_n_le": [],
+     "estimate_or_lower_bound_points_nominal_at_or_above": []
+    },
+    "earned_tiers": {
+     "classes": {
+      "not comparable": 1492
+     },
+     "direct_sum_target_d_css": 17,
+     "direct_sum_target_d_css_and_stabilizer": 17,
+     "kd2n_class_css": "above (confirmed)",
+     "kd2n_class_css_and_stabilizer": "above (confirmed)"
+    },
+    "same_under_earned_tiers": true
+   },
+   "phasec_snapshot_n_le_800": {
+    "scope_note": "prior_art_w6_snapshot_n800.json contains points with n' <= 800; direct-sum closure evaluated up to n",
+    "css_frontier_nominal": {
+     "target_d": 15,
+     "new_on_frontier": true,
+     "equal_published": [],
+     "dominated_published_count": 0,
+     "dominates_published_same_n_or_k": [],
+     "best_published_kd2n_with_n_le": {
+      "value": "225/7",
+      "float": 32.1429,
+      "code": [
+       700,
+       100,
+       15
+      ],
+      "exact": false,
+      "ref": "codes/700-100-15.json"
+     },
+     "best_exact_published_kd2n_with_n_le": {
+      "float": 32.1429,
+      "code": [
+       742,
+       106,
+       15
+      ],
+      "ref": "codes/742-106-15.json"
+     },
+     "kd2n": {
+      "value": "676/7",
+      "float": 96.5714
+     },
+     "kd2n_record_for_n_le": true,
+     "smallest_published_n_with_d_at_least": 318
+    },
+    "css_status_split": {
+     "confirmed": {
+      "population": "exact and upper_bound points",
+      "points_with_n_le": 4379,
+      "target_d": 15,
+      "new_on_frontier": true,
+      "best_kd2n_with_n_le": {
+       "value": "225/7",
+       "float": 32.1429,
+       "code": [
+        700,
+        100,
+        15
+       ],
+       "exact": false,
+       "ref": "codes/700-100-15.json"
+      },
+      "kd2n_record_for_n_le": true
+     },
+     "nominal_uncertain": {
+      "population": "estimate and lower_bound points, nominal values",
+      "points_with_n_le": 6,
+      "by_status": {
+       "estimate": 6,
+       "lower_bound": 0
+      },
+      "nominal_kd2n_at_or_above_ours": [],
+      "could_join_a_dominating_direct_sum": [
+       "literature_v8 line 2556 (BT Fig.12b legend)",
+       "literature_v8 line 295 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 298 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 301 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 302 (Table I, Sec. V (arXiv:2605.14173v1))",
+       "literature_v8 line 303 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      ]
+     }
+    },
+    "with_noncss_frontier_nominal": {
+     "target_d": 15,
+     "new_on_frontier": true,
+     "equal_published": []
+    },
+    "with_noncss_status_split": {
+     "confirmed": {
+      "population": "exact and upper_bound points",
+      "points_with_n_le": 4474,
+      "target_d": 15,
+      "new_on_frontier": true,
+      "best_kd2n_with_n_le": {
+       "value": "8192/231",
+       "float": 35.4632,
+       "code": [
+        693,
+        6,
+        64
+       ],
+       "exact": false,
+       "ref": "codes/693-6-64.json"
+      },
+      "kd2n_record_for_n_le": true
+     },
+     "nominal_uncertain": {
+      "population": "estimate and lower_bound points, nominal values",
+      "points_with_n_le": 6,
+      "by_status": {
+       "estimate": 6,
+       "lower_bound": 0
+      },
+      "nominal_kd2n_at_or_above_ours": [],
+      "could_join_a_dominating_direct_sum": [
+       "literature_v8 line 2556 (BT Fig.12b legend)",
+       "literature_v8 line 295 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 298 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 301 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+       "literature_v8 line 302 (Table I, Sec. V (arXiv:2605.14173v1))",
+       "literature_v8 line 303 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      ]
+     }
+    },
+    "kd2n_vs_css": {
+     "class": "above (confirmed)",
+     "best": {
+      "n": 742,
+      "k": 106,
+      "d": 15,
+      "status": "exact",
+      "ref": "codes/742-106-15.json"
+     },
+     "best_kd2n": "225/7",
+     "upper_bound_points_at_or_above": [],
+     "estimate_or_lower_bound_points_with_n_le": [
+      {
+       "n": 480,
+       "k": 24,
+       "d": 8,
+       "status": "estimate",
+       "ref": "literature_v8 line 295 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 600,
+       "k": 24,
+       "d": 9,
+       "status": "estimate",
+       "ref": "literature_v8 line 298 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 672,
+       "k": 24,
+       "d": 11,
+       "status": "estimate",
+       "ref": "literature_v8 line 301 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 730,
+       "k": 18,
+       "d": 20,
+       "status": "estimate",
+       "ref": "literature_v8 line 302 (Table I, Sec. V (arXiv:2605.14173v1))"
+      },
+      {
+       "n": 756,
+       "k": 18,
+       "d": 13,
+       "status": "estimate",
+       "ref": "literature_v8 line 303 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 126,
+       "k": 44,
+       "d": 4,
+       "status": "estimate",
+       "ref": "literature_v8 line 2556 (BT Fig.12b legend)"
+      }
+     ],
+     "estimate_or_lower_bound_points_nominal_at_or_above": []
+    },
+    "kd2n_vs_css_and_noncss": {
+     "class": "above (confirmed)",
+     "best": {
+      "n": 693,
+      "k": 6,
+      "d": 64,
+      "status": "upper_bound",
+      "ref": "codes/693-6-64.json"
+     },
+     "best_kd2n": "8192/231",
+     "upper_bound_points_at_or_above": [],
+     "estimate_or_lower_bound_points_with_n_le": [
+      {
+       "n": 480,
+       "k": 24,
+       "d": 8,
+       "status": "estimate",
+       "ref": "literature_v8 line 295 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 600,
+       "k": 24,
+       "d": 9,
+       "status": "estimate",
+       "ref": "literature_v8 line 298 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 672,
+       "k": 24,
+       "d": 11,
+       "status": "estimate",
+       "ref": "literature_v8 line 301 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 730,
+       "k": 18,
+       "d": 20,
+       "status": "estimate",
+       "ref": "literature_v8 line 302 (Table I, Sec. V (arXiv:2605.14173v1))"
+      },
+      {
+       "n": 756,
+       "k": 18,
+       "d": 13,
+       "status": "estimate",
+       "ref": "literature_v8 line 303 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))"
+      },
+      {
+       "n": 126,
+       "k": 44,
+       "d": 4,
+       "status": "estimate",
+       "ref": "literature_v8 line 2556 (BT Fig.12b legend)"
+      }
+     ],
+     "estimate_or_lower_bound_points_nominal_at_or_above": []
+    }
+   },
+   "primary_sources_reading": {
+    "points": [
+     {
+      "ref": "literature_v8 line 2556 (BT Fig.12b legend)",
+      "reported_d": 4,
+      "treated_as": "exact"
+     },
+     {
+      "ref": "literature_v8 line 295 (Table 2 (w=6, 4D MM) (arXiv:2601.18879v2))",
+      "reported_d": 8,
+      "treated_as": "upper_bound"
+     }
+    ],
+    "new_on_frontier": true,
+    "could_join_a_dominating_direct_sum": []
+   },
+   "qecdb": {
+    "equal_parameters": [],
+    "confirmed_dominators": [],
+    "possible_dominators_or_equal": [],
+    "all_weights": {
+     "confirmed_dominators": 0,
+     "smallest_check_weight_of_a_confirmed_dominator": null,
+     "example_at_that_weight": null
+    }
+   }
+  }
+ ]
+}
