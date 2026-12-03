@@ -1,0 +1,66 @@
+{
+ "schema": "qc-lab/w6-phasel-exactB-crosscheck/v1",
+ "program": {
+  "repository": "https://github.com/TimoKellerMath/quantum-error-correction",
+  "commit": "2a15e549f6f49b58a0dbcfe34f32d3c05534be18",
+  "file": "two-block-and-amplified-codes/src/exactB.c",
+  "sha256": "e793e5b34eb60098f9ff72d02f6608e4a7f5975fc8e4f02ada8b5213ad0ae1a1",
+  "license": "MIT"
+ },
+ "note": "independent third-party cross-check; the certificate does not depend on it",
+ "certificate_sha256": "c159cf740f5f2a84bb5a524433cfb19ef3fa9739ce2b3e7da14cea09e991d85a",
+ "all_agree": true,
+ "runs": [
+  {
+   "code_id": "pp6_3024_432_22_tkm_d_G216_4",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 21, d_Z >= 22",
+   "result": "RESULT side=Z W=21 searched=21 found=none nodes=132910013 generated=504733070 leaves=0 threads=4",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_3024_432_22_tkm_d_G216_4",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 22",
+   "result": "RESULT side=Z W=22 searched=22 found=yes nodes=206113776 generated=795882054 leaves=1 threads=4",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_3024_432_22_tkm_d_G216_4",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 21, d_X >= 22",
+   "result": "RESULT side=X W=21 searched=21 found=none nodes=117125659 generated=408791191 leaves=0 threads=4",
+   "agrees": true
+  },
+  {
+   "code_id": "pp6_3024_432_22_tkm_d_G216_4",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 22",
+   "result": "RESULT side=X W=22 searched=22 found=yes nodes=47918148 generated=179588370 leaves=1 threads=4",
+   "agrees": true
+  }
+ ],
+ "procedure": "main() of scripts/crosscheck_w6_phasec_exactB.py (unchanged) via scripts/crosscheck_w6_phased_exactB.py, certificate data/qldpc/w6_phasel/w6_phasel_exact_distances.json",
+ "arguments": {
+  "threads": 4,
+  "no_symmetry_max_n": 0,
+  "only": ""
+ },
+ "binary_build": "cc -O3 -march=native -pthread two-block-and-amplified-codes/src/exactB.c (the repository Makefile rule)"
+}

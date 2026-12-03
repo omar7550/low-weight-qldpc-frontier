@@ -1,0 +1,278 @@
+{
+ "schema": "qc-lab/tkm-d-n2k-universal-lb/v1",
+ "template": "tkm_d",
+ "templates_sha256": "47daf4c598aaf208d797056b7cb2390cf7107f3d94d8932795c1c408c64e61d8",
+ "c_source_sha256": "806afd87d23cde66f820d39038c3d6f14787ef343c105e981240aed468faca22",
+ "maxw_searched": 21,
+ "proven_universal_d_lb": 22,
+ "sectors": {
+  "sector_Z": {
+   "maxw_searched": 21,
+   "first_cluster_w": 0,
+   "proven_universal_lb": 22,
+   "total_nodes": 783691214,
+   "levels": [
+    {
+     "w": 1,
+     "nodes": 8,
+     "found": 0,
+     "sec": 0.2
+    },
+    {
+     "w": 2,
+     "nodes": 8,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 3,
+     "nodes": 24,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 4,
+     "nodes": 41,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 5,
+     "nodes": 101,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 6,
+     "nodes": 222,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 7,
+     "nodes": 621,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 8,
+     "nodes": 1472,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 9,
+     "nodes": 3838,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 10,
+     "nodes": 9508,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 11,
+     "nodes": 24982,
+     "found": 0,
+     "sec": 0.1
+    },
+    {
+     "w": 12,
+     "nodes": 65866,
+     "found": 0,
+     "sec": 0.12
+    },
+    {
+     "w": 13,
+     "nodes": 177944,
+     "found": 0,
+     "sec": 0.16
+    },
+    {
+     "w": 14,
+     "nodes": 466776,
+     "found": 0,
+     "sec": 0.26
+    },
+    {
+     "w": 15,
+     "nodes": 1253155,
+     "found": 0,
+     "sec": 0.52
+    },
+    {
+     "w": 16,
+     "nodes": 3385916,
+     "found": 0,
+     "sec": 1.23
+    },
+    {
+     "w": 17,
+     "nodes": 9207884,
+     "found": 0,
+     "sec": 3.17
+    },
+    {
+     "w": 18,
+     "nodes": 24547251,
+     "found": 0,
+     "sec": 8.1
+    },
+    {
+     "w": 19,
+     "nodes": 67298619,
+     "found": 0,
+     "sec": 22.9
+    },
+    {
+     "w": 20,
+     "nodes": 181303933,
+     "found": 0,
+     "sec": 59.32
+    },
+    {
+     "w": 21,
+     "nodes": 495943045,
+     "found": 0,
+     "sec": 169.2
+    }
+   ]
+  },
+  "sector_X": {
+   "maxw_searched": 21,
+   "first_cluster_w": 0,
+   "proven_universal_lb": 22,
+   "total_nodes": 638417145,
+   "levels": [
+    {
+     "w": 1,
+     "nodes": 8,
+     "found": 0,
+     "sec": 0.18
+    },
+    {
+     "w": 2,
+     "nodes": 8,
+     "found": 0,
+     "sec": 0.07
+    },
+    {
+     "w": 3,
+     "nodes": 19,
+     "found": 0,
+     "sec": 0.07
+    },
+    {
+     "w": 4,
+     "nodes": 45,
+     "found": 0,
+     "sec": 0.07
+    },
+    {
+     "w": 5,
+     "nodes": 104,
+     "found": 0,
+     "sec": 0.08
+    },
+    {
+     "w": 6,
+     "nodes": 246,
+     "found": 0,
+     "sec": 0.07
+    },
+    {
+     "w": 7,
+     "nodes": 574,
+     "found": 0,
+     "sec": 0.08
+    },
+    {
+     "w": 8,
+     "nodes": 1401,
+     "found": 0,
+     "sec": 0.08
+    },
+    {
+     "w": 9,
+     "nodes": 3598,
+     "found": 0,
+     "sec": 0.08
+    },
+    {
+     "w": 10,
+     "nodes": 8861,
+     "found": 0,
+     "sec": 0.08
+    },
+    {
+     "w": 11,
+     "nodes": 22975,
+     "found": 0,
+     "sec": 0.09
+    },
+    {
+     "w": 12,
+     "nodes": 60588,
+     "found": 0,
+     "sec": 0.1
+    },
+    {
+     "w": 13,
+     "nodes": 155708,
+     "found": 0,
+     "sec": 0.14
+    },
+    {
+     "w": 14,
+     "nodes": 402631,
+     "found": 0,
+     "sec": 0.23
+    },
+    {
+     "w": 15,
+     "nodes": 1076319,
+     "found": 0,
+     "sec": 0.45
+    },
+    {
+     "w": 16,
+     "nodes": 2904189,
+     "found": 0,
+     "sec": 1.07
+    },
+    {
+     "w": 17,
+     "nodes": 7418037,
+     "found": 0,
+     "sec": 2.55
+    },
+    {
+     "w": 18,
+     "nodes": 20596453,
+     "found": 0,
+     "sec": 6.93
+    },
+    {
+     "w": 19,
+     "nodes": 55437547,
+     "found": 0,
+     "sec": 18.21
+    },
+    {
+     "w": 20,
+     "nodes": 149753877,
+     "found": 0,
+     "sec": 49.79
+    },
+    {
+     "w": 21,
+     "nodes": 400573957,
+     "found": 0,
+     "sec": 133.63
+    }
+   ]
+  }
+ }
+}

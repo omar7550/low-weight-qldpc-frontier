@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 104 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 132 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
-floating-point arithmetic in mathematical checks) plus the bundled C11 exact
-cluster branch-and-bound distance provers `src/certify_w6_cluster.c` and
-`src/certify_w6_phaseh_cluster.c`.
+floating-point arithmetic in mathematical checks) plus all eight bundled C11
+exact cluster branch-and-bound distance and infinite-group N_2(K) provers
+under `src/`.
 """
 
 from __future__ import annotations
@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -31,9 +32,24 @@ DEFAULT_LIVE_BENCHMARKS = [
     ("new_120_8_15", 1, 15),
 ]
 
-PHASEH_LIVE_CROSSCHECKS = [
-    ("pp6_252_36_12_tkm_c_C18", 1, 12),
-    ("pp6_350_50_13_tkm_d_C25", 1, 13),
+PROVER_LIVE_CHECKS = [
+    ("certify_w6_phaseh_cluster", "pp6_252_36_12_tkm_c_C18", 1, 12),
+    ("certify_w6_phaseh_cluster", "pp6_350_50_13_tkm_d_C25", 1, 13),
+    ("certify_w6_phasej_cluster", "pp6_924_132_17_tkm_d_G66_1", 1, 17),
+    ("certify_w6_phasel_cluster", "pp6_924_132_17_tkm_d_G66_1", 1, 17),
+    ("certify_w6_crown_cluster", "mm7x16_45_1_720_92_17", 1, 17),
+    ("certify_w8_phase2_cluster", "p2_320_36_16", 1, 16),
+]
+
+C_PROVERS = [
+    ("src/certify_w6_cluster.c", "certify_w6_cluster"),
+    ("src/certify_w6_phaseh_cluster.c", "certify_w6_phaseh_cluster"),
+    ("src/certify_w6_phasej_cluster.c", "certify_w6_phasej_cluster"),
+    ("src/certify_w6_phasel_cluster.c", "certify_w6_phasel_cluster"),
+    ("src/certify_w6_crown_cluster.c", "certify_w6_crown_cluster"),
+    ("src/certify_w8_phase2_cluster.c", "certify_w8_phase2_cluster"),
+    ("src/verify_tkm_d_n2k_phasek.c", "verify_tkm_d_n2k_phasek"),
+    ("src/verify_tkm_d_n2k_phasel.c", "verify_tkm_d_n2k_phasel"),
 ]
 
 STRUCTURAL_THEOREM_CHECKS = [
@@ -41,6 +57,52 @@ STRUCTURAL_THEOREM_CHECKS = [
     ("scripts/analyze_tkm_d_semidirect.py", "data/qldpc/w6_phaseh/tkm_d_semidirect_analysis.json"),
     ("scripts/verify_tkm_d_semidirect_ceiling.py", "data/qldpc/w6_phaseh/tkm_d_semidirect_ceiling.json"),
     ("scripts/analyze_tkm_d_nilpotent.py", "data/qldpc/w6_phasei/tkm_d_nilpotent_analysis.json"),
+]
+
+EXACT_DISTANCE_CERTS = [
+    ("w6_phaseb_exact_distances.json", None),
+    ("w6_phasec_exact_distances.json", None),
+    ("w6_phased_exact_distances.json", None),
+    ("w6_phasee_exact_distances.json", None),
+    ("w6_phasef_exact_distances.json", None),
+    ("w6_phaseg_exact_distances.json", None),
+    ("w6_phaseh_exact_distances.json", "src/certify_w6_phaseh_cluster.c"),
+    ("w6_phasei_exact_distances.json", "src/certify_w6_phaseh_cluster.c"),
+    ("w6_phasej_exact_distances.json", "src/certify_w6_phasej_cluster.c"),
+    ("w6_phasek_exact_distances.json", "src/certify_w6_phasej_cluster.c"),
+    ("w6_compact_n1000_exact_distances.json", "src/certify_w6_phasej_cluster.c"),
+    ("w6_phasel_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
+    ("w6_phasem_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
+    ("w6_phasen_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
+    ("w6_crown_exact_distances.json", "src/certify_w6_crown_cluster.c"),
+    ("w8_exact_distances.json", None),
+    ("w8_phase2_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
+    ("w8_phase3_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
+]
+
+EXACTB_CROSSCHECKS = [
+    ("w6_phasee_crosscheck_exactB.json", "w6_phasee_exact_distances.json"),
+    ("w6_phasef_crosscheck_exactB.json", "w6_phasef_exact_distances.json"),
+    ("w6_phaseg_crosscheck_exactB.json", "w6_phaseg_exact_distances.json"),
+    ("w6_phaseh_crosscheck_exactB.json", "w6_phaseh_exact_distances.json"),
+    ("w6_phasei_crosscheck_exactB.json", "w6_phasei_exact_distances.json"),
+    ("w6_phasej_crosscheck_exactB.json", "w6_phasej_exact_distances.json"),
+    ("w6_phasek_crosscheck_exactB.json", "w6_phasek_exact_distances.json"),
+    ("w6_compact_n1000_crosscheck_exactB.json", "w6_compact_n1000_exact_distances.json"),
+    ("w6_phasel_crosscheck_exactB.json", "w6_phasel_exact_distances.json"),
+    ("w6_phasem_crosscheck_exactB.json", "w6_phasem_exact_distances.json"),
+    ("w6_phasen_crosscheck_exactB.json", "w6_phasen_exact_distances.json"),
+    ("w6_crown_crosscheck_exactB.json", "w6_crown_exact_distances.json"),
+    ("w8_phase2_crosscheck_exactB.json", "w8_phase2_exact_distances.json"),
+    ("w8_phase3_crosscheck_exactB.json", "w8_phase3_exact_distances.json"),
+]
+
+N2K_PULLBACK_CERTS = [
+    ("data/qldpc/w6_phasej/n2k_witness_pullback.json", "data/certificates/w6_phasej_exact_distances.json"),
+    ("data/qldpc/w6_phasek/n2k_witness_pullback.json", "data/certificates/w6_phasek_exact_distances.json"),
+    ("data/qldpc/w6_phasel/n2k_witness_pullback.json", "data/certificates/w6_phasel_exact_distances.json"),
+    ("data/qldpc/w6_phasem/n2k_witness_pullback.json", "data/certificates/w6_phasem_exact_distances.json"),
+    ("data/qldpc/w6_phasen/n2k_witness_pullback.json", "data/certificates/w6_phasen_exact_distances.json"),
 ]
 
 
@@ -52,7 +114,9 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def parse_matrix_file(path: Path) -> tuple[int, list[int], list[int], list[list[int]], int]:
+def parse_matrix_file(
+    path: Path,
+) -> tuple[int, list[int], list[int], list[list[int]], list[list[int]], list[list[int]], int]:
     lines = [ln.strip() for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
     header = [int(x) for x in lines[0].split()]
     if len(header) != 4:
@@ -63,9 +127,10 @@ def parse_matrix_file(path: Path) -> tuple[int, list[int], list[int], list[list[
 
     max_w = 0
 
-    def parse_rows(start: int, count: int) -> list[int]:
+    def parse_rows(start: int, count: int) -> tuple[list[int], list[list[int]]]:
         nonlocal max_w
-        out: list[int] = []
+        masks: list[int] = []
+        supports: list[list[int]] = []
         for idx in range(start, start + count):
             nums = [int(x) for x in lines[idx].split()]
             w = nums[0]
@@ -79,11 +144,12 @@ def parse_matrix_file(path: Path) -> tuple[int, list[int], list[int], list[list[
                 if c < 0 or c >= n:
                     raise ValueError(f"{path}:{idx + 1}: column {c} out of range 0..{n - 1}")
                 mask |= 1 << c
-            out.append(mask)
-        return out
+            masks.append(mask)
+            supports.append(cols)
+        return masks, supports
 
-    hx = parse_rows(1, mx)
-    hz = parse_rows(1 + mx, mz)
+    hx, hx_cols = parse_rows(1, mx)
+    hz, hz_cols = parse_rows(1 + mx, mz)
 
     auts: list[list[int]] = []
     for idx in range(1 + mx + mz, 1 + mx + mz + naut):
@@ -92,7 +158,7 @@ def parse_matrix_file(path: Path) -> tuple[int, list[int], list[int], list[list[
             raise ValueError(f"{path}:{idx + 1}: invalid automorphism permutation")
         auts.append(perm)
 
-    return n, hx, hz, auts, max_w
+    return n, hx, hz, hx_cols, hz_cols, auts, max_w
 
 
 def gf2_basis(rows: list[int]) -> dict[int, int]:
@@ -140,7 +206,7 @@ def verify_code_exact(entry: dict) -> None:
     if actual_sha != entry["input_sha256"]:
         raise RuntimeError(f"{entry['code_id']}: SHA-256 mismatch ({actual_sha} != {entry['input_sha256']})")
 
-    n, hx, hz, auts, max_w = parse_matrix_file(mat_path)
+    n, hx, hz, hx_cols, hz_cols, auts, max_w = parse_matrix_file(mat_path)
     if n != entry["n"]:
         raise RuntimeError(f"{entry['code_id']}: n mismatch ({n} != {entry['n']})")
     if max_w != entry["max_check_weight"]:
@@ -149,11 +215,21 @@ def verify_code_exact(entry: dict) -> None:
     if max_w > expected_limit:
         raise RuntimeError(f"{entry['code_id']}: check weight {max_w} exceeds {expected_limit}")
 
-    # Exact CSS orthogonality: H_X H_Z^T = 0 (mod 2)
-    for rx in hx:
-        for rz in hz:
-            if (rx & rz).bit_count() & 1:
-                raise RuntimeError(f"{entry['code_id']}: H_X and H_Z do not commute")
+    # Exact CSS orthogonality: H_X H_Z^T = 0 (mod 2), via sparse column incidence
+    z_by_col: list[list[int]] = [[] for _ in range(n)]
+    for zi, cols in enumerate(hz_cols):
+        for c in cols:
+            z_by_col[c].append(zi)
+    for cols in hx_cols:
+        odd_z: set[int] = set()
+        for c in cols:
+            for zi in z_by_col[c]:
+                if zi in odd_z:
+                    odd_z.remove(zi)
+                else:
+                    odd_z.add(zi)
+        if odd_z:
+            raise RuntimeError(f"{entry['code_id']}: H_X and H_Z do not commute")
 
     # Exact GF(2) ranks and logical dimension k
     bx = gf2_basis(hx)
@@ -191,6 +267,8 @@ def verify_code_exact(entry: dict) -> None:
 
     # Exact rational k d^2 / n check
     d = min(entry["d_Z"], entry["d_X"])
+    if d != entry["d"]:
+        raise RuntimeError(f"{entry['code_id']}: d mismatch ({d} != {entry['d']})")
     frac = Fraction(k * d * d, n)
     if f"{frac.numerator}/{frac.denominator}" != entry["kd2_over_n_exact"]:
         raise RuntimeError(f"{entry['code_id']}: rational kd^2/n mismatch")
@@ -198,46 +276,67 @@ def verify_code_exact(entry: dict) -> None:
 
 def verify_raw_certificates(summary: dict) -> None:
     by_id = {c["code_id"]: c for c in summary["codes"]}
-    for fname in (
-        "w6_phaseb_exact_distances.json",
-        "w6_phasec_exact_distances.json",
-        "w6_phased_exact_distances.json",
-        "w6_phasee_exact_distances.json",
-        "w6_phasef_exact_distances.json",
-        "w6_phaseg_exact_distances.json",
-        "w6_phaseh_exact_distances.json",
-        "w6_phasei_exact_distances.json",
-        "w8_exact_distances.json",
-    ):
-        cert = json.loads((ROOT / "data/certificates" / fname).read_text(encoding="utf-8"))
+    seen_cert_ids: set[str] = set()
+
+    for fname, prover_src_rel in EXACT_DISTANCE_CERTS:
+        cert_path = ROOT / "data/certificates" / fname
+        cert = json.loads(cert_path.read_text(encoding="utf-8"))
+        if prover_src_rel is not None:
+            expected_prover_sha = sha256_file(ROOT / prover_src_rel)
+            recorded_prover_sha = cert.get("prover_c_sha256")
+            if recorded_prover_sha is None and isinstance(cert.get("source_sha256"), dict):
+                for key, val in cert["source_sha256"].items():
+                    if Path(key).name == Path(prover_src_rel).name:
+                        recorded_prover_sha = val
+                        break
+            if recorded_prover_sha is not None and recorded_prover_sha != expected_prover_sha:
+                raise RuntimeError(
+                    f"{fname}: prover SHA-256 mismatch ({recorded_prover_sha} != {expected_prover_sha})"
+                )
+
         for e in cert["entries"]:
-            row = by_id.get(e["code_id"])
+            cid = e["code_id"]
+            seen_cert_ids.add(cid)
+            row = by_id.get(cid)
             if row is None:
-                raise RuntimeError(f"{fname}: missing {e['code_id']} in codes_summary.json")
+                raise RuntimeError(f"{fname}: missing {cid} in codes_summary.json")
             if e["input_sha256"] != row["input_sha256"]:
-                raise RuntimeError(f"{fname}: sha mismatch on {e['code_id']}")
+                raise RuntimeError(f"{fname}: sha mismatch on {cid}")
             runs = e["runs"]
             run_list = list(runs.values()) if isinstance(runs, dict) else list(runs)
             if not run_list:
-                raise RuntimeError(f"{fname}: empty runs on {e['code_id']}")
+                raise RuntimeError(f"{fname}: empty runs on {cid}")
             for r in run_list:
                 for side_key, exp_d in (("sector_Z", row["d_Z"]), ("sector_X", row["d_X"])):
                     sec = r[side_key]
                     if int(sec["exact_d"]) != exp_d or not bool(sec["complete"]):
-                        raise RuntimeError(f"{fname}: incomplete or mismatched {side_key} on {e['code_id']}")
+                        raise RuntimeError(f"{fname}: incomplete or mismatched {side_key} on {cid}")
 
-    for ph in ("e", "f", "g", "h", "i"):
-        cc_path = ROOT / f"data/certificates/w6_phase{ph}_crosscheck_exactB.json"
-        cert_path = ROOT / f"data/certificates/w6_phase{ph}_exact_distances.json"
+    if seen_cert_ids != set(by_id.keys()):
+        missing = sorted(set(by_id.keys()) - seen_cert_ids)
+        raise RuntimeError(f"Summary codes not covered by raw certificates: {missing}")
+
+    for cc_name, cert_name in EXACTB_CROSSCHECKS:
+        cc_path = ROOT / "data/certificates" / cc_name
+        cert_path = ROOT / "data/certificates" / cert_name
         cc = json.loads(cc_path.read_text(encoding="utf-8"))
+        cert = json.loads(cert_path.read_text(encoding="utf-8"))
         if not bool(cc.get("all_agree")):
-            raise RuntimeError(f"{cc_path.name}: all_agree is not True")
+            raise RuntimeError(f"{cc_name}: all_agree is not True")
         cert_sha = sha256_file(cert_path)
         if cc.get("certificate_sha256") != cert_sha:
-            raise RuntimeError(f"{cc_path.name}: certificate_sha256 mismatch ({cc.get('certificate_sha256')} != {cert_sha})")
+            raise RuntimeError(f"{cc_name}: certificate_sha256 mismatch ({cc.get('certificate_sha256')} != {cert_sha})")
         runs = cc.get("runs", [])
         if not runs or not all(bool(r.get("agrees")) for r in runs):
-            raise RuntimeError(f"{cc_path.name}: empty or disagreeing exactB runs")
+            raise RuntimeError(f"{cc_name}: empty or disagreeing exactB runs")
+        # Confirm every certified code in cert has Z and X runs at W=d-1 and W=d
+        covered = {(r["code_id"], r["side"], int(r["W"])) for r in runs}
+        for e in cert["entries"]:
+            cid = e["code_id"]
+            row = by_id[cid]
+            for side, exp_d in (("Z", row["d_Z"]), ("X", row["d_X"])):
+                if (cid, side, exp_d - 1) not in covered or (cid, side, exp_d) not in covered:
+                    raise RuntimeError(f"{cc_name}: missing exactB coverage for {cid} {side} at W={exp_d-1}/{exp_d}")
 
 
 def verify_structural_theorems() -> None:
@@ -259,6 +358,67 @@ def verify_structural_theorems() -> None:
             if got != exp:
                 raise RuntimeError(f"Structural theorem mismatch: {script_rel} vs {ref_rel}")
 
+    # Verify N_2(K) lower-bound, pullback, H(5,5;5) witness, and prover-regression certificates
+    templates_sha = sha256_file(ROOT / "data/qldpc/w6_phaseb/templates.json")
+
+    lb_j_path = ROOT / "data/qldpc/w6_phasej/tkm_d_n2k_lb.json"
+    lb_j = json.loads(lb_j_path.read_text(encoding="utf-8"))
+    if lb_j.get("templates_sha256") != templates_sha or lb_j.get("proven_universal_d_lb") != 22:
+        raise RuntimeError("w6_phasej/tkm_d_n2k_lb.json failed consistency check")
+
+    lb_k_path = ROOT / "data/qldpc/w6_phasek/tkm_d_n2k_w22.json"
+    lb_k = json.loads(lb_k_path.read_text(encoding="utf-8"))
+    if (
+        lb_k.get("templates_sha256") != templates_sha
+        or lb_k.get("c_source_sha256") != sha256_file(ROOT / "src/verify_tkm_d_n2k_phasek.c")
+        or lb_k.get("phasej_lb_sha256") != sha256_file(lb_j_path)
+        or not lb_k.get("phasej_w1_21_regression_exact")
+        or lb_k.get("proven_universal_d_lb") != 23
+        or lb_k.get("found_any_cluster") is not False
+    ):
+        raise RuntimeError("w6_phasek/tkm_d_n2k_w22.json failed consistency check")
+
+    lb_l_path = ROOT / "data/qldpc/w6_phasel/tkm_d_n2k_w23.json"
+    lb_l = json.loads(lb_l_path.read_text(encoding="utf-8"))
+    if (
+        lb_l.get("templates_sha256") != templates_sha
+        or lb_l.get("c_source_sha256") != sha256_file(ROOT / "src/verify_tkm_d_n2k_phasel.c")
+        or not lb_l.get("phasek_w1_22_regression_exact")
+        or lb_l.get("proven_universal_d_lb") != 25
+        or lb_l.get("found_any_cluster") is not False
+    ):
+        raise RuntimeError("w6_phasel/tkm_d_n2k_w23.json failed consistency check")
+
+    for pb_rel, cert_rel in N2K_PULLBACK_CERTS:
+        pb = json.loads((ROOT / pb_rel).read_text(encoding="utf-8"))
+        if not pb.get("all_witnesses_finite_group_specific"):
+            raise RuntimeError(f"{pb_rel}: all_witnesses_finite_group_specific is not True")
+        if pb.get("certificate_sha256") != sha256_file(ROOT / cert_rel):
+            raise RuntimeError(f"{pb_rel}: certificate_sha256 mismatch vs {cert_rel}")
+
+    h555 = json.loads((ROOT / "data/qldpc/w6_phasej/h555_zero_commutator_witnesses.json").read_text(encoding="utf-8"))
+    if (
+        h555.get("templates_sha256") != templates_sha
+        or not h555.get("all_zero_commutator_d_le_18_verified")
+        or len(h555.get("witnesses", [])) != 104
+    ):
+        raise RuntimeError("w6_phasej/h555_zero_commutator_witnesses.json failed consistency check")
+
+    reg_j = json.loads((ROOT / "data/qldpc/w6_phasej/prover_regression.json").read_text(encoding="utf-8"))
+    if (
+        not reg_j.get("all_agree")
+        or reg_j.get("phaseh_prover_sha256") != sha256_file(ROOT / "src/certify_w6_phaseh_cluster.c")
+        or reg_j.get("phasej_prover_sha256") != sha256_file(ROOT / "src/certify_w6_phasej_cluster.c")
+    ):
+        raise RuntimeError("w6_phasej/prover_regression.json failed consistency check")
+
+    reg_l = json.loads((ROOT / "data/qldpc/w6_phasel/prover_regression.json").read_text(encoding="utf-8"))
+    if (
+        not reg_l.get("all_agree")
+        or reg_l.get("phasel_prover_sha256") != sha256_file(ROOT / "src/certify_w6_phasel_cluster.c")
+    ):
+        raise RuntimeError("w6_phasel/prover_regression.json failed consistency check")
+
 
 def verify_checksums() -> int:
     checksums_path = ROOT / "CHECKSUMS"
@@ -279,7 +439,7 @@ def verify_checksums() -> int:
     return count
 
 
-def build_c_prover(src_rel: str = "src/certify_w6_cluster.c", bin_name: str = "certify_w6_cluster") -> Path:
+def build_c_prover(src_rel: str, bin_name: str) -> Path:
     build_dir = ROOT / "build"
     build_dir.mkdir(exist_ok=True)
     bin_path = build_dir / bin_name
@@ -329,6 +489,65 @@ def run_live_c_proof(bin_path: Path, entry: dict, sym_mode: int, maxw: int, thre
     return int(sz["exact_d"]), int(sx["exact_d"]), elapsed
 
 
+def run_live_n2k_check(
+    bin_path: Path,
+    ref_json_rel: str,
+    maxw: int,
+    threads: int,
+    split_depth: int | None = None,
+) -> float:
+    ref = json.loads((ROOT / ref_json_rel).read_text(encoding="utf-8"))
+    level_re = re.compile(
+        r"^LEVEL\s+side=([ZX])\s+w=(\d+)\s+nodes=(\d+)\s+found=(\d+).*completed_roots=(\d+)/14"
+    )
+    t0 = time.monotonic()
+    for side in ("Z", "X"):
+        cmd = [str(bin_path), side, "1", str(maxw), str(threads)]
+        if split_depth is not None:
+            cmd.append(str(split_depth))
+        proc = subprocess.run(cmd, check=True, capture_output=True, text=True)
+        exp_levels = {int(lv["w"]): lv for lv in ref["sectors"][f"sector_{side}"]["levels"]}
+        seen_w: set[int] = set()
+        for ln in proc.stdout.splitlines():
+            m = level_re.match(ln.strip())
+            if not m:
+                continue
+            s_got, w_got, nodes_got, found_got, roots_got = (
+                m.group(1),
+                int(m.group(2)),
+                int(m.group(3)),
+                int(m.group(4)),
+                int(m.group(5)),
+            )
+            if s_got != side or roots_got != 14 or found_got != 0:
+                raise RuntimeError(f"Live N_2(K) check failed on {bin_path.name} {side} w={w_got}: {ln}")
+            exp = exp_levels[w_got]
+            if nodes_got != int(exp["nodes"]):
+                raise RuntimeError(
+                    f"Live N_2(K) node mismatch on {bin_path.name} {side} w={w_got}: "
+                    f"{nodes_got} != {exp['nodes']}"
+                )
+            seen_w.add(w_got)
+        if seen_w != set(range(1, maxw + 1)):
+            raise RuntimeError(f"Live N_2(K) missing levels on {bin_path.name} {side}: {sorted(seen_w)}")
+    return time.monotonic() - t0
+
+
+def select_prover(entry: dict, bins: dict[str, Path]) -> Path:
+    fam = entry["family"]
+    if fam in {"w8_phase2", "w8_phase3"}:
+        return bins["certify_w8_phase2_cluster"]
+    if fam == "w6_crown":
+        return bins["certify_w6_crown_cluster"]
+    if fam in {"w6_phasel", "w6_phasem", "w6_phasen"} or entry["n"] > 4096:
+        return bins["certify_w6_phasel_cluster"]
+    if fam in {"w6_phasej", "w6_phasek", "w6_compact_n1000"} or entry["n"] > 2048:
+        return bins["certify_w6_phasej_cluster"]
+    if fam in {"w6_phaseh", "w6_phasei"} or entry["n"] > 1024:
+        return bins["certify_w6_phaseh_cluster"]
+    return bins["certify_w6_cluster"]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Verify low-weight CSS qLDPC codes and exact distance certificates.")
     ap.add_argument("--skip-live-c", action="store_true", help="Skip compiling and running live C11 exact distance proofs.")
@@ -350,46 +569,41 @@ def main() -> int:
         verify_code_exact(entry)
     verify_raw_certificates(summary)
     dt = time.monotonic() - t0
+    counts = summary["counts"]
     print(
-        f"[OK] Exact GF(2), SHA-256, automorphism, exactB cross-check, and Z/X logical-witness checks passed "
+        f"[OK] Exact GF(2), SHA-256, automorphism, exactB cross-check (14/14 files), and Z/X logical-witness checks passed "
         f"for all {len(codes)}/{len(codes)} codes in {dt:.2f}s "
-        f"({summary['counts']['new_w6_codes']} new weight-6 lifts across "
-        f"{summary['counts']['new_w6_distinct_triples']} triples + "
-        f"{summary['counts']['new_w8_codes']} new weight-8 CSS frontier codes + "
-        f"{summary['counts']['baselines_exact_certified']} exact-certified baselines)."
+        f"({counts['new_w6_codes']} new weight-6 lifts across {counts['new_w6_distinct_triples']} triples + "
+        f"{counts['new_w8_codes']} new weight-8 CSS frontier codes + "
+        f"{counts['main_only_superseded_w6_codes']} main-only superseded weight-6 + "
+        f"{counts['baselines_exact_certified']} exact-certified baselines)."
     )
 
     t1 = time.monotonic()
     verify_structural_theorems()
     dt_th = time.monotonic() - t1
     print(
-        f"[OK] Live exact symbolic structural theorem checks passed "
-        f"(Phase G abelian ceiling, Phase H involution-semidirect analysis & ceiling, "
-        f"Phase I N_2(K) center theorem) in {dt_th:.2f}s."
+        f"[OK] Live exact symbolic structural theorem checks & N_2(K)/pullback/regression certificate audits passed "
+        f"(Phases G–N) in {dt_th:.2f}s."
     )
 
     if args.skip_live_c:
         return 0
 
-    bin_base = build_c_prover("src/certify_w6_cluster.c", "certify_w6_cluster")
-    bin_phaseh = build_c_prover("src/certify_w6_phaseh_cluster.c", "certify_w6_phaseh_cluster")
-    print(
-        f"[OK] Compiled strict C11 exact distance provers: "
-        f"{bin_base.relative_to(ROOT)} and {bin_phaseh.relative_to(ROOT)}"
-    )
+    bins: dict[str, Path] = {}
+    for src_rel, bin_name in C_PROVERS:
+        bins[bin_name] = build_c_prover(src_rel, bin_name)
+    print(f"[OK] Compiled all {len(bins)} strict C11 provers (-O3 -std=c11 -Wall -Wextra -Werror -pthread).")
 
     if args.code:
         for cid in args.code:
             if cid not in by_id:
                 raise SystemExit(f"Unknown code_id: {cid}")
             entry = by_id[cid]
-            prover = (
-                bin_phaseh
-                if entry["n"] > 1024 or entry["family"] in {"w6_phaseh", "w6_phasei"}
-                else bin_base
-            )
+            prover = select_prover(entry, bins)
+            maxw = max(entry["d_Z"], entry["d_X"]) + 1
             dz, dx, sec = run_live_c_proof(
-                prover, entry, sym_mode=args.sym_mode, maxw=entry["d"] + 1, threads=args.threads
+                prover, entry, sym_mode=args.sym_mode, maxw=maxw, threads=args.threads
             )
             print(
                 f"[LIVE EXACT PROOF OK] {cid:<30} [[{entry['n']},{entry['k']},{entry['d']}]] "
@@ -398,6 +612,7 @@ def main() -> int:
             )
         return 0
 
+    bin_base = bins["certify_w6_cluster"]
     for cid, sym_mode, maxw in DEFAULT_LIVE_BENCHMARKS:
         entry = by_id[cid]
         dz, dx, sec = run_live_c_proof(bin_base, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
@@ -406,14 +621,33 @@ def main() -> int:
             f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={sym_mode}  "
             f"prover={bin_base.name}  ({sec:.2f}s)"
         )
-    for cid, sym_mode, maxw in PHASEH_LIVE_CROSSCHECKS:
+
+    for prover_name, cid, sym_mode, maxw in PROVER_LIVE_CHECKS:
         entry = by_id[cid]
-        dz, dx, sec = run_live_c_proof(bin_phaseh, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
+        prover = bins[prover_name]
+        dz, dx, sec = run_live_c_proof(prover, entry, sym_mode=sym_mode, maxw=maxw, threads=args.threads)
         print(
             f"[LIVE EXACT PROOF OK] {cid:<30} [[{entry['n']},{entry['k']},{entry['d']}]] "
             f"w={entry['max_check_weight']}  d_Z={dz} d_X={dx}  sym_mode={sym_mode}  "
-            f"prover={bin_phaseh.name}  ({sec:.2f}s)"
+            f"prover={prover.name}  ({sec:.2f}s)"
         )
+
+    dt_n2k_k = run_live_n2k_check(
+        bins["verify_tkm_d_n2k_phasek"],
+        "data/qldpc/w6_phasek/tkm_d_n2k_w22.json",
+        maxw=15,
+        threads=args.threads,
+    )
+    print(f"[LIVE N_2(K) PROOF OK] verify_tkm_d_n2k_phasek  Z & X w=1..15 exact node-count match ({dt_n2k_k:.2f}s)")
+
+    dt_n2k_l = run_live_n2k_check(
+        bins["verify_tkm_d_n2k_phasel"],
+        "data/qldpc/w6_phasel/tkm_d_n2k_w23.json",
+        maxw=15,
+        threads=args.threads,
+        split_depth=4,
+    )
+    print(f"[LIVE N_2(K) PROOF OK] verify_tkm_d_n2k_phasel  Z & X w=1..15 (split=4) exact node-count match ({dt_n2k_l:.2f}s)")
     return 0
 
 

@@ -1,0 +1,2475 @@
+{
+ "schema": "qc-lab/w8-phase2-prior-art/v1",
+ "certificate_sha256": "eaed7b967b2f2bfc1b84d88caf8557cc58f7c8c734ba156c72d2e0f95f5f7579",
+ "sources": {
+  "n_max": 350,
+  "bicycle_race_commit": "cee978f8b92256a4783b7e0792f0207a542a1b1e",
+  "bicycle_race_codes_sha256": "3f7fa063f495ee6ad5e2d7c8456552b5634ffbff5ecd6dc303cd7e20d8daa301",
+  "bicycle_race_literature_sha256": "5deab8966425de1871f39204d04fc21341b82a3a6dff24de85fbbeabbcd7deba",
+  "literature_excluded_from_fronts": 60,
+  "qldpc_challenge_commit": "f54d4345ed28268a3c8a2a0bc3f5c555fa783c76",
+  "qldpc_challenge_total_files": 4208,
+  "phase1_cert_sha256": "6a20990cc6911af4b16ad8f47eacac802acb95d6df78a59f92aa7bce88051e23",
+  "frontier_typed_in_sha256": "3623abb17a1ec56932086e7bc94244c0700ed5379a6c052e353ffb3cb27f2f3c",
+  "pool_counts_by_source": {
+   "challenge": 2917,
+   "lee": 19935,
+   "literature": 2363,
+   "phase1": 29,
+   "qecdb": 37300,
+   "typed_certified": 8,
+   "typed_clp": 7,
+   "typed_lu": 30,
+   "typed_surgery": 28
+  },
+  "pool_total": 62617,
+  "qecdb_n1_200": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "1",
+    "nMax": "200",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 74,
+   "page_counts": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    272
+   ],
+   "retrieved_utc": [
+    "2026-11-30T10:23:17Z",
+    "2026-11-30T10:44:28Z"
+   ],
+   "server_total": 36772,
+   "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681",
+   "records_for_nMin_1_nMax_200": {
+    "cssOnly omitted": 16125,
+    "cssOnly=0": 36772,
+    "observed_utc": "2026-11-30T08:45Z"
+   },
+   "same_snapshot_retrieved_earlier": {
+    "page_size": 200,
+    "pages": 184,
+    "retrieved_utc": [
+     "2026-11-30T08:48:46Z",
+     "2026-11-30T09:09:24Z"
+    ],
+    "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681"
+   }
+  },
+  "qecdb_n201_350": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "201",
+    "nMax": "350",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 2,
+   "page_counts": [
+    500,
+    28
+   ],
+   "retrieved_utc": [
+    "2026-12-03T00:35:39Z",
+    "2026-12-03T00:35:47Z"
+   ],
+   "server_total": 528,
+   "snapshot_sha256": "207c4e19404e5b908fe5c59bca265b3063084c056d088f0b9647ca71d979957c"
+  },
+  "qecdb_total_records": 37300
+ },
+ "records": [
+  {
+   "code_id": "p2_240_22_20",
+   "n": 240,
+   "k": 22,
+   "d": 20,
+   "kd2_over_n": [
+    8800,
+    240
+   ],
+   "target_w8_css_direct_sum": 19,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 19,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 19,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 19,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 10,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/200-43-20.json"
+     },
+     {
+      "n": 205,
+      "k": 44,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/205-44-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-20.json"
+     },
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/220-47-21.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 2,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 1,
+    "possible_count": 14,
+    "equal_count": 0,
+    "nominal_count": 5,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/200-43-20.json"
+     },
+     {
+      "n": 205,
+      "k": 44,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/205-44-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     },
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 236,
+   "strictly_dominates_w8_css_possible_triples": 3
+  },
+  {
+   "code_id": "p2_224_24_18",
+   "n": 224,
+   "k": 24,
+   "d": 18,
+   "kd2_over_n": [
+    7776,
+    224
+   ],
+   "target_w8_css_direct_sum": 17,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 17,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 17,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 17,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 15,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 175,
+      "k": 38,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/175-38-18.json"
+     },
+     {
+      "n": 180,
+      "k": 39,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/180-39-18.json"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/185-40-19.json"
+     },
+     {
+      "n": 190,
+      "k": 41,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/190-41-19.json"
+     },
+     {
+      "n": 195,
+      "k": 42,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/195-42-19.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 1,
+    "possible_count": 7,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 19,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8fb"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 18,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d86c2a6ddf41ece9c4"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     },
+     {
+      "n": 198,
+      "k": 24,
+      "d": 18,
+      "d_lower": 12,
+      "d_kind": "upper bound",
+      "w": 26,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8c8"
+     },
+     {
+      "n": 127,
+      "k": 29,
+      "d": 18,
+      "d_lower": 10,
+      "d_kind": "upper bound",
+      "w": 36,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "673a38032a915a3e120456c3"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 2,
+    "possible_count": 25,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 170,
+      "k": 37,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 175,
+      "k": 38,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/175-38-18.json"
+     },
+     {
+      "n": 180,
+      "k": 39,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/180-39-18.json"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/185-40-19.json"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 222,
+   "strictly_dominates_w8_css_possible_triples": 0
+  },
+  {
+   "code_id": "p2_288_24_20",
+   "n": 288,
+   "k": 24,
+   "d": 20,
+   "kd2_over_n": [
+    9600,
+    288
+   ],
+   "target_w8_css_direct_sum": 19,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 19,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 19,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 19,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 31,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 21,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/200-43-20.json"
+     },
+     {
+      "n": 205,
+      "k": 44,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/205-44-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-20.json"
+     },
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/220-47-21.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 2,
+    "possible_count": 7,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb9a"
+     },
+     {
+      "n": 258,
+      "k": 32,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899de6c2a6ddf41ecebe2"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     },
+     {
+      "n": 254,
+      "k": 44,
+      "d": 21,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba3"
+     },
+     {
+      "n": 254,
+      "k": 42,
+      "d": 22,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba0"
+     },
+     {
+      "n": 254,
+      "k": 58,
+      "d": 21,
+      "d_lower": 15,
+      "d_kind": "upper bound",
+      "w": 16,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba9"
+     },
+     {
+      "n": 254,
+      "k": 44,
+      "d": 24,
+      "d_lower": 15,
+      "d_kind": "upper bound",
+      "w": 16,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba6"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 3,
+    "possible_count": 32,
+    "equal_count": 0,
+    "nominal_count": 4,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb9a"
+     },
+     {
+      "n": 258,
+      "k": 32,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899de6c2a6ddf41ecebe2"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/200-43-20.json"
+     },
+     {
+      "n": 205,
+      "k": 44,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/205-44-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-20.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     },
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 101,
+   "strictly_dominates_w8_css_possible_triples": 2
+  },
+  {
+   "code_id": "p2_224_28_16",
+   "n": 224,
+   "k": 28,
+   "d": 16,
+   "kd2_over_n": [
+    7168,
+    224
+   ],
+   "target_w8_css_direct_sum": 13,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 13,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 13,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 13,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 22,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 24,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 9,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-28-16.json"
+     },
+     {
+      "n": 150,
+      "k": 33,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/150-33-16.json"
+     },
+     {
+      "n": 155,
+      "k": 34,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/155-34-16.json"
+     },
+     {
+      "n": 160,
+      "k": 35,
+      "d": 17,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/160-35-17.json"
+     },
+     {
+      "n": 160,
+      "k": 35,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/160-35-16.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 1,
+    "possible_count": 11,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece96d"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 160,
+      "k": 35,
+      "d": 16,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899cd6c2a6ddf41ece61e"
+     },
+     {
+      "n": 170,
+      "k": 37,
+      "d": 16,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d06c2a6ddf41ece709"
+     },
+     {
+      "n": 180,
+      "k": 39,
+      "d": 16,
+      "d_lower": 5,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d26c2a6ddf41ece7b8"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 17,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d26c2a6ddf41ece7f7"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 19,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8fb"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 5,
+    "possible_count": 40,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 9,
+    "confirmed_sample": [
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9t_210_28_16_g105_2_468e5f"
+     },
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9t_210_28_16_g105_2_502721"
+     },
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece96d"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 220,
+      "k": 50,
+      "d": 16,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VIII p.36; Table I p.4 (arXiv:2609.30069v1))"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 28,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-28-16.json"
+     },
+     {
+      "n": 150,
+      "k": 33,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/150-33-16.json"
+     },
+     {
+      "n": 150,
+      "k": 33,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 155,
+      "k": 34,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/155-34-16.json"
+     },
+     {
+      "n": 160,
+      "k": 35,
+      "d": 17,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/160-35-17.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 184,
+   "strictly_dominates_w8_css_possible_triples": 1
+  },
+  {
+   "code_id": "p2_300_28_18",
+   "n": 300,
+   "k": 28,
+   "d": 18,
+   "kd2_over_n": [
+    9072,
+    300
+   ],
+   "target_w8_css_direct_sum": 17,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 17,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 17,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 17,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 27,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 41,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 9,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 288,
+      "k": 32,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/288-32-18.json"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/288-28-18.json"
+     },
+     {
+      "n": 294,
+      "k": 28,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/294-28-19.json"
+     },
+     {
+      "n": 175,
+      "k": 38,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/175-38-18.json"
+     },
+     {
+      "n": 180,
+      "k": 39,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/180-39-18.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 6,
+    "possible_count": 13,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 288,
+      "k": 32,
+      "d": 18,
+      "d_lower": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e26c2a6ddf41eced2d"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_lower": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e26c2a6ddf41eced2a"
+     },
+     {
+      "n": 294,
+      "k": 28,
+      "d": 19,
+      "d_lower": 18,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e36c2a6ddf41eceda8"
+     },
+     {
+      "n": 234,
+      "k": 28,
+      "d": 18,
+      "d_lower": 18,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d96c2a6ddf41ecea45"
+     },
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb9a"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 43,
+      "d": 19,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8fb"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 18,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d86c2a6ddf41ece9c4"
+     },
+     {
+      "n": 240,
+      "k": 51,
+      "d": 18,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899db6c2a6ddf41ecead3"
+     },
+     {
+      "n": 254,
+      "k": 44,
+      "d": 21,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba3"
+     },
+     {
+      "n": 254,
+      "k": 42,
+      "d": 22,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba0"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 24,
+    "possible_count": 62,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 9,
+    "confirmed_sample": [
+     {
+      "n": 288,
+      "k": 32,
+      "d": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9f_288_32_18_g144_101_da0e58"
+     },
+     {
+      "n": 288,
+      "k": 32,
+      "d": 18,
+      "d_lower": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e26c2a6ddf41eced2d"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9f_288_28_18_g144_101_16f13d"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9f_288_28_18_g144_101_2799ee"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9f_288_28_18_g144_101_2c2559"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 288,
+      "k": 32,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/288-32-18.json"
+     },
+     {
+      "n": 288,
+      "k": 28,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/288-28-18.json"
+     },
+     {
+      "n": 294,
+      "k": 28,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/294-28-19.json"
+     },
+     {
+      "n": 170,
+      "k": 37,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 175,
+      "k": 38,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/175-38-18.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 42,
+   "strictly_dominates_w8_css_possible_triples": 0
+  },
+  {
+   "code_id": "p2_320_36_16",
+   "n": 320,
+   "k": 36,
+   "d": 16,
+   "kd2_over_n": [
+    9216,
+    320
+   ],
+   "target_w8_css_direct_sum": 15,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 16,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 15,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 16,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 62,
+    "equal_count": 1,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 9,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/294-36-16.json"
+     },
+     {
+      "n": 302,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/302-36-16.json"
+     },
+     {
+      "n": 165,
+      "k": 36,
+      "d": 17,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/165-36-17.json"
+     },
+     {
+      "n": 170,
+      "k": 37,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/170-37-16.json"
+     },
+     {
+      "n": 175,
+      "k": 38,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/175-38-18.json"
+     }
+    ],
+    "equal_sample": [
+     {
+      "n": 320,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/320-36-16.json"
+     }
+    ]
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 4,
+    "possible_count": 17,
+    "equal_count": 1,
+    "nominal_count": 0,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 10,
+    "confirmed_sample": [
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e36c2a6ddf41ecedab"
+     },
+     {
+      "n": 302,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e56c2a6ddf41ecee52"
+     },
+     {
+      "n": 254,
+      "k": 44,
+      "d": 21,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba3"
+     },
+     {
+      "n": 254,
+      "k": 42,
+      "d": 22,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba0"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 170,
+      "k": 37,
+      "d": 16,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d06c2a6ddf41ece709"
+     },
+     {
+      "n": 180,
+      "k": 39,
+      "d": 16,
+      "d_lower": 5,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d26c2a6ddf41ece7b8"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 17,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d26c2a6ddf41ece7f7"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 19,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8fb"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 18,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d86c2a6ddf41ece9c4"
+     }
+    ],
+    "equal_sample": [
+     {
+      "n": 320,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e76c2a6ddf41ecef1b"
+     }
+    ]
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 10,
+    "possible_count": 89,
+    "equal_count": 2,
+    "nominal_count": 2,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 9,
+    "confirmed_sample": [
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9r_294_36_16_g147_5_4997f6"
+     },
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9rb_294_36_16_g147_4_89d98f"
+     },
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e36c2a6ddf41ecedab"
+     },
+     {
+      "n": 302,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e56c2a6ddf41ecee52"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 294,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/294-36-16.json"
+     },
+     {
+      "n": 302,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/302-36-16.json"
+     },
+     {
+      "n": 165,
+      "k": 36,
+      "d": 17,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/165-36-17.json"
+     },
+     {
+      "n": 170,
+      "k": 37,
+      "d": 18,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 170,
+      "k": 37,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/170-37-16.json"
+     }
+    ],
+    "equal_sample": [
+     {
+      "n": 320,
+      "k": 36,
+      "d": 16,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/320-36-16.json"
+     },
+     {
+      "n": 320,
+      "k": 36,
+      "d": 16,
+      "d_lower": 16,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e76c2a6ddf41ecef1b"
+     }
+    ]
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 18,
+   "strictly_dominates_w8_css_possible_triples": 0
+  },
+  {
+   "code_id": "p2_210_16_19",
+   "n": 210,
+   "k": 16,
+   "d": 19,
+   "kd2_over_n": [
+    5776,
+    210
+   ],
+   "target_w8_css_direct_sum": 19,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 19,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 19,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 19,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 10,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 9,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/200-16-19.json"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/185-40-19.json"
+     },
+     {
+      "n": 190,
+      "k": 41,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/190-41-19.json"
+     },
+     {
+      "n": 195,
+      "k": 42,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/195-42-19.json"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/200-43-20.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 1,
+    "possible_count": 4,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": 10,
+    "possible_least_weight": 9,
+    "confirmed_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8ec"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 19,
+      "d_lower": 6,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8fb"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     },
+     {
+      "n": 127,
+      "k": 29,
+      "d": 19,
+      "d_lower": 10,
+      "d_kind": "upper bound",
+      "w": 44,
+      "type": "stabilizer",
+      "source": "qecdb",
+      "ref": "673a374d2a915a3e120456c2"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 5,
+    "possible_count": 15,
+    "equal_count": 0,
+    "nominal_count": 4,
+    "confirmed_least_weight": 9,
+    "possible_least_weight": 9,
+    "confirmed_sample": [
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9_200_16_19_g100_16_1853"
+     },
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9t_200_16_19_g100_16_3d98d9"
+     },
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_kind": "exact",
+      "w": 9,
+      "type": "css",
+      "source": "lee",
+      "ref": "w9u_200_16_19_g100_16_8aa3b6"
+     },
+     {
+      "n": 200,
+      "k": 43,
+      "d": 20,
+      "d_kind": "exact",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35; Table II p.7 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 20,
+      "d_lower": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece964"
+     }
+    ],
+    "possible_sample": [
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/200-16-19.json"
+     },
+     {
+      "n": 200,
+      "k": 16,
+      "d": 19,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d56c2a6ddf41ece8ec"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/185-40-19.json"
+     },
+     {
+      "n": 185,
+      "k": 40,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 190,
+      "k": 41,
+      "d": 19,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/190-41-19.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 216,
+   "strictly_dominates_w8_css_possible_triples": 1
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "schema": "qc-lab/w8-phase3-exactB-crosscheck/v1",
+ "program": {
+  "repository": "https://github.com/TimoKellerMath/quantum-error-correction",
+  "commit": "2a15e549f6f49b58a0dbcfe34f32d3c05534be18",
+  "file": "two-block-and-amplified-codes/src/exactB.c",
+  "sha256": "e793e5b34eb60098f9ff72d02f6608e4a7f5975fc8e4f02ada8b5213ad0ae1a1",
+  "license": "MIT"
+ },
+ "certificate_sha256": "67481b3e8aa5be68b9d7a49976755900c0cddb226330ea5a7a3c485b31e1f25f",
+ "all_agree": true,
+ "runs": [
+  {
+   "code_id": "p3_360_28_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 21, d_Z >= 22",
+   "result": "RESULT side=Z W=21 searched=21 found=none nodes=97055956 generated=400134278 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_360_28_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 22",
+   "result": "RESULT side=Z W=22 searched=22 found=yes nodes=42256237 generated=176457214 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_360_28_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 21, d_X >= 22",
+   "result": "RESULT side=X W=21 searched=21 found=none nodes=108668584 generated=421080512 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_360_28_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 22",
+   "result": "RESULT side=X W=22 searched=22 found=yes nodes=32761 generated=129248 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_336_26_21",
+   "side": "Z",
+   "mode": "translations",
+   "W": 20,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 20, d_Z >= 21",
+   "result": "RESULT side=Z W=20 searched=20 found=none nodes=71923921 generated=279066170 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_336_26_21",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 21",
+   "result": "RESULT side=Z W=21 searched=21 found=yes nodes=151518469 generated=605702275 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_336_26_21",
+   "side": "X",
+   "mode": "translations",
+   "W": 20,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 20, d_X >= 21",
+   "result": "RESULT side=X W=20 searched=20 found=none nodes=74152002 generated=293400762 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_336_26_21",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 21",
+   "result": "RESULT side=X W=21 searched=21 found=yes nodes=53357367 generated=220670391 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_252_18_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 21, d_Z >= 22",
+   "result": "RESULT side=Z W=21 searched=21 found=none nodes=612409108 generated=2368006915 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_252_18_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 22",
+   "result": "RESULT side=Z W=22 searched=22 found=yes nodes=34237691 generated=133728757 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_252_18_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 21, d_X >= 22",
+   "result": "RESULT side=X W=21 searched=21 found=none nodes=669774192 generated=2586547630 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_252_18_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 22",
+   "result": "RESULT side=X W=22 searched=22 found=yes nodes=27010347 generated=105795069 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_240_16_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 21, d_Z >= 22 (parity)",
+   "result": "RESULT side=Z W=21 searched=20 found=none nodes=244573788 generated=936164008 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_240_16_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 22",
+   "result": "RESULT side=Z W=22 searched=22 found=yes nodes=246967 generated=952327 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_240_16_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 21, d_X >= 22 (parity)",
+   "result": "RESULT side=X W=21 searched=20 found=none nodes=230275058 generated=867127471 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_240_16_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 22",
+   "result": "RESULT side=X W=22 searched=22 found=yes nodes=7005442 generated=26409549 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_224_14_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 21, d_Z >= 22 (parity)",
+   "result": "RESULT side=Z W=21 searched=20 found=none nodes=342601028 generated=1317292145 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_224_14_22",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 22",
+   "result": "RESULT side=Z W=22 searched=22 found=yes nodes=36271468 generated=138363279 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_224_14_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 21, d_X >= 22 (parity)",
+   "result": "RESULT side=X W=21 searched=20 found=none nodes=324919748 generated=1236964808 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_224_14_22",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 22",
+   "result": "RESULT side=X W=22 searched=22 found=yes nodes=16013583 generated=61217825 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_210_12_21",
+   "side": "Z",
+   "mode": "translations",
+   "W": 20,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 20, d_Z >= 21",
+   "result": "RESULT side=Z W=20 searched=20 found=none nodes=448163123 generated=1666586441 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_210_12_21",
+   "side": "Z",
+   "mode": "translations",
+   "W": 21,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 21",
+   "result": "RESULT side=Z W=21 searched=21 found=yes nodes=5798978 generated=22240816 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_210_12_21",
+   "side": "X",
+   "mode": "translations",
+   "W": 20,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 20, d_X >= 21",
+   "result": "RESULT side=X W=20 searched=20 found=none nodes=496956400 generated=1867679630 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p3_210_12_21",
+   "side": "X",
+   "mode": "translations",
+   "W": 21,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 21",
+   "result": "RESULT side=X W=21 searched=21 found=yes nodes=1851678 generated=7245459 leaves=1 threads=3",
+   "agrees": true
+  }
+ ]
+}

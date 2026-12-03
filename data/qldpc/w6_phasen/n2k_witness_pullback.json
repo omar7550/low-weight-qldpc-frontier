@@ -1,0 +1,264 @@
+{
+ "schema": "qc-lab/w6-phasen-n2k-pullback/v1",
+ "certificate_sha256": "75efbb2ed603f270460cde4dddec324a19679edc42c711124bdef2029f098f8b",
+ "all_witnesses_finite_group_specific": true,
+ "codes": [
+  {
+   "code_id": "pp6_5250_750_24_tkm_d_G375_1",
+   "n": 5250,
+   "k": 750,
+   "exact_d": 24,
+   "group_structure": "C25 :_6 C15",
+   "sectors": {
+    "sector_Z": {
+     "weight": 24,
+     "touched_checks": 29,
+     "degree_counts": {
+      "2": 29
+     },
+     "components": 1,
+     "fundamental_cycles": 6,
+     "nonzero_abelianization_cycles": 3,
+     "nonzero_center_cycles": 3,
+     "finite_group_specific_in_N2K": true,
+     "chords": [
+      {
+       "chord_qubits": [
+        8,
+        9
+       ],
+       "check_row": 1,
+       "abelianization": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "trivial_in_N2K": true
+      },
+      {
+       "chord_qubits": [
+        8,
+        10
+       ],
+       "check_row": 5,
+       "abelianization": [
+        0,
+        2,
+        -3,
+        1
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        8,
+        -4,
+        0
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        14,
+        16
+       ],
+       "check_row": 5,
+       "abelianization": [
+        0,
+        -2,
+        3,
+        -1
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        -2,
+        -1,
+        0
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        15,
+        17
+       ],
+       "check_row": 3,
+       "abelianization": [
+        0,
+        4,
+        4,
+        -3
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        -6,
+        -2,
+        1
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        15,
+        22
+       ],
+       "check_row": 5,
+       "abelianization": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "trivial_in_N2K": true
+      },
+      {
+       "chord_qubits": [
+        16,
+        20
+       ],
+       "check_row": 4,
+       "abelianization": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "trivial_in_N2K": true
+      }
+     ]
+    },
+    "sector_X": {
+     "weight": 24,
+     "touched_checks": 28,
+     "degree_counts": {
+      "2": 28
+     },
+     "components": 1,
+     "fundamental_cycles": 5,
+     "nonzero_abelianization_cycles": 3,
+     "nonzero_center_cycles": 4,
+     "finite_group_specific_in_N2K": true,
+     "chords": [
+      {
+       "chord_qubits": [
+        8,
+        9
+       ],
+       "check_row": 2,
+       "abelianization": [
+        0,
+        -6,
+        -1,
+        2
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        -14,
+        9,
+        1
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        11,
+        13
+       ],
+       "check_row": 4,
+       "abelianization": [
+        0,
+        -4,
+        -4,
+        3
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        -9,
+        0,
+        0
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        14,
+        16
+       ],
+       "check_row": 3,
+       "abelianization": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        -3,
+        1,
+        0
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        15,
+        17
+       ],
+       "check_row": 0,
+       "abelianization": [
+        0,
+        -2,
+        3,
+        -1
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        6,
+        -7,
+        1
+       ],
+       "trivial_in_N2K": false
+      },
+      {
+       "chord_qubits": [
+        16,
+        18
+       ],
+       "check_row": 5,
+       "abelianization": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "projected_in_Z_N2K": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "trivial_in_N2K": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

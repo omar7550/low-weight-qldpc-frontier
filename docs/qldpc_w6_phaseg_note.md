@@ -13,7 +13,7 @@ Blocks marked `generated` are produced deterministically by `scripts/w6_phaseg_t
 
 ## Abelian structural ceiling of `tkm_d`
 
-Empirical screening through order 57 (Phases C–F) and cyclic sampling at orders 60–72 and 127 found no abelian lift of `tkm_d` with distance above 16, whereas non-abelian metacyclic lifts broke through to distance 17. Symbolic verification in `scripts/verify_tkm_d_abelian_ceiling.py` proves this is an exact structural obstruction: over the free abelianization `F_2[Z^4]` of `pi_1(K)`, there is an explicit weight-16 vector in `ker(H_X(Z^4))` whose base-template augmentation lies outside `rowspace(H_Z(1))`. Under any abelian homomorphism `pi_1(K) -> G`, its pushforward remains a nontrivial Z-logical of weight at most 16. Non-abelian lifts escape this ceiling only when at least one of the four commutator cycle holonomies evaluates to a non-identity element of `G`.
+Empirical screening through order 57 (Phases C–F) and cyclic sampling at orders 60, 64, 67, 68, and 72 (600 lifts each) found no abelian lift of `tkm_d` with distance above 16, whereas non-abelian metacyclic lifts broke through to distance 17. Symbolic verification in `scripts/verify_tkm_d_abelian_ceiling.py` proves this is an exact structural obstruction: over the free abelianization `F_2[Z^4]` of `pi_1(K)`, there is an explicit weight-16 vector in `ker(H_X(Z^4))` whose base-template augmentation lies outside `rowspace(H_Z(1))`. Under any abelian homomorphism `pi_1(K) -> G`, its pushforward remains a nontrivial Z-logical of weight at most 16. Non-abelian lifts escape this ceiling only when at least one of the four commutator cycle holonomies evaluates to a non-identity element of `G`.
 
 <!-- generated:ceiling -->
 - Template: `tkm_d` (weight 6, 6 x 14, `b_1 = 4`).

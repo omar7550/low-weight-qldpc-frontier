@@ -1,0 +1,1480 @@
+{
+ "schema": "qc-lab/w8-phase3-prior-art/v1",
+ "certificate_sha256": "67481b3e8aa5be68b9d7a49976755900c0cddb226330ea5a7a3c485b31e1f25f",
+ "sources": {
+  "n_max": 360,
+  "bicycle_race_commit": "cee978f8b92256a4783b7e0792f0207a542a1b1e",
+  "bicycle_race_codes_sha256": "3f7fa063f495ee6ad5e2d7c8456552b5634ffbff5ecd6dc303cd7e20d8daa301",
+  "bicycle_race_literature_sha256": "5deab8966425de1871f39204d04fc21341b82a3a6dff24de85fbbeabbcd7deba",
+  "literature_excluded_from_fronts": 68,
+  "qldpc_challenge_commit": "f54d4345ed28268a3c8a2a0bc3f5c555fa783c76",
+  "qldpc_challenge_total_files": 4208,
+  "phase1_cert_sha256": "6a20990cc6911af4b16ad8f47eacac802acb95d6df78a59f92aa7bce88051e23",
+  "phase2_cert_sha256": "eaed7b967b2f2bfc1b84d88caf8557cc58f7c8c734ba156c72d2e0f95f5f7579",
+  "frontier_typed_in_sha256": "3623abb17a1ec56932086e7bc94244c0700ed5379a6c052e353ffb3cb27f2f3c",
+  "pool_counts_by_source": {
+   "challenge": 2972,
+   "lee": 19935,
+   "literature": 2370,
+   "phase1": 29,
+   "phase2": 7,
+   "qecdb": 37339,
+   "typed_certified": 8,
+   "typed_clp": 7,
+   "typed_lu": 30,
+   "typed_surgery": 28
+  },
+  "pool_total": 62725,
+  "qecdb_n1_200": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "1",
+    "nMax": "200",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 74,
+   "page_counts": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    272
+   ],
+   "retrieved_utc": [
+    "2026-11-30T10:23:17Z",
+    "2026-11-30T10:44:28Z"
+   ],
+   "server_total": 36772,
+   "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681",
+   "records_for_nMin_1_nMax_200": {
+    "cssOnly omitted": 16125,
+    "cssOnly=0": 36772,
+    "observed_utc": "2026-11-30T08:45Z"
+   },
+   "same_snapshot_retrieved_earlier": {
+    "page_size": 200,
+    "pages": 184,
+    "retrieved_utc": [
+     "2026-11-30T08:48:46Z",
+     "2026-11-30T09:09:24Z"
+    ],
+    "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681"
+   }
+  },
+  "qecdb_n201_350": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "201",
+    "nMax": "350",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 2,
+   "page_counts": [
+    500,
+    28
+   ],
+   "retrieved_utc": [
+    "2026-12-03T00:35:39Z",
+    "2026-12-03T00:35:47Z"
+   ],
+   "server_total": 528,
+   "snapshot_sha256": "207c4e19404e5b908fe5c59bca265b3063084c056d088f0b9647ca71d979957c"
+  },
+  "qecdb_n351_400": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "351",
+    "nMax": "400",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 1,
+   "page_counts": [
+    135
+   ],
+   "retrieved_utc": [
+    "2026-12-03T01:41:02Z"
+   ],
+   "server_total": 135,
+   "snapshot_sha256": "7bb92fc1c4c00088b862b5c53bd9bd3c3f54df5cd8a3dc43a4b3b5dbbfc998f1"
+  },
+  "qecdb_total_records": 37435
+ },
+ "records": [
+  {
+   "code_id": "p3_360_28_22",
+   "n": 360,
+   "k": 28,
+   "d": 22,
+   "kd2_over_n": [
+    13552,
+    360
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 21,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 80,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 21,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 22,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/245-52-23.json"
+     },
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/254-28-22.json"
+     },
+     {
+      "n": 258,
+      "k": 32,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/258-32-22.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 9,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb9a"
+     },
+     {
+      "n": 258,
+      "k": 32,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899de6c2a6ddf41ecebe2"
+     },
+     {
+      "n": 302,
+      "k": 32,
+      "d": 28,
+      "d_lower": 18,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e56c2a6ddf41ecee4f"
+     },
+     {
+      "n": 254,
+      "k": 42,
+      "d": 22,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba0"
+     },
+     {
+      "n": 342,
+      "k": 40,
+      "d": 32,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 14,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899ea6c2a6ddf41ecf013"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 33,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/245-52-23.json"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 6,
+   "strictly_dominates_w8_css_possible_triples": 0
+  },
+  {
+   "code_id": "p3_336_26_21",
+   "n": 336,
+   "k": 26,
+   "d": 21,
+   "kd2_over_n": [
+    11466,
+    336
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 21,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 31,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 21,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 19,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/220-47-21.json"
+     },
+     {
+      "n": 225,
+      "k": 48,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/225-48-21.json"
+     },
+     {
+      "n": 230,
+      "k": 50,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-50-21.json"
+     },
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 8,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 254,
+      "k": 28,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb9a"
+     },
+     {
+      "n": 258,
+      "k": 32,
+      "d": 22,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899de6c2a6ddf41ecebe2"
+     },
+     {
+      "n": 254,
+      "k": 44,
+      "d": 21,
+      "d_lower": 17,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba3"
+     },
+     {
+      "n": 302,
+      "k": 32,
+      "d": 28,
+      "d_lower": 18,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e56c2a6ddf41ecee4f"
+     },
+     {
+      "n": 254,
+      "k": 42,
+      "d": 22,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceba0"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 31,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/215-46-21.json"
+     },
+     {
+      "n": 215,
+      "k": 46,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 220,
+      "k": 47,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/220-47-21.json"
+     },
+     {
+      "n": 225,
+      "k": 48,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/225-48-21.json"
+     },
+     {
+      "n": 230,
+      "k": 50,
+      "d": 21,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-50-21.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 30,
+   "strictly_dominates_w8_css_possible_triples": 1
+  },
+  {
+   "code_id": "p3_252_18_22",
+   "n": 252,
+   "k": 18,
+   "d": 22,
+   "kd2_over_n": [
+    8712,
+    252
+   ],
+   "target_w8_css_direct_sum": 22,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 22,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 22,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 22,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 22,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 5,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/245-52-23.json"
+     },
+     {
+      "n": 252,
+      "k": 22,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/252-22-24.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 2,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 252,
+      "k": 22,
+      "d": 24,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899dd6c2a6ddf41eceb79"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 9,
+    "equal_count": 0,
+    "nominal_count": 5,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/245-52-23.json"
+     },
+     {
+      "n": 245,
+      "k": 52,
+      "d": 23,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 220,
+   "strictly_dominates_w8_css_possible_triples": 3
+  },
+  {
+   "code_id": "p3_240_16_22",
+   "n": 240,
+   "k": 16,
+   "d": 22,
+   "kd2_over_n": [
+    7744,
+    240
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 21,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 21,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 3,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 3,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 1,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 5,
+    "equal_count": 0,
+    "nominal_count": 5,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 10,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 230,
+      "k": 49,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/230-49-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/235-50-22.json"
+     },
+     {
+      "n": 235,
+      "k": 50,
+      "d": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "non-css",
+      "source": "literature",
+      "ref": "Lee_arXiv_2026_ultra_high_rate (Table VII p.35 (arXiv:2609.30069v1))"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 245,
+   "strictly_dominates_w8_css_possible_triples": 2
+  },
+  {
+   "code_id": "p3_224_14_22",
+   "n": 224,
+   "k": 14,
+   "d": 22,
+   "kd2_over_n": [
+    6776,
+    224
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 21,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 21,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 4,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 5,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 1,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 1,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 2,
+    "equal_count": 0,
+    "nominal_count": 7,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 234,
+   "strictly_dominates_w8_css_possible_triples": 1
+  },
+  {
+   "code_id": "p3_210_12_21",
+   "n": 210,
+   "k": 12,
+   "d": 21,
+   "kd2_over_n": [
+    5292,
+    210
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 21,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 25,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 21,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 5,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 6,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 1,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": null,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 1,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 2,
+    "equal_count": 0,
+    "nominal_count": 8,
+    "confirmed_least_weight": null,
+    "possible_least_weight": 20,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/210-24-24.json"
+     },
+     {
+      "n": 210,
+      "k": 24,
+      "d": 24,
+      "d_lower": 14,
+      "d_kind": "upper bound",
+      "w": 20,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899d76c2a6ddf41ece967"
+     }
+    ],
+    "equal_sample": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 221,
+   "strictly_dominates_w8_css_possible_triples": 0
+  }
+ ]
+}
