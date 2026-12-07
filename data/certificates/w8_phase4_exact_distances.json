@@ -1,0 +1,2023 @@
+{
+ "schema": "qc-lab/qldpc-w8-phase4-exact-distance-cert/v1",
+ "statement": "Exact minimum distances (both sectors, complete exhaustive runs of scripts/certify_w8_phase2_cluster.c) of Phase 4 (d = 23..26, n = 256..512) weight-8 two-block group-algebra CSS codes.",
+ "source_sha256": {
+  "scripts/certify_w8_phase2_cluster.c": "28755c16a4e75561e51b61801fd30256c5117e8b5ef6fafc57c0626e37b6c3ca",
+  "scripts/certify_qldpc_w8_phase4.py": "f6b80a567ab4a6727ee8a5ee0f1260b7ee1c4dde2e9e710dca9aa7369c453935",
+  "scripts/qldpc_w8_phase4_groups.py": "9e82feb336d4ad8db2f8687ed178f8bec30f19d067098191454a878da025c906",
+  "src/qc_lab/group_algebra_codes.py": "6b6071ca8e5da683d65d2a2b1d3e80a0e6129bbcdb27e8e4cf00a7e1436a7e63"
+ },
+ "certified_count": 4,
+ "entries": [
+  {
+   "code_id": "p4_434_32_24",
+   "role": "record",
+   "group": {
+    "label": "C217_m217",
+    "structure": "C_217",
+    "order": 217,
+    "abelian": true
+   },
+   "a": [
+    0,
+    1,
+    14,
+    94
+   ],
+   "b": [
+    0,
+    31,
+    99,
+    134
+   ],
+   "block_weights": [
+    4,
+    4
+   ],
+   "n": 434,
+   "k": 32,
+   "rank_x": 201,
+   "rank_z": 201,
+   "max_check_weight": 8,
+   "exact_d_Z": 24,
+   "exact_d_X": 24,
+   "exact_d": 24,
+   "kd2_over_n": [
+    18432,
+    434
+   ],
+   "automorphism_gens": 1,
+   "automorphism_orbits": 2,
+   "input_relpath": "data/qldpc_w8_phase4/inputs/p4_434_32_24.txt",
+   "input_sha256": "77916fef22a5d53a238c79a81b921bb9ffd25fdbe1712b3ffed6caa8ec6bd803",
+   "runs": [
+    {
+     "sym_mode": 1,
+     "threads": 3,
+     "split_depth": 4,
+     "maxw": 26,
+     "cli_invocation": "certify_w8_phase2_cluster data/qldpc_w8_phase4/inputs/p4_434_32_24.txt 26 3 4 1 both",
+     "sector_Z": {
+      "side": "Z",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 9586872402,
+      "elapsed_ms": 754450,
+      "witness": [
+       0,
+       123,
+       93,
+       92,
+       309,
+       30,
+       44,
+       137,
+       154,
+       168,
+       186,
+       336,
+       367,
+       155,
+       57,
+       274,
+       398,
+       88,
+       433,
+       402,
+       371,
+       212,
+       106,
+       119
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 12,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 7,
+        "tasks_done": 7,
+        "nodes": 56,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 36,
+        "tasks_done": 36,
+        "nodes": 121,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 8,
+        "tasks": 138,
+        "tasks_done": 138,
+        "nodes": 477,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 238,
+        "tasks_done": 238,
+        "nodes": 993,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 10,
+        "tasks": 315,
+        "tasks_done": 315,
+        "nodes": 2271,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 11,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 5597,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 12,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 15876,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 13,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 46681,
+        "found": false,
+        "elapsed_ms": 3
+       },
+       {
+        "w": 14,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 137354,
+        "found": false,
+        "elapsed_ms": 10
+       },
+       {
+        "w": 15,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 415806,
+        "found": false,
+        "elapsed_ms": 31
+       },
+       {
+        "w": 16,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 1318945,
+        "found": false,
+        "elapsed_ms": 101
+       },
+       {
+        "w": 17,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 4210053,
+        "found": false,
+        "elapsed_ms": 336
+       },
+       {
+        "w": 18,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 13769834,
+        "found": false,
+        "elapsed_ms": 1132
+       },
+       {
+        "w": 19,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 45580938,
+        "found": false,
+        "elapsed_ms": 3606
+       },
+       {
+        "w": 20,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 153250987,
+        "found": false,
+        "elapsed_ms": 12957
+       },
+       {
+        "w": 21,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 523039819,
+        "found": false,
+        "elapsed_ms": 40547
+       },
+       {
+        "w": 22,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 1806685344,
+        "found": false,
+        "elapsed_ms": 131198
+       },
+       {
+        "w": 23,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 6326393736,
+        "found": false,
+        "elapsed_ms": 504132
+       },
+       {
+        "w": 24,
+        "tasks": 350,
+        "tasks_done": 7,
+        "nodes": 711997494,
+        "found": true,
+        "elapsed_ms": 60395
+       }
+      ]
+     },
+     "sector_X": {
+      "side": "X",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 9549564136,
+      "elapsed_ms": 784094,
+      "witness": [
+       0,
+       31,
+       68,
+       182,
+       286,
+       213,
+       366,
+       6,
+       124,
+       348,
+       317,
+       161,
+       410,
+       192,
+       62,
+       397,
+       242,
+       335,
+       27,
+       89,
+       203,
+       17,
+       48,
+       110
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 12,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 42,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 27,
+        "tasks_done": 27,
+        "nodes": 103,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 8,
+        "tasks": 107,
+        "tasks_done": 107,
+        "nodes": 409,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 180,
+        "tasks_done": 180,
+        "nodes": 798,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 10,
+        "tasks": 311,
+        "tasks_done": 311,
+        "nodes": 2103,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 11,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 5316,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 12,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 15106,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 13,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 43072,
+        "found": false,
+        "elapsed_ms": 3
+       },
+       {
+        "w": 14,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 132600,
+        "found": false,
+        "elapsed_ms": 9
+       },
+       {
+        "w": 15,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 411187,
+        "found": false,
+        "elapsed_ms": 31
+       },
+       {
+        "w": 16,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 1312762,
+        "found": false,
+        "elapsed_ms": 102
+       },
+       {
+        "w": 17,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 4216809,
+        "found": false,
+        "elapsed_ms": 341
+       },
+       {
+        "w": 18,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 13963054,
+        "found": false,
+        "elapsed_ms": 1142
+       },
+       {
+        "w": 19,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 46639785,
+        "found": false,
+        "elapsed_ms": 3730
+       },
+       {
+        "w": 20,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 158280390,
+        "found": false,
+        "elapsed_ms": 11987
+       },
+       {
+        "w": 21,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 540752098,
+        "found": false,
+        "elapsed_ms": 44558
+       },
+       {
+        "w": 22,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 1886014539,
+        "found": false,
+        "elapsed_ms": 142416
+       },
+       {
+        "w": 23,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 6629265984,
+        "found": false,
+        "elapsed_ms": 554534
+       },
+       {
+        "w": 24,
+        "tasks": 346,
+        "tasks_done": 0,
+        "nodes": 268507959,
+        "found": true,
+        "elapsed_ms": 25239
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code_id": "p4_356_26_23",
+   "role": "record",
+   "group": {
+    "label": "C178_m178",
+    "structure": "C_178",
+    "order": 178,
+    "abelian": true
+   },
+   "a": [
+    0,
+    1,
+    4,
+    149
+   ],
+   "b": [
+    0,
+    11,
+    24,
+    75
+   ],
+   "block_weights": [
+    4,
+    4
+   ],
+   "n": 356,
+   "k": 26,
+   "rank_x": 165,
+   "rank_z": 165,
+   "max_check_weight": 8,
+   "exact_d_Z": 23,
+   "exact_d_X": 23,
+   "exact_d": 23,
+   "kd2_over_n": [
+    13754,
+    356
+   ],
+   "automorphism_gens": 1,
+   "automorphism_orbits": 2,
+   "input_relpath": "data/qldpc_w8_phase4/inputs/p4_356_26_23.txt",
+   "input_sha256": "fdccf5d55615b2f18efa0e4288fce5b53f41fcb46b290a53315b28377fe54a9b",
+   "runs": [
+    {
+     "sym_mode": 1,
+     "threads": 3,
+     "split_depth": 4,
+     "maxw": 25,
+     "cli_invocation": "certify_w8_phase2_cluster data/qldpc_w8_phase4/inputs/p4_356_26_23.txt 25 3 4 1 both",
+     "sector_Z": {
+      "side": "Z",
+      "exact_d": 23,
+      "proven_lb": 23,
+      "complete": true,
+      "total_nodes": 9584965742,
+      "elapsed_ms": 832172,
+      "witness": [
+       0,
+       29,
+       252,
+       201,
+       47,
+       333,
+       33,
+       59,
+       6,
+       355,
+       85,
+       51,
+       44,
+       55,
+       40,
+       193,
+       36,
+       35,
+       189,
+       196,
+       344,
+       41,
+       89
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 12,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 42,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 34,
+        "tasks_done": 34,
+        "nodes": 110,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 8,
+        "tasks": 107,
+        "tasks_done": 107,
+        "nodes": 405,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 231,
+        "tasks_done": 231,
+        "nodes": 927,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 10,
+        "tasks": 329,
+        "tasks_done": 329,
+        "nodes": 2270,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 11,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 6063,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 12,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 18444,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 13,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 59736,
+        "found": false,
+        "elapsed_ms": 4
+       },
+       {
+        "w": 14,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 198825,
+        "found": false,
+        "elapsed_ms": 14
+       },
+       {
+        "w": 15,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 670039,
+        "found": false,
+        "elapsed_ms": 50
+       },
+       {
+        "w": 16,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 2362905,
+        "found": false,
+        "elapsed_ms": 181
+       },
+       {
+        "w": 17,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 8221288,
+        "found": false,
+        "elapsed_ms": 594
+       },
+       {
+        "w": 18,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 29688843,
+        "found": false,
+        "elapsed_ms": 2031
+       },
+       {
+        "w": 19,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 107867894,
+        "found": false,
+        "elapsed_ms": 7696
+       },
+       {
+        "w": 20,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 400380140,
+        "found": false,
+        "elapsed_ms": 29104
+       },
+       {
+        "w": 21,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 1494765940,
+        "found": false,
+        "elapsed_ms": 127770
+       },
+       {
+        "w": 22,
+        "tasks": 350,
+        "tasks_done": 350,
+        "nodes": 5653992416,
+        "found": false,
+        "elapsed_ms": 507426
+       },
+       {
+        "w": 23,
+        "tasks": 350,
+        "tasks_done": 25,
+        "nodes": 1886729435,
+        "found": true,
+        "elapsed_ms": 157299
+       }
+      ]
+     },
+     "sector_X": {
+      "side": "X",
+      "exact_d": 23,
+      "proven_lb": 23,
+      "complete": true,
+      "total_nodes": 8713294768,
+      "elapsed_ms": 754483,
+      "witness": [
+       0,
+       11,
+       167,
+       303,
+       344,
+       143,
+       311,
+       338,
+       300,
+       92,
+       259,
+       285,
+       293,
+       289,
+       315,
+       155,
+       255,
+       304,
+       148,
+       309,
+       151,
+       308,
+       297
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 12,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 42,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 30,
+        "tasks_done": 30,
+        "nodes": 109,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 8,
+        "tasks": 146,
+        "tasks_done": 146,
+        "nodes": 530,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 209,
+        "tasks_done": 209,
+        "nodes": 929,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 10,
+        "tasks": 311,
+        "tasks_done": 311,
+        "nodes": 2189,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 11,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 6059,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 12,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 18906,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 13,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 59048,
+        "found": false,
+        "elapsed_ms": 4
+       },
+       {
+        "w": 14,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 197181,
+        "found": false,
+        "elapsed_ms": 14
+       },
+       {
+        "w": 15,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 663689,
+        "found": false,
+        "elapsed_ms": 49
+       },
+       {
+        "w": 16,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 2290161,
+        "found": false,
+        "elapsed_ms": 176
+       },
+       {
+        "w": 17,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 8120846,
+        "found": false,
+        "elapsed_ms": 639
+       },
+       {
+        "w": 18,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 29006529,
+        "found": false,
+        "elapsed_ms": 2211
+       },
+       {
+        "w": 19,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 105732246,
+        "found": false,
+        "elapsed_ms": 9308
+       },
+       {
+        "w": 20,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 388737205,
+        "found": false,
+        "elapsed_ms": 29758
+       },
+       {
+        "w": 21,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 1447608932,
+        "found": false,
+        "elapsed_ms": 118706
+       },
+       {
+        "w": 22,
+        "tasks": 346,
+        "tasks_done": 346,
+        "nodes": 5471190393,
+        "found": false,
+        "elapsed_ms": 482664
+       },
+       {
+        "w": 23,
+        "tasks": 346,
+        "tasks_done": 15,
+        "nodes": 1259659754,
+        "found": true,
+        "elapsed_ms": 110950
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code_id": "p4_378_30_24",
+   "role": "record",
+   "group": {
+    "label": "C63xC3_m189",
+    "structure": "C_63 x C_3",
+    "order": 189,
+    "abelian": true
+   },
+   "a": [
+    0,
+    3,
+    10,
+    22
+   ],
+   "b": [
+    0,
+    21,
+    76,
+    101
+   ],
+   "block_weights": [
+    4,
+    4
+   ],
+   "n": 378,
+   "k": 30,
+   "rank_x": 174,
+   "rank_z": 174,
+   "max_check_weight": 8,
+   "exact_d_Z": 24,
+   "exact_d_X": 24,
+   "exact_d": 24,
+   "kd2_over_n": [
+    17280,
+    378
+   ],
+   "automorphism_gens": 2,
+   "automorphism_orbits": 2,
+   "input_relpath": "data/qldpc_w8_phase4/inputs/p4_378_30_24.txt",
+   "input_sha256": "facf5b02acd542b3ce492527be61b4cec1378ca12c6ba87a34562aced24f1ce7",
+   "runs": [
+    {
+     "sym_mode": 1,
+     "threads": 3,
+     "split_depth": 4,
+     "maxw": 26,
+     "cli_invocation": "certify_w8_phase2_cluster data/qldpc_w8_phase4/inputs/p4_378_30_24.txt 26 3 4 1 both",
+     "sector_Z": {
+      "side": "Z",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 26290871620,
+      "elapsed_ms": 2467220,
+      "witness": [
+       0,
+       170,
+       211,
+       268,
+       7,
+       309,
+       334,
+       218,
+       76,
+       192,
+       359,
+       341,
+       279,
+       17,
+       377,
+       240,
+       356,
+       232,
+       97,
+       61,
+       83,
+       104,
+       239,
+       145
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 26,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 7,
+        "tasks_done": 7,
+        "nodes": 56,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 7,
+        "tasks": 43,
+        "tasks_done": 43,
+        "nodes": 142,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 8,
+        "tasks": 134,
+        "tasks_done": 134,
+        "nodes": 506,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 236,
+        "tasks_done": 236,
+        "nodes": 1217,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 10,
+        "tasks": 309,
+        "tasks_done": 309,
+        "nodes": 3086,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 11,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 7861,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 12,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 22154,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 13,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 62734,
+        "found": false,
+        "elapsed_ms": 4
+       },
+       {
+        "w": 14,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 197223,
+        "found": false,
+        "elapsed_ms": 19
+       },
+       {
+        "w": 15,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 640940,
+        "found": false,
+        "elapsed_ms": 47
+       },
+       {
+        "w": 16,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 2142926,
+        "found": false,
+        "elapsed_ms": 164
+       },
+       {
+        "w": 17,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 7185599,
+        "found": false,
+        "elapsed_ms": 569
+       },
+       {
+        "w": 18,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 24746419,
+        "found": false,
+        "elapsed_ms": 1917
+       },
+       {
+        "w": 19,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 86596804,
+        "found": false,
+        "elapsed_ms": 6864
+       },
+       {
+        "w": 20,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 308460611,
+        "found": false,
+        "elapsed_ms": 23057
+       },
+       {
+        "w": 21,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 1107919910,
+        "found": false,
+        "elapsed_ms": 95889
+       },
+       {
+        "w": 22,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 4033473072,
+        "found": false,
+        "elapsed_ms": 323197
+       },
+       {
+        "w": 23,
+        "tasks": 343,
+        "tasks_done": 343,
+        "nodes": 14844898889,
+        "found": false,
+        "elapsed_ms": 1351481
+       },
+       {
+        "w": 24,
+        "tasks": 343,
+        "tasks_done": 29,
+        "nodes": 5874511437,
+        "found": true,
+        "elapsed_ms": 664007
+       }
+      ]
+     },
+     "sector_X": {
+      "side": "X",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 28389119896,
+      "elapsed_ms": 2845389,
+      "witness": [
+       0,
+       21,
+       360,
+       137,
+       185,
+       36,
+       207,
+       280,
+       109,
+       377,
+       301,
+       18,
+       145,
+       98,
+       166,
+       68,
+       370,
+       159,
+       43,
+       232,
+       138,
+       294,
+       316,
+       273
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 2,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 19,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 7,
+        "tasks_done": 7,
+        "nodes": 56,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 7,
+        "tasks": 33,
+        "tasks_done": 33,
+        "nodes": 122,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 8,
+        "tasks": 128,
+        "tasks_done": 128,
+        "nodes": 468,
+        "found": false,
+        "elapsed_ms": 2
+       },
+       {
+        "w": 9,
+        "tasks": 232,
+        "tasks_done": 232,
+        "nodes": 995,
+        "found": false,
+        "elapsed_ms": 3
+       },
+       {
+        "w": 10,
+        "tasks": 330,
+        "tasks_done": 330,
+        "nodes": 2502,
+        "found": false,
+        "elapsed_ms": 15
+       },
+       {
+        "w": 11,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 7093,
+        "found": false,
+        "elapsed_ms": 29
+       },
+       {
+        "w": 12,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 21275,
+        "found": false,
+        "elapsed_ms": 6
+       },
+       {
+        "w": 13,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 65829,
+        "found": false,
+        "elapsed_ms": 9
+       },
+       {
+        "w": 14,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 210961,
+        "found": false,
+        "elapsed_ms": 24
+       },
+       {
+        "w": 15,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 679498,
+        "found": false,
+        "elapsed_ms": 90
+       },
+       {
+        "w": 16,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 2257299,
+        "found": false,
+        "elapsed_ms": 158
+       },
+       {
+        "w": 17,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 7675270,
+        "found": false,
+        "elapsed_ms": 572
+       },
+       {
+        "w": 18,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 26245132,
+        "found": false,
+        "elapsed_ms": 2472
+       },
+       {
+        "w": 19,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 91654806,
+        "found": false,
+        "elapsed_ms": 9854
+       },
+       {
+        "w": 20,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 324975852,
+        "found": false,
+        "elapsed_ms": 38244
+       },
+       {
+        "w": 21,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 1160822007,
+        "found": false,
+        "elapsed_ms": 133125
+       },
+       {
+        "w": 22,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 4213844982,
+        "found": false,
+        "elapsed_ms": 394569
+       },
+       {
+        "w": 23,
+        "tasks": 337,
+        "tasks_done": 337,
+        "nodes": 15438448834,
+        "found": false,
+        "elapsed_ms": 1586035
+       },
+       {
+        "w": 24,
+        "tasks": 337,
+        "tasks_done": 36,
+        "nodes": 7122206888,
+        "found": true,
+        "elapsed_ms": 680171
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code_id": "p4_360_26_24",
+   "role": "record",
+   "group": {
+    "label": "C15xA4_m180",
+    "structure": "C_15 x A_4",
+    "order": 180,
+    "abelian": false
+   },
+   "a": [
+    0,
+    1,
+    14,
+    52
+   ],
+   "b": [
+    0,
+    13,
+    27,
+    122
+   ],
+   "block_weights": [
+    4,
+    4
+   ],
+   "n": 360,
+   "k": 26,
+   "rank_x": 167,
+   "rank_z": 167,
+   "max_check_weight": 8,
+   "exact_d_Z": 24,
+   "exact_d_X": 24,
+   "exact_d": 24,
+   "kd2_over_n": [
+    14976,
+    360
+   ],
+   "automorphism_gens": 1,
+   "automorphism_orbits": 24,
+   "input_relpath": "data/qldpc_w8_phase4/inputs/p4_360_26_24.txt",
+   "input_sha256": "8f230110cb5f3824a5e74c364fc2389418b4926e54bec6361384a0cc7e61afdf",
+   "runs": [
+    {
+     "sym_mode": 1,
+     "threads": 3,
+     "split_depth": 4,
+     "maxw": 26,
+     "cli_invocation": "certify_w8_phase2_cluster data/qldpc_w8_phase4/inputs/p4_360_26_24.txt 26 3 4 1 both",
+     "sector_Z": {
+      "side": "Z",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 44832894427,
+      "elapsed_ms": 4003140,
+      "witness": [
+       0,
+       2,
+       291,
+       292,
+       132,
+       13,
+       243,
+       313,
+       26,
+       102,
+       74,
+       303,
+       272,
+       246,
+       254,
+       12,
+       259,
+       198,
+       112,
+       137,
+       57,
+       106,
+       299,
+       1
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 56,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 108,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 3,
+        "tasks_done": 3,
+        "nodes": 213,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 109,
+        "tasks_done": 109,
+        "nodes": 550,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 8,
+        "tasks": 453,
+        "tasks_done": 453,
+        "nodes": 1664,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 925,
+        "tasks_done": 925,
+        "nodes": 3689,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 10,
+        "tasks": 1215,
+        "tasks_done": 1215,
+        "nodes": 8330,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 11,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 20211,
+        "found": false,
+        "elapsed_ms": 2
+       },
+       {
+        "w": 12,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 54596,
+        "found": false,
+        "elapsed_ms": 4
+       },
+       {
+        "w": 13,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 152119,
+        "found": false,
+        "elapsed_ms": 12
+       },
+       {
+        "w": 14,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 449711,
+        "found": false,
+        "elapsed_ms": 34
+       },
+       {
+        "w": 15,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 1366772,
+        "found": false,
+        "elapsed_ms": 106
+       },
+       {
+        "w": 16,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 4320358,
+        "found": false,
+        "elapsed_ms": 341
+       },
+       {
+        "w": 17,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 13924289,
+        "found": false,
+        "elapsed_ms": 1059
+       },
+       {
+        "w": 18,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 46211821,
+        "found": false,
+        "elapsed_ms": 3418
+       },
+       {
+        "w": 19,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 156327111,
+        "found": false,
+        "elapsed_ms": 12191
+       },
+       {
+        "w": 20,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 539716847,
+        "found": false,
+        "elapsed_ms": 44235
+       },
+       {
+        "w": 21,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 1891733031,
+        "found": false,
+        "elapsed_ms": 165232
+       },
+       {
+        "w": 22,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 6748919063,
+        "found": false,
+        "elapsed_ms": 687397
+       },
+       {
+        "w": 23,
+        "tasks": 1346,
+        "tasks_done": 1346,
+        "nodes": 24352614784,
+        "found": false,
+        "elapsed_ms": 2200110
+       },
+       {
+        "w": 24,
+        "tasks": 1346,
+        "tasks_done": 45,
+        "nodes": 11077069032,
+        "found": true,
+        "elapsed_ms": 888996
+       }
+      ]
+     },
+     "sector_X": {
+      "side": "X",
+      "exact_d": 24,
+      "proven_lb": 24,
+      "complete": true,
+      "total_nodes": 39612539784,
+      "elapsed_ms": 3042067,
+      "witness": [
+       0,
+       13,
+       221,
+       183,
+       227,
+       211,
+       74,
+       17,
+       162,
+       76,
+       245,
+       159,
+       173,
+       203,
+       199,
+       191,
+       187,
+       232,
+       194,
+       179,
+       332,
+       345,
+       130,
+       71
+      ],
+      "levels": [
+       {
+        "w": 1,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 2,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 3,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 24,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 4,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 55,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 5,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 91,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 6,
+        "tasks": 0,
+        "tasks_done": 0,
+        "nodes": 157,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 7,
+        "tasks": 114,
+        "tasks_done": 114,
+        "nodes": 522,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 8,
+        "tasks": 401,
+        "tasks_done": 401,
+        "nodes": 1490,
+        "found": false,
+        "elapsed_ms": 0
+       },
+       {
+        "w": 9,
+        "tasks": 801,
+        "tasks_done": 801,
+        "nodes": 3417,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 10,
+        "tasks": 1095,
+        "tasks_done": 1095,
+        "nodes": 7410,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 11,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 18355,
+        "found": false,
+        "elapsed_ms": 1
+       },
+       {
+        "w": 12,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 47861,
+        "found": false,
+        "elapsed_ms": 3
+       },
+       {
+        "w": 13,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 139425,
+        "found": false,
+        "elapsed_ms": 10
+       },
+       {
+        "w": 14,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 422248,
+        "found": false,
+        "elapsed_ms": 31
+       },
+       {
+        "w": 15,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 1305387,
+        "found": false,
+        "elapsed_ms": 96
+       },
+       {
+        "w": 16,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 4131548,
+        "found": false,
+        "elapsed_ms": 264
+       },
+       {
+        "w": 17,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 13428875,
+        "found": false,
+        "elapsed_ms": 848
+       },
+       {
+        "w": 18,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 44861638,
+        "found": false,
+        "elapsed_ms": 2885
+       },
+       {
+        "w": 19,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 151287249,
+        "found": false,
+        "elapsed_ms": 10004
+       },
+       {
+        "w": 20,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 520763584,
+        "found": false,
+        "elapsed_ms": 35432
+       },
+       {
+        "w": 21,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 1820677802,
+        "found": false,
+        "elapsed_ms": 126764
+       },
+       {
+        "w": 22,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 6458072391,
+        "found": false,
+        "elapsed_ms": 461943
+       },
+       {
+        "w": 23,
+        "tasks": 1182,
+        "tasks_done": 1182,
+        "nodes": 23199904505,
+        "found": false,
+        "elapsed_ms": 1847594
+       },
+       {
+        "w": 24,
+        "tasks": 1182,
+        "tasks_done": 27,
+        "nodes": 7397465702,
+        "found": true,
+        "elapsed_ms": 556188
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 138 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 142 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
 floating-point arithmetic in mathematical checks) plus all eight bundled C11
@@ -81,6 +81,7 @@ EXACT_DISTANCE_CERTS = [
     ("w8_exact_distances.json", None),
     ("w8_phase2_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
     ("w8_phase3_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
+    ("w8_phase4_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
 ]
 
 EXACTB_CROSSCHECKS = [
@@ -100,6 +101,7 @@ EXACTB_CROSSCHECKS = [
     ("w6_2bga_n1000_crosscheck_exactB.json", "w6_2bga_n1000_exact_distances.json"),
     ("w8_phase2_crosscheck_exactB.json", "w8_phase2_exact_distances.json"),
     ("w8_phase3_crosscheck_exactB.json", "w8_phase3_exact_distances.json"),
+    ("w8_phase4_crosscheck_exactB.json", "w8_phase4_exact_distances.json"),
 ]
 
 N2K_PULLBACK_CERTS = [
@@ -541,7 +543,7 @@ def run_live_n2k_check(
 
 def select_prover(entry: dict, bins: dict[str, Path]) -> Path:
     fam = entry["family"]
-    if fam in {"w8_phase2", "w8_phase3"}:
+    if fam in {"w8_phase2", "w8_phase3", "w8_phase4"}:
         return bins["certify_w8_phase2_cluster"]
     if fam in {"w6_crown", "w6_2bga_n1000"}:
         return bins["certify_w6_crown_cluster"]

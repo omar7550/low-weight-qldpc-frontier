@@ -1,0 +1,190 @@
+{
+ "schema": "qc-lab/w8-phase4-exactB-crosscheck/v1",
+ "program": {
+  "repository": "https://github.com/TimoKellerMath/quantum-error-correction",
+  "commit": "2a15e549f6f49b58a0dbcfe34f32d3c05534be18",
+  "file": "two-block-and-amplified-codes/src/exactB.c",
+  "sha256": "e793e5b34eb60098f9ff72d02f6608e4a7f5975fc8e4f02ada8b5213ad0ae1a1",
+  "license": "MIT"
+ },
+ "certificate_sha256": "d8b2c7e5481fd116365467bc0e6b2b4f86540398f20bbec191ecbd2e45769671",
+ "all_agree": true,
+ "runs": [
+  {
+   "code_id": "p4_434_32_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 23, d_Z >= 24",
+   "result": "RESULT side=Z W=23 searched=23 found=none nodes=512481057 generated=2101513593 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_434_32_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 24",
+   "result": "RESULT side=Z W=24 searched=24 found=yes nodes=92497133 generated=380129700 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_434_32_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 23, d_X >= 24",
+   "result": "RESULT side=X W=23 searched=23 found=none nodes=513776497 generated=2133939782 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_434_32_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 24",
+   "result": "RESULT side=X W=24 searched=24 found=yes nodes=11521564 generated=49206442 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_356_26_23",
+   "side": "Z",
+   "mode": "translations",
+   "W": 22,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 22, d_Z >= 23",
+   "result": "RESULT side=Z W=22 searched=22 found=none nodes=308076152 generated=1262000000 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_356_26_23",
+   "side": "Z",
+   "mode": "translations",
+   "W": 23,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 23",
+   "result": "RESULT side=Z W=23 searched=23 found=yes nodes=81758406 generated=332344960 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_356_26_23",
+   "side": "X",
+   "mode": "translations",
+   "W": 22,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 22, d_X >= 23",
+   "result": "RESULT side=X W=22 searched=22 found=none nodes=311734042 generated=1293298597 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_356_26_23",
+   "side": "X",
+   "mode": "translations",
+   "W": 23,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 23",
+   "result": "RESULT side=X W=23 searched=23 found=yes nodes=30370306 generated=126358843 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_378_30_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 23, d_Z >= 24",
+   "result": "RESULT side=Z W=23 searched=23 found=none nodes=882974116 generated=3516934237 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_378_30_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 24",
+   "result": "RESULT side=Z W=24 searched=24 found=yes nodes=269822388 generated=1088423586 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_378_30_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 23, d_X >= 24",
+   "result": "RESULT side=X W=23 searched=23 found=none nodes=1002896309 generated=4017471503 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_378_30_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 24",
+   "result": "RESULT side=X W=24 searched=24 found=yes nodes=477448374 generated=1917000965 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_360_26_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial Z-logical of weight <= 23, d_Z >= 24 (parity)",
+   "result": "RESULT side=Z W=23 searched=22 found=none nodes=472823926 generated=1877994119 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_360_26_24",
+   "side": "Z",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_Z <= 24",
+   "result": "RESULT side=Z W=24 searched=24 found=yes nodes=14915993 generated=62239219 leaves=1 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_360_26_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 23,
+   "expected": "none",
+   "found": "none",
+   "conclusion": "CONCLUSION: no nontrivial X-logical of weight <= 23, d_X >= 24 (parity)",
+   "result": "RESULT side=X W=23 searched=22 found=none nodes=487006706 generated=1914219072 leaves=0 threads=3",
+   "agrees": true
+  },
+  {
+   "code_id": "p4_360_26_24",
+   "side": "X",
+   "mode": "translations",
+   "W": 24,
+   "expected": "yes",
+   "found": "yes",
+   "conclusion": "CONCLUSION: d_X <= 24",
+   "result": "RESULT side=X W=24 searched=24 found=yes nodes=5427110 generated=22017831 leaves=1 threads=3",
+   "agrees": true
+  }
+ ]
+}
