@@ -1,0 +1,351 @@
+{
+ "schema": "qc-lab/w6-2bga-n1000-records-prior-art/v1",
+ "certificate_sha256": "d33059e9e3b4a18b090b1598cc2a9665b325d4b7dfef6241790a1a7c31ea9a32",
+ "board_pin_sha256": "cdab5e34ee9e342a74f585ca582f9a4e97108b6a9da040efe0ce90bad81741fb",
+ "qecdb_snapshot_sha256": "df528f391f42b446df29b24c3d47a7cfdec3ad8e166845d934dc4da5e0aa41d1",
+ "board_commit": "f5262076fccfd6bb34bb96fd143e0737b849a9aa",
+ "bicycle_race_commit": "cee978f8b92256a4783b7e0792f0207a542a1b1e",
+ "live_board_w6_css_crown": {
+  "ref": "codes/672-86-18.json",
+  "n": 672,
+  "k": 86,
+  "d": 18,
+  "w": 6,
+  "kd2_over_n_exact": "1161/28",
+  "kd2_over_n_float": 41.464286
+ },
+ "all_new_records_clean": true,
+ "entries": [
+  {
+   "code_id": "gross_144_12_12",
+   "role": "baseline",
+   "triple": [
+    144,
+    12,
+    12
+   ],
+   "kd2_over_n_exact": "12/1",
+   "kd2_over_n_float": 12.0,
+   "beats_live_w6_css_crown": false,
+   "board_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 1,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [
+     "codes/144-12-12.json"
+    ],
+    "dominated_count": 99
+   },
+   "bicycle_race_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 3,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [
+     "4dc1acfc59c096d1 w6ab_144_12_12_g72_36_4dc1ac over SmallGroup(72, 36)",
+     "literature_v8 line 4 (Table 3 (arXiv:2308.07915))",
+     "Bravyi et al. Nature 2024 Table 3 [[144,12,12]]"
+    ],
+    "dominated_count": 773
+   },
+   "qecdb_w_le_6": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 2,
+    "confirmed_ids": [],
+    "possible_ids": [],
+    "equal_ids": [
+     "674f1a5314b554330a5bae47",
+     "6ae899ca6c2a6ddf41ece4fd"
+    ]
+   },
+   "direct_sum_css_w_le_6": {
+    "max_k_at_n_le_target_and_d_ge_target": 8,
+    "dominated_by_direct_sum": false,
+    "best_summands": [
+     {
+      "n": 120,
+      "k": 8,
+      "d": 12,
+      "source": "board",
+      "ref": "codes/120-8-12.json"
+     }
+    ]
+   },
+   "dominated_by_other_new_records": [],
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": "144-12-12.json",
+    "board_advancing": true,
+    "dominated_by": [],
+    "dominates_count": 0,
+    "validator_source_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be"
+   }
+  },
+  {
+   "code_id": "a4_c21_504_18_22",
+   "role": "new_frontier",
+   "triple": [
+    504,
+    18,
+    22
+   ],
+   "kd2_over_n_exact": "121/7",
+   "kd2_over_n_float": 17.285714,
+   "beats_live_w6_css_crown": false,
+   "board_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 70
+   },
+   "bicycle_race_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 10
+   },
+   "qecdb_w_le_6": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_ids": [],
+    "possible_ids": [],
+    "equal_ids": []
+   },
+   "direct_sum_css_w_le_6": {
+    "max_k_at_n_le_target_and_d_ge_target": 16,
+    "dominated_by_direct_sum": false,
+    "best_summands": [
+     {
+      "n": 400,
+      "k": 16,
+      "d": 22,
+      "source": "literature",
+      "ref": "literature_v8 line 20 (tables / SI (arXiv:2608.08996))"
+     }
+    ]
+   },
+   "dominated_by_other_new_records": [],
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "board_advancing": true,
+    "dominated_by": [],
+    "dominates_count": 0,
+    "validator_source_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be"
+   }
+  },
+  {
+   "code_id": "d7_c21_588_24_24",
+   "role": "new_frontier",
+   "triple": [
+    588,
+    24,
+    24
+   ],
+   "kd2_over_n_exact": "1152/49",
+   "kd2_over_n_float": 23.510204,
+   "beats_live_w6_css_crown": false,
+   "board_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 72
+   },
+   "bicycle_race_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 13
+   },
+   "qecdb_w_le_6": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_ids": [],
+    "possible_ids": [],
+    "equal_ids": []
+   },
+   "direct_sum_css_w_le_6": {
+    "max_k_at_n_le_target_and_d_ge_target": 20,
+    "dominated_by_direct_sum": false,
+    "best_summands": [
+     {
+      "n": 576,
+      "k": 20,
+      "d": 24,
+      "source": "board",
+      "ref": "codes/576-20-24.json"
+     }
+    ]
+   },
+   "dominated_by_other_new_records": [],
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "board_advancing": true,
+    "dominated_by": [],
+    "dominates_count": 0,
+    "validator_source_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be"
+   }
+  },
+  {
+   "code_id": "sl23_c15_720_32_26",
+   "role": "new_frontier",
+   "triple": [
+    720,
+    32,
+    26
+   ],
+   "kd2_over_n_exact": "1352/45",
+   "kd2_over_n_float": 30.044444,
+   "beats_live_w6_css_crown": false,
+   "board_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 40
+   },
+   "bicycle_race_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 10
+   },
+   "qecdb_w_le_6": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_ids": [],
+    "possible_ids": [],
+    "equal_ids": []
+   },
+   "direct_sum_css_w_le_6": {
+    "max_k_at_n_le_target_and_d_ge_target": 24,
+    "dominated_by_direct_sum": false,
+    "best_summands": [
+     {
+      "n": 600,
+      "k": 24,
+      "d": 26,
+      "source": "board",
+      "ref": "codes/600-24-26.json"
+     }
+    ]
+   },
+   "dominated_by_other_new_records": [],
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "board_advancing": true,
+    "dominated_by": [],
+    "dominates_count": 0,
+    "validator_source_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be"
+   }
+  },
+  {
+   "code_id": "d8_c28_896_36_22",
+   "role": "new_frontier",
+   "triple": [
+    896,
+    36,
+    22
+   ],
+   "kd2_over_n_exact": "1089/56",
+   "kd2_over_n_float": 19.446429,
+   "beats_live_w6_css_crown": false,
+   "board_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 9
+   },
+   "bicycle_race_css": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_refs": [],
+    "possible_refs": [],
+    "equal_refs": [],
+    "dominated_count": 4
+   },
+   "qecdb_w_le_6": {
+    "confirmed_dominators": 0,
+    "possible_dominators": 0,
+    "equal_parameters": 0,
+    "confirmed_ids": [],
+    "possible_ids": [],
+    "equal_ids": []
+   },
+   "direct_sum_css_w_le_6": {
+    "max_k_at_n_le_target_and_d_ge_target": 32,
+    "dominated_by_direct_sum": false,
+    "best_summands": [
+     {
+      "n": 400,
+      "k": 16,
+      "d": 22,
+      "source": "literature",
+      "ref": "literature_v8 line 20 (tables / SI (arXiv:2608.08996))"
+     },
+     {
+      "n": 400,
+      "k": 16,
+      "d": 22,
+      "source": "literature",
+      "ref": "literature_v8 line 20 (tables / SI (arXiv:2608.08996))"
+     }
+    ]
+   },
+   "dominated_by_other_new_records": [],
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "board_advancing": true,
+    "dominated_by": [],
+    "dominates_count": 0,
+    "validator_source_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be"
+   }
+  }
+ ]
+}

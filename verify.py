@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 133 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 138 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
 floating-point arithmetic in mathematical checks) plus all eight bundled C11
@@ -38,6 +38,7 @@ PROVER_LIVE_CHECKS = [
     ("certify_w6_phasej_cluster", "pp6_924_132_17_tkm_d_G66_1", 1, 17),
     ("certify_w6_phasel_cluster", "pp6_924_132_17_tkm_d_G66_1", 1, 17),
     ("certify_w6_crown_cluster", "mm7x16_45_1_720_92_17", 1, 17),
+    ("certify_w6_crown_cluster", "gross_144_12_12", 1, 12),
     ("certify_w8_phase2_cluster", "p2_320_36_16", 1, 16),
 ]
 
@@ -76,6 +77,7 @@ EXACT_DISTANCE_CERTS = [
     ("w6_phasen_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
     ("w6_phaseo_exact_distances.json", "src/certify_w6_phasel_cluster.c"),
     ("w6_crown_exact_distances.json", "src/certify_w6_crown_cluster.c"),
+    ("w6_2bga_n1000_exact_distances.json", "src/certify_w6_crown_cluster.c"),
     ("w8_exact_distances.json", None),
     ("w8_phase2_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
     ("w8_phase3_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
@@ -95,6 +97,7 @@ EXACTB_CROSSCHECKS = [
     ("w6_phasen_crosscheck_exactB.json", "w6_phasen_exact_distances.json"),
     ("w6_phaseo_crosscheck_exactB.json", "w6_phaseo_exact_distances.json"),
     ("w6_crown_crosscheck_exactB.json", "w6_crown_exact_distances.json"),
+    ("w6_2bga_n1000_crosscheck_exactB.json", "w6_2bga_n1000_exact_distances.json"),
     ("w8_phase2_crosscheck_exactB.json", "w8_phase2_exact_distances.json"),
     ("w8_phase3_crosscheck_exactB.json", "w8_phase3_exact_distances.json"),
 ]
@@ -540,7 +543,7 @@ def select_prover(entry: dict, bins: dict[str, Path]) -> Path:
     fam = entry["family"]
     if fam in {"w8_phase2", "w8_phase3"}:
         return bins["certify_w8_phase2_cluster"]
-    if fam == "w6_crown":
+    if fam in {"w6_crown", "w6_2bga_n1000"}:
         return bins["certify_w6_crown_cluster"]
     if fam in {"w6_phasel", "w6_phasem", "w6_phasen", "w6_phaseo"} or entry["n"] > 4096:
         return bins["certify_w6_phasel_cluster"]
