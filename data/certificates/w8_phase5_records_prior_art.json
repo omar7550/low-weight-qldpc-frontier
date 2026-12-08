@@ -1,0 +1,764 @@
+{
+ "schema": "qc-lab/w8-phase5-prior-art/v1",
+ "certificate_sha256": "b7d35979b2d1e0cc710babd0013b3816811c3fef9477cb4af6d3b2135442e8ed",
+ "sources": {
+  "n_max": 640,
+  "bicycle_race_commit": "cee978f8b92256a4783b7e0792f0207a542a1b1e",
+  "bicycle_race_codes_sha256": "3f7fa063f495ee6ad5e2d7c8456552b5634ffbff5ecd6dc303cd7e20d8daa301",
+  "bicycle_race_literature_sha256": "5deab8966425de1871f39204d04fc21341b82a3a6dff24de85fbbeabbcd7deba",
+  "literature_excluded_from_fronts": 92,
+  "qldpc_challenge_commit": "acdde1f1189696b28a62f4132d2173a25fc28e97",
+  "qldpc_challenge_total_files": 4453,
+  "qldpc_challenge_validator_sha256": "a8ada0d1b646cdfc6d878a6f1f614cfdfd6a5173948fd205315b4478854780be",
+  "phase1_cert_sha256": "6a20990cc6911af4b16ad8f47eacac802acb95d6df78a59f92aa7bce88051e23",
+  "phase2_cert_sha256": "eaed7b967b2f2bfc1b84d88caf8557cc58f7c8c734ba156c72d2e0f95f5f7579",
+  "phase3_cert_sha256": "67481b3e8aa5be68b9d7a49976755900c0cddb226330ea5a7a3c485b31e1f25f",
+  "phase4_cert_sha256": "d8b2c7e5481fd116365467bc0e6b2b4f86540398f20bbec191ecbd2e45769671",
+  "phase4_included_triples": [
+   [
+    378,
+    30,
+    24
+   ],
+   [
+    434,
+    32,
+    24
+   ],
+   [
+    360,
+    26,
+    24
+   ],
+   [
+    356,
+    26,
+    23
+   ]
+  ],
+  "frontier_typed_in_sha256": "3623abb17a1ec56932086e7bc94244c0700ed5379a6c052e353ffb3cb27f2f3c",
+  "pool_counts_by_source": {
+   "challenge": 3934,
+   "lee": 19935,
+   "literature": 2446,
+   "phase1": 29,
+   "phase2": 7,
+   "phase3": 6,
+   "phase4": 4,
+   "qecdb": 37910,
+   "typed_certified": 8,
+   "typed_clp": 7,
+   "typed_lu": 30,
+   "typed_surgery": 28
+  },
+  "pool_total": 64344,
+  "qecdb_n1_200": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "1",
+    "nMax": "200",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 74,
+   "page_counts": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    272
+   ],
+   "retrieved_utc": [
+    "2026-11-30T10:23:17Z",
+    "2026-11-30T10:44:28Z"
+   ],
+   "server_total": 36772,
+   "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681",
+   "records_for_nMin_1_nMax_200": {
+    "cssOnly omitted": 16125,
+    "cssOnly=0": 36772,
+    "observed_utc": "2026-11-30T08:45Z"
+   },
+   "same_snapshot_retrieved_earlier": {
+    "page_size": 200,
+    "pages": 184,
+    "retrieved_utc": [
+     "2026-11-30T08:48:46Z",
+     "2026-11-30T09:09:24Z"
+    ],
+    "snapshot_sha256": "0f8eee2c5c9a9de421b9906bbc65d13da36a8dd7c43ca1dccea5694967b55681"
+   }
+  },
+  "qecdb_n201_350": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "201",
+    "nMax": "350",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 2,
+   "page_counts": [
+    500,
+    28
+   ],
+   "retrieved_utc": [
+    "2026-12-03T00:35:39Z",
+    "2026-12-03T00:35:47Z"
+   ],
+   "server_total": 528,
+   "snapshot_sha256": "207c4e19404e5b908fe5c59bca265b3063084c056d088f0b9647ca71d979957c"
+  },
+  "qecdb_n351_400": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "351",
+    "nMax": "400",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 1,
+   "page_counts": [
+    135
+   ],
+   "retrieved_utc": [
+    "2026-12-03T01:41:02Z"
+   ],
+   "server_total": 135,
+   "snapshot_sha256": "7bb92fc1c4c00088b862b5c53bd9bd3c3f54df5cd8a3dc43a4b3b5dbbfc998f1"
+  },
+  "qecdb_n401_1000": {
+   "url": "https://qecdb.org/api/codes",
+   "params": {
+    "cssOnly": "0",
+    "nMin": "401",
+    "nMax": "1000",
+    "pageSize": "500"
+   },
+   "mode": "classes (the API returns one representative record per class)",
+   "page_size": 500,
+   "pages": 2,
+   "page_counts": [
+    500,
+    345
+   ],
+   "retrieved_utc": [
+    "2026-12-04T17:26:36Z",
+    "2026-12-04T17:27:48Z"
+   ],
+   "server_total": 845,
+   "snapshot_sha256": "d582f335406ccd0afdbfe56527cd7cfd6b72e103bdce6d0e8c02187c16e5db24"
+  },
+  "qecdb_total_records": 38280
+ },
+ "records": [
+  {
+   "code_id": "p5_450_34_25",
+   "n": 450,
+   "k": 34,
+   "d": 25,
+   "kd2_over_n": [
+    21250,
+    450
+   ],
+   "target_w8_css_direct_sum": 21,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 21,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 20,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 21,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 73,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 23,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 34,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/434-40-32.json"
+     },
+     {
+      "n": 440,
+      "k": 91,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/440-91-32.json"
+     },
+     {
+      "n": 410,
+      "k": 48,
+      "d": 30,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/410-48-30.json"
+     },
+     {
+      "n": 390,
+      "k": 68,
+      "d": 26,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/390-68-26.json"
+     },
+     {
+      "n": 342,
+      "k": 40,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 14,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/342-40-32.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 21,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f96c2a6ddf41ecf451"
+     },
+     {
+      "n": 410,
+      "k": 48,
+      "d": 30,
+      "d_lower": 20,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f76c2a6ddf41ecf383"
+     },
+     {
+      "n": 390,
+      "k": 68,
+      "d": 26,
+      "d_lower": 18,
+      "d_kind": "upper bound",
+      "w": 13,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f36c2a6ddf41ecf272"
+     },
+     {
+      "n": 342,
+      "k": 40,
+      "d": 32,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 14,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899ea6c2a6ddf41ecf013"
+     },
+     {
+      "n": 378,
+      "k": 44,
+      "d": 26,
+      "d_lower": 16,
+      "d_kind": "upper bound",
+      "w": 14,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f16c2a6ddf41ecf1ec"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 56,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 390,
+      "k": 36,
+      "d": 30,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "literature",
+      "ref": "Qian_arXiv_2026_multiagent_qldpc (Table 1 + Supplementary Information construction data (arXiv:2608.08996v1))"
+     },
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/434-40-32.json"
+     },
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f96c2a6ddf41ecf451"
+     },
+     {
+      "n": 440,
+      "k": 91,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/440-91-32.json"
+     },
+     {
+      "n": 410,
+      "k": 48,
+      "d": 30,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/410-48-30.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "board_advancing": true,
+    "dominated_by": [],
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "code_id": "2a8d1902c2a9c543",
+    "errors": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 100,
+   "strictly_dominates_w8_css_possible_triples": 2
+  },
+  {
+   "code_id": "p5_448_28_26",
+   "n": 448,
+   "k": 28,
+   "d": 26,
+   "kd2_over_n": [
+    18928,
+    448
+   ],
+   "target_w8_css_direct_sum": 25,
+   "beats_w8_css_direct_sum": true,
+   "target_w8_any_direct_sum": 25,
+   "beats_w8_any_direct_sum": true,
+   "target_challenge_w8_css_direct_sum": 23,
+   "beats_challenge_w8_css_direct_sum": true,
+   "target_challenge_w8_any_direct_sum": 23,
+   "beats_challenge_w8_any_direct_sum": true,
+   "target_challenge_any_direct_sum": 73,
+   "beats_challenge_any_direct_sum": false,
+   "target_all_confirmed_any_direct_sum": 25,
+   "beats_all_confirmed_any_direct_sum": true,
+   "w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 1,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_css": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_w8_any": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "challenge_any": {
+    "confirmed_count": 0,
+    "possible_count": 42,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 390,
+      "k": 28,
+      "d": 29,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/390-28-29.json"
+     },
+     {
+      "n": 420,
+      "k": 28,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/420-28-32.json"
+     },
+     {
+      "n": 390,
+      "k": 32,
+      "d": 30,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/390-32-30.json"
+     },
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/434-40-32.json"
+     },
+     {
+      "n": 440,
+      "k": 91,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "stabilizer",
+      "source": "challenge",
+      "ref": "codes/440-91-32.json"
+     }
+    ],
+    "equal_sample": []
+   },
+   "qecdb_w8": {
+    "confirmed_count": 0,
+    "possible_count": 0,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [],
+    "equal_sample": []
+   },
+   "qecdb_any": {
+    "confirmed_count": 0,
+    "possible_count": 26,
+    "equal_count": 0,
+    "nominal_count": 0,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 390,
+      "k": 28,
+      "d": 29,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f36c2a6ddf41ecf263"
+     },
+     {
+      "n": 420,
+      "k": 28,
+      "d": 32,
+      "d_lower": 23,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f86c2a6ddf41ecf3f6"
+     },
+     {
+      "n": 390,
+      "k": 32,
+      "d": 30,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f36c2a6ddf41ecf266"
+     },
+     {
+      "n": 434,
+      "k": 40,
+      "d": 32,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f96c2a6ddf41ecf451"
+     },
+     {
+      "n": 302,
+      "k": 32,
+      "d": 28,
+      "d_lower": 18,
+      "d_kind": "upper bound",
+      "w": 12,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899e56c2a6ddf41ecee4f"
+     }
+    ],
+    "equal_sample": []
+   },
+   "all_sources_any_weight": {
+    "confirmed_count": 0,
+    "possible_count": 70,
+    "equal_count": 0,
+    "nominal_count": 2,
+    "confirmed_sample": [],
+    "possible_sample": [
+     {
+      "n": 390,
+      "k": 28,
+      "d": 29,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/390-28-29.json"
+     },
+     {
+      "n": 390,
+      "k": 28,
+      "d": 29,
+      "d_lower": 22,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f36c2a6ddf41ecf263"
+     },
+     {
+      "n": 420,
+      "k": 28,
+      "d": 32,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "challenge",
+      "ref": "codes/420-28-32.json"
+     },
+     {
+      "n": 420,
+      "k": 28,
+      "d": 32,
+      "d_lower": 23,
+      "d_kind": "upper bound",
+      "w": 9,
+      "type": "css",
+      "source": "qecdb",
+      "ref": "6ae899f86c2a6ddf41ecf3f6"
+     },
+     {
+      "n": 390,
+      "k": 36,
+      "d": 30,
+      "d_kind": "upper bound",
+      "w": 10,
+      "type": "css",
+      "source": "literature",
+      "ref": "Qian_arXiv_2026_multiagent_qldpc (Table 1 + Supplementary Information construction data (arXiv:2608.08996v1))"
+     }
+    ],
+    "equal_sample": []
+   },
+   "board_validator": {
+    "passed": true,
+    "verify_ok": true,
+    "refuted": false,
+    "board_advancing": true,
+    "dominated_by": [],
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null,
+    "code_id": "1cb57bfaafb3a065",
+    "errors": []
+   },
+   "strictly_dominates_w8_css_confirmed_triples": 92,
+   "strictly_dominates_w8_css_possible_triples": 2
+  }
+ ]
+}

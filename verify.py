@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Independent exact verifier for all 142 low-weight CSS qLDPC codes.
+"""Independent exact verifier for all 144 low-weight CSS qLDPC codes.
 
 Uses only the Python standard library (zero third-party dependencies, zero
-floating-point arithmetic in mathematical checks) plus all eight bundled C11
+floating-point arithmetic in mathematical checks) plus all nine bundled C11
 exact cluster branch-and-bound distance and infinite-group N_2(K) provers
 under `src/`.
 """
@@ -40,6 +40,7 @@ PROVER_LIVE_CHECKS = [
     ("certify_w6_crown_cluster", "mm7x16_45_1_720_92_17", 1, 17),
     ("certify_w6_crown_cluster", "gross_144_12_12", 1, 12),
     ("certify_w8_phase2_cluster", "p2_320_36_16", 1, 16),
+    ("certify_w8_phase5_cluster", "lee_146_18_14", 1, 14),
 ]
 
 C_PROVERS = [
@@ -49,6 +50,7 @@ C_PROVERS = [
     ("src/certify_w6_phasel_cluster.c", "certify_w6_phasel_cluster"),
     ("src/certify_w6_crown_cluster.c", "certify_w6_crown_cluster"),
     ("src/certify_w8_phase2_cluster.c", "certify_w8_phase2_cluster"),
+    ("src/certify_w8_phase5_cluster.c", "certify_w8_phase5_cluster"),
     ("src/verify_tkm_d_n2k_phasek.c", "verify_tkm_d_n2k_phasek"),
     ("src/verify_tkm_d_n2k_phasel.c", "verify_tkm_d_n2k_phasel"),
 ]
@@ -82,6 +84,7 @@ EXACT_DISTANCE_CERTS = [
     ("w8_phase2_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
     ("w8_phase3_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
     ("w8_phase4_exact_distances.json", "src/certify_w8_phase2_cluster.c"),
+    ("w8_phase5_exact_distances.json", "src/certify_w8_phase5_cluster.c"),
 ]
 
 EXACTB_CROSSCHECKS = [
@@ -102,6 +105,7 @@ EXACTB_CROSSCHECKS = [
     ("w8_phase2_crosscheck_exactB.json", "w8_phase2_exact_distances.json"),
     ("w8_phase3_crosscheck_exactB.json", "w8_phase3_exact_distances.json"),
     ("w8_phase4_crosscheck_exactB.json", "w8_phase4_exact_distances.json"),
+    ("w8_phase5_crosscheck_exactB.json", "w8_phase5_exact_distances.json"),
 ]
 
 N2K_PULLBACK_CERTS = [
@@ -543,6 +547,8 @@ def run_live_n2k_check(
 
 def select_prover(entry: dict, bins: dict[str, Path]) -> Path:
     fam = entry["family"]
+    if fam == "w8_phase5":
+        return bins["certify_w8_phase5_cluster"]
     if fam in {"w8_phase2", "w8_phase3", "w8_phase4"}:
         return bins["certify_w8_phase2_cluster"]
     if fam in {"w6_crown", "w6_2bga_n1000"}:
